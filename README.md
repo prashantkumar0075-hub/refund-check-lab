@@ -43,3 +43,8 @@ Financial decisions and balances come from deterministic evidence-linked records
 Developed with Omega and OpenAI/Codex assistance; the participant does not claim unaided human authorship. See [CONTRIBUTIONS.md](CONTRIBUTIONS.md). Participant-controlled source is [MIT licensed](LICENSE). No third-party weights, runtime binaries or keys are bundled.
 
 Canonical source SHA-256: `94f74bd6d32fb4c224862578736e4cd7c849ec3a21fd67d8d82bf216726e4cdb`.
+
+
+## Judge brief
+
+[Three-page judge walkthrough (PDF)](Refund-Check-Lab-Judge-Brief.pdf) summarizes the synthetic example, tested safety gates, actual ALK evidence, and reproducible local demo steps. The canonical source ZIP is unchanged.
