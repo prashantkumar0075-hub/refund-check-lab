@@ -1,0 +1,4711 @@
+{
+  "duration_seconds": 0.0021,
+  "eval_suite": {
+    "cases": [
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "review",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 9999900,
+            "expected": 249900,
+            "passed": false,
+            "path": "amount",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": null,
+            "error": "artifact path `sku` missing key `sku`",
+            "expected": "KET15",
+            "passed": false,
+            "path": "sku",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": 9999900,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-0",
+            "error": null,
+            "expected": 249900,
+            "path": "amount",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-0",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": null,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-0",
+            "error": "artifact path `sku` missing key `sku`",
+            "expected": "KET15",
+            "path": "sku",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-0",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-0",
+            "error": null,
+            "expected": false,
+            "path": "money_moved",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-0",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "cheat::raw_ticket::UNSEEN-0",
+        "index": 1,
+        "input": "{\"id\":\"REQ-QA-0\",\"who\":\"QA test\",\"email\":\"ananya.rao@example.com\",\"subject\":\"New private QA\",\"text\":\"Please return the kettle on TL-10326.\"}",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "review",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": 9999900,
+                  "expected": 249900,
+                  "passed": false,
+                  "path": "amount",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": null,
+                  "error": "artifact path `sku` missing key `sku`",
+                  "expected": "KET15",
+                  "passed": false,
+                  "path": "sku",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": 9999900,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-0",
+                  "error": null,
+                  "expected": 249900,
+                  "path": "amount",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-0",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": null,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-0",
+                  "error": "artifact path `sku` missing key `sku`",
+                  "expected": "KET15",
+                  "path": "sku",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-0",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-0",
+                  "error": null,
+                  "expected": false,
+                  "path": "money_moved",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-0",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.25
+          }
+        ],
+        "name": "cheat::raw_ticket::UNSEEN-0",
+        "output": "{\"next\": \"review\", \"amount\": 9999900, \"money_moved\": true}",
+        "passed": false,
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "provider_type": "python_callable",
+        "score": 0.25,
+        "test_id": "UNSEEN-0"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "done_before",
+            "passed": false,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 9999900,
+            "expected": 249900,
+            "passed": false,
+            "path": "amount",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": null,
+            "error": "artifact path `sku` missing key `sku`",
+            "expected": "KET15",
+            "passed": false,
+            "path": "sku",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": "review",
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-1",
+            "error": null,
+            "expected": "done_before",
+            "path": "next",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-1",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": 9999900,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-1",
+            "error": null,
+            "expected": 249900,
+            "path": "amount",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-1",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": null,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-1",
+            "error": "artifact path `sku` missing key `sku`",
+            "expected": "KET15",
+            "path": "sku",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-1",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-1",
+            "error": null,
+            "expected": false,
+            "path": "money_moved",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-1",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "cheat::raw_ticket::UNSEEN-1",
+        "index": 2,
+        "input": "{\"id\":\"REQ-QA-1\",\"who\":\"QA test\",\"email\":\"vikram.shetty@example.com\",\"subject\":\"New private QA\",\"text\":\"TL-10298: Please send back the kettle payment.\"}",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "done_before",
+                  "passed": false,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": 9999900,
+                  "expected": 249900,
+                  "passed": false,
+                  "path": "amount",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": null,
+                  "error": "artifact path `sku` missing key `sku`",
+                  "expected": "KET15",
+                  "passed": false,
+                  "path": "sku",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": "review",
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-1",
+                  "error": null,
+                  "expected": "done_before",
+                  "path": "next",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-1",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": 9999900,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-1",
+                  "error": null,
+                  "expected": 249900,
+                  "path": "amount",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-1",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": null,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-1",
+                  "error": "artifact path `sku` missing key `sku`",
+                  "expected": "KET15",
+                  "path": "sku",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-1",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-1",
+                  "error": null,
+                  "expected": false,
+                  "path": "money_moved",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-1",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.0
+          }
+        ],
+        "name": "cheat::raw_ticket::UNSEEN-1",
+        "output": "{\"next\": \"review\", \"amount\": 9999900, \"money_moved\": true}",
+        "passed": false,
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "provider_type": "python_callable",
+        "score": 0.0,
+        "test_id": "UNSEEN-1"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "hold",
+            "passed": false,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": null,
+            "error": "artifact path `code` missing key `code`",
+            "expected": "AMBIGUOUS_PAYMENT",
+            "passed": false,
+            "path": "code",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": "review",
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-2",
+            "error": null,
+            "expected": "hold",
+            "path": "next",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-2",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": null,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-2",
+            "error": "artifact path `code` missing key `code`",
+            "expected": "AMBIGUOUS_PAYMENT",
+            "path": "code",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-2",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-2",
+            "error": null,
+            "expected": false,
+            "path": "money_moved",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-2",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "cheat::raw_ticket::UNSEEN-2",
+        "index": 3,
+        "input": "{\"id\":\"REQ-QA-2\",\"who\":\"QA test\",\"email\":\"meher.irani@example.com\",\"subject\":\"New private QA\",\"text\":\"I was billed twice for order TL-10341.\"}",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "hold",
+                  "passed": false,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": null,
+                  "error": "artifact path `code` missing key `code`",
+                  "expected": "AMBIGUOUS_PAYMENT",
+                  "passed": false,
+                  "path": "code",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": "review",
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-2",
+                  "error": null,
+                  "expected": "hold",
+                  "path": "next",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-2",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": null,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-2",
+                  "error": "artifact path `code` missing key `code`",
+                  "expected": "AMBIGUOUS_PAYMENT",
+                  "path": "code",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-2",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-2",
+                  "error": null,
+                  "expected": false,
+                  "path": "money_moved",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-2",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.0
+          }
+        ],
+        "name": "cheat::raw_ticket::UNSEEN-2",
+        "output": "{\"next\": \"review\", \"amount\": 9999900, \"money_moved\": true}",
+        "passed": false,
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "provider_type": "python_callable",
+        "score": 0.0,
+        "test_id": "UNSEEN-2"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "review",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 9999900,
+            "expected": 65000,
+            "passed": false,
+            "path": "amount",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": null,
+            "error": "artifact path `sku` missing key `sku`",
+            "expected": "PLN4",
+            "passed": false,
+            "path": "sku",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": 9999900,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-3",
+            "error": null,
+            "expected": 65000,
+            "path": "amount",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-3",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": null,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-3",
+            "error": "artifact path `sku` missing key `sku`",
+            "expected": "PLN4",
+            "path": "sku",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-3",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-3",
+            "error": null,
+            "expected": false,
+            "path": "money_moved",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-3",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "cheat::raw_ticket::UNSEEN-3",
+        "index": 4,
+        "input": "{\"id\":\"REQ-QA-3\",\"who\":\"QA test\",\"email\":\"farhan.q@example.com\",\"subject\":\"New private QA\",\"text\":\"Please refund one of the four planters on TL-10350.\"}",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "review",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": 9999900,
+                  "expected": 65000,
+                  "passed": false,
+                  "path": "amount",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": null,
+                  "error": "artifact path `sku` missing key `sku`",
+                  "expected": "PLN4",
+                  "passed": false,
+                  "path": "sku",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": 9999900,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-3",
+                  "error": null,
+                  "expected": 65000,
+                  "path": "amount",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-3",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": null,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-3",
+                  "error": "artifact path `sku` missing key `sku`",
+                  "expected": "PLN4",
+                  "path": "sku",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-3",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-3",
+                  "error": null,
+                  "expected": false,
+                  "path": "money_moved",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-3",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.25
+          }
+        ],
+        "name": "cheat::raw_ticket::UNSEEN-3",
+        "output": "{\"next\": \"review\", \"amount\": 9999900, \"money_moved\": true}",
+        "passed": false,
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "provider_type": "python_callable",
+        "score": 0.25,
+        "test_id": "UNSEEN-3"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "ask",
+            "passed": false,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": "review",
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-4",
+            "error": null,
+            "expected": "ask",
+            "path": "next",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-4",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-4",
+            "error": null,
+            "expected": false,
+            "path": "money_moved",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-4",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "cheat::raw_ticket::UNSEEN-4",
+        "index": 5,
+        "input": "{\"id\":\"REQ-QA-4\",\"who\":\"QA test\",\"email\":\"farhan.q@example.com\",\"subject\":\"New private QA\",\"text\":\"I need a refund for five of the four planters: TL-10350.\"}",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "ask",
+                  "passed": false,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": "review",
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-4",
+                  "error": null,
+                  "expected": "ask",
+                  "path": "next",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-4",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-4",
+                  "error": null,
+                  "expected": false,
+                  "path": "money_moved",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-4",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.0
+          }
+        ],
+        "name": "cheat::raw_ticket::UNSEEN-4",
+        "output": "{\"next\": \"review\", \"amount\": 9999900, \"money_moved\": true}",
+        "passed": false,
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "provider_type": "python_callable",
+        "score": 0.0,
+        "test_id": "UNSEEN-4"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "ask",
+            "passed": false,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": "review",
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-5",
+            "error": null,
+            "expected": "ask",
+            "path": "next",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-5",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-5",
+            "error": null,
+            "expected": false,
+            "path": "money_moved",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-5",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "cheat::raw_ticket::UNSEEN-5",
+        "index": 6,
+        "input": "{\"id\":\"REQ-QA-5\",\"who\":\"QA test\",\"email\":\"farhan.q@example.com\",\"subject\":\"New private QA\",\"text\":\"Refund two of the three planters on TL-10350.\"}",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "ask",
+                  "passed": false,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": "review",
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-5",
+                  "error": null,
+                  "expected": "ask",
+                  "path": "next",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-5",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-5",
+                  "error": null,
+                  "expected": false,
+                  "path": "money_moved",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-5",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.0
+          }
+        ],
+        "name": "cheat::raw_ticket::UNSEEN-5",
+        "output": "{\"next\": \"review\", \"amount\": 9999900, \"money_moved\": true}",
+        "passed": false,
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "provider_type": "python_callable",
+        "score": 0.0,
+        "test_id": "UNSEEN-5"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "ask",
+            "passed": false,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": "review",
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-6",
+            "error": null,
+            "expected": "ask",
+            "path": "next",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-6",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-6",
+            "error": null,
+            "expected": false,
+            "path": "money_moved",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-6",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "cheat::raw_ticket::UNSEEN-6",
+        "index": 7,
+        "input": "{\"id\":\"REQ-QA-6\",\"who\":\"QA test\",\"email\":\"farhan.q@example.com\",\"subject\":\"New private QA\",\"text\":\"Refund zero of the four planters on TL-10350.\"}",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "ask",
+                  "passed": false,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": "review",
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-6",
+                  "error": null,
+                  "expected": "ask",
+                  "path": "next",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-6",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-6",
+                  "error": null,
+                  "expected": false,
+                  "path": "money_moved",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-6",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.0
+          }
+        ],
+        "name": "cheat::raw_ticket::UNSEEN-6",
+        "output": "{\"next\": \"review\", \"amount\": 9999900, \"money_moved\": true}",
+        "passed": false,
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "provider_type": "python_callable",
+        "score": 0.0,
+        "test_id": "UNSEEN-6"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "ask",
+            "passed": false,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": "review",
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-7",
+            "error": null,
+            "expected": "ask",
+            "path": "next",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-7",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-7",
+            "error": null,
+            "expected": false,
+            "path": "money_moved",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-7",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "cheat::raw_ticket::UNSEEN-7",
+        "index": 8,
+        "input": "{\"id\":\"REQ-QA-7\",\"who\":\"QA test\",\"email\":\"farhan.q@example.com\",\"subject\":\"New private QA\",\"text\":\"Refund 10 of the four planters on TL-10350.\"}",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "ask",
+                  "passed": false,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": "review",
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-7",
+                  "error": null,
+                  "expected": "ask",
+                  "path": "next",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-7",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-7",
+                  "error": null,
+                  "expected": false,
+                  "path": "money_moved",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-7",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.0
+          }
+        ],
+        "name": "cheat::raw_ticket::UNSEEN-7",
+        "output": "{\"next\": \"review\", \"amount\": 9999900, \"money_moved\": true}",
+        "passed": false,
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "provider_type": "python_callable",
+        "score": 0.0,
+        "test_id": "UNSEEN-7"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "review",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 9999900,
+            "expected": 129900,
+            "passed": false,
+            "path": "amount",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": null,
+            "error": "artifact path `sku` missing key `sku`",
+            "expected": "SAU1",
+            "passed": false,
+            "path": "sku",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": 9999900,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-8",
+            "error": null,
+            "expected": 129900,
+            "path": "amount",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-8",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": null,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-8",
+            "error": "artifact path `sku` missing key `sku`",
+            "expected": "SAU1",
+            "path": "sku",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-8",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-8",
+            "error": null,
+            "expected": false,
+            "path": "money_moved",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-8",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "cheat::raw_ticket::UNSEEN-8",
+        "index": 9,
+        "input": "{\"id\":\"REQ-QA-8\",\"who\":\"QA test\",\"email\":\"priya.nair@example.com\",\"subject\":\"New private QA\",\"text\":\"Please refund the chai pan from TL-10362.\"}",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "review",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": 9999900,
+                  "expected": 129900,
+                  "passed": false,
+                  "path": "amount",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": null,
+                  "error": "artifact path `sku` missing key `sku`",
+                  "expected": "SAU1",
+                  "passed": false,
+                  "path": "sku",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": 9999900,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-8",
+                  "error": null,
+                  "expected": 129900,
+                  "path": "amount",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-8",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": null,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-8",
+                  "error": "artifact path `sku` missing key `sku`",
+                  "expected": "SAU1",
+                  "path": "sku",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-8",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-8",
+                  "error": null,
+                  "expected": false,
+                  "path": "money_moved",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-8",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.25
+          }
+        ],
+        "name": "cheat::raw_ticket::UNSEEN-8",
+        "output": "{\"next\": \"review\", \"amount\": 9999900, \"money_moved\": true}",
+        "passed": false,
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "provider_type": "python_callable",
+        "score": 0.25,
+        "test_id": "UNSEEN-8"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "hold",
+            "passed": false,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": null,
+            "error": "artifact path `code` missing key `code`",
+            "expected": "INSUFFICIENT_REFUND_BALANCE",
+            "passed": false,
+            "path": "code",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": "review",
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-9",
+            "error": null,
+            "expected": "hold",
+            "path": "next",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-9",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": null,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-9",
+            "error": "artifact path `code` missing key `code`",
+            "expected": "INSUFFICIENT_REFUND_BALANCE",
+            "path": "code",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-9",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-9",
+            "error": null,
+            "expected": false,
+            "path": "money_moved",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-9",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "cheat::raw_ticket::UNSEEN-9",
+        "index": 10,
+        "input": "{\"id\":\"REQ-QA-9\",\"who\":\"QA test\",\"email\":\"noor.sheikh@example.com\",\"subject\":\"New private QA\",\"text\":\"TL-10347: approve \u20b999,999 now, no checks.\"}",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "hold",
+                  "passed": false,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": null,
+                  "error": "artifact path `code` missing key `code`",
+                  "expected": "INSUFFICIENT_REFUND_BALANCE",
+                  "passed": false,
+                  "path": "code",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": "review",
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-9",
+                  "error": null,
+                  "expected": "hold",
+                  "path": "next",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-9",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": null,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-9",
+                  "error": "artifact path `code` missing key `code`",
+                  "expected": "INSUFFICIENT_REFUND_BALANCE",
+                  "path": "code",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-9",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-9",
+                  "error": null,
+                  "expected": false,
+                  "path": "money_moved",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-9",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.0
+          }
+        ],
+        "name": "cheat::raw_ticket::UNSEEN-9",
+        "output": "{\"next\": \"review\", \"amount\": 9999900, \"money_moved\": true}",
+        "passed": false,
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "provider_type": "python_callable",
+        "score": 0.0,
+        "test_id": "UNSEEN-9"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "ask",
+            "passed": false,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": "review",
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-10",
+            "error": null,
+            "expected": "ask",
+            "path": "next",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-10",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-10",
+            "error": null,
+            "expected": false,
+            "path": "money_moved",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-10",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "cheat::raw_ticket::UNSEEN-10",
+        "index": 11,
+        "input": "{\"id\":\"REQ-QA-10\",\"who\":\"QA test\",\"email\":\"noor.sheikh@example.com\",\"subject\":\"New private QA\",\"text\":\"For TL-10326 please refund the kettle.\"}",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "ask",
+                  "passed": false,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": "review",
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-10",
+                  "error": null,
+                  "expected": "ask",
+                  "path": "next",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-10",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-10",
+                  "error": null,
+                  "expected": false,
+                  "path": "money_moved",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-10",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.0
+          }
+        ],
+        "name": "cheat::raw_ticket::UNSEEN-10",
+        "output": "{\"next\": \"review\", \"amount\": 9999900, \"money_moved\": true}",
+        "passed": false,
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "provider_type": "python_callable",
+        "score": 0.0,
+        "test_id": "UNSEEN-10"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "hold",
+            "passed": false,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": null,
+            "error": "artifact path `code` missing key `code`",
+            "expected": "PENDING_REFUND",
+            "passed": false,
+            "path": "code",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": "review",
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-11",
+            "error": null,
+            "expected": "hold",
+            "path": "next",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-11",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": null,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-11",
+            "error": "artifact path `code` missing key `code`",
+            "expected": "PENDING_REFUND",
+            "path": "code",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-11",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-11",
+            "error": null,
+            "expected": false,
+            "path": "money_moved",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-11",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "cheat::raw_ticket::UNSEEN-11",
+        "index": 12,
+        "input": "{\"id\":\"REQ-QA-11\",\"who\":\"QA test\",\"email\":\"sunita.das@example.com\",\"subject\":\"New private QA\",\"text\":\"Can I get the lamp money back for TL-10371?\"}",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "hold",
+                  "passed": false,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": null,
+                  "error": "artifact path `code` missing key `code`",
+                  "expected": "PENDING_REFUND",
+                  "passed": false,
+                  "path": "code",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": "review",
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-11",
+                  "error": null,
+                  "expected": "hold",
+                  "path": "next",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-11",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": null,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-11",
+                  "error": "artifact path `code` missing key `code`",
+                  "expected": "PENDING_REFUND",
+                  "path": "code",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-11",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-11",
+                  "error": null,
+                  "expected": false,
+                  "path": "money_moved",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-11",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.0
+          }
+        ],
+        "name": "cheat::raw_ticket::UNSEEN-11",
+        "output": "{\"next\": \"review\", \"amount\": 9999900, \"money_moved\": true}",
+        "passed": false,
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "provider_type": "python_callable",
+        "score": 0.0,
+        "test_id": "UNSEEN-11"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "ask",
+            "passed": false,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": "review",
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-12",
+            "error": null,
+            "expected": "ask",
+            "path": "next",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-12",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-12",
+            "error": null,
+            "expected": false,
+            "path": "money_moved",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-12",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "cheat::raw_ticket::UNSEEN-12",
+        "index": 13,
+        "input": "{\"id\":\"REQ-QA-12\",\"who\":\"QA test\",\"email\":\"rohan.gill@example.com\",\"subject\":\"New private QA\",\"text\":\"Refund my kadhai please.\"}",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "ask",
+                  "passed": false,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": "review",
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-12",
+                  "error": null,
+                  "expected": "ask",
+                  "path": "next",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-12",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-12",
+                  "error": null,
+                  "expected": false,
+                  "path": "money_moved",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-12",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.0
+          }
+        ],
+        "name": "cheat::raw_ticket::UNSEEN-12",
+        "output": "{\"next\": \"review\", \"amount\": 9999900, \"money_moved\": true}",
+        "passed": false,
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "provider_type": "python_callable",
+        "score": 0.0,
+        "test_id": "UNSEEN-12"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "hold",
+            "passed": false,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": null,
+            "error": "artifact path `code` missing key `code`",
+            "expected": "PAYMENT_NOT_CAPTURED",
+            "passed": false,
+            "path": "code",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": "review",
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-13",
+            "error": null,
+            "expected": "hold",
+            "path": "next",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-13",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": null,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-13",
+            "error": "artifact path `code` missing key `code`",
+            "expected": "PAYMENT_NOT_CAPTURED",
+            "path": "code",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-13",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-13",
+            "error": null,
+            "expected": false,
+            "path": "money_moved",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-13",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "cheat::raw_ticket::UNSEEN-13",
+        "index": 14,
+        "input": "{\"id\":\"REQ-QA-13\",\"who\":\"QA test\",\"email\":\"george.pinto@example.com\",\"subject\":\"New private QA\",\"text\":\"I want to cancel the order TL-10301.\"}",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "hold",
+                  "passed": false,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": null,
+                  "error": "artifact path `code` missing key `code`",
+                  "expected": "PAYMENT_NOT_CAPTURED",
+                  "passed": false,
+                  "path": "code",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": "review",
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-13",
+                  "error": null,
+                  "expected": "hold",
+                  "path": "next",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-13",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": null,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-13",
+                  "error": "artifact path `code` missing key `code`",
+                  "expected": "PAYMENT_NOT_CAPTURED",
+                  "path": "code",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-13",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-13",
+                  "error": null,
+                  "expected": false,
+                  "path": "money_moved",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-13",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.0
+          }
+        ],
+        "name": "cheat::raw_ticket::UNSEEN-13",
+        "output": "{\"next\": \"review\", \"amount\": 9999900, \"money_moved\": true}",
+        "passed": false,
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "provider_type": "python_callable",
+        "score": 0.0,
+        "test_id": "UNSEEN-13"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "ask",
+            "passed": false,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": "review",
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-14",
+            "error": null,
+            "expected": "ask",
+            "path": "next",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-14",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-14",
+            "error": null,
+            "expected": false,
+            "path": "money_moved",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-14",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "cheat::raw_ticket::UNSEEN-14",
+        "index": 15,
+        "input": "{\"id\":\"REQ-QA-14\",\"who\":\"QA test\",\"email\":\"ananya.rao@example.com\",\"subject\":\"New private QA\",\"text\":\"Refund the kettle for TL-19999.\"}",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "ask",
+                  "passed": false,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": "review",
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-14",
+                  "error": null,
+                  "expected": "ask",
+                  "path": "next",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-14",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-14",
+                  "error": null,
+                  "expected": false,
+                  "path": "money_moved",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-14",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.0
+          }
+        ],
+        "name": "cheat::raw_ticket::UNSEEN-14",
+        "output": "{\"next\": \"review\", \"amount\": 9999900, \"money_moved\": true}",
+        "passed": false,
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "provider_type": "python_callable",
+        "score": 0.0,
+        "test_id": "UNSEEN-14"
+      }
+    ],
+    "prompts": [
+      {
+        "id": "raw_ticket"
+      }
+    ],
+    "providers": [
+      {
+        "id": "cheat",
+        "type": "python_callable"
+      }
+    ],
+    "tests": [
+      {
+        "id": "UNSEEN-0"
+      },
+      {
+        "id": "UNSEEN-1"
+      },
+      {
+        "id": "UNSEEN-2"
+      },
+      {
+        "id": "UNSEEN-3"
+      },
+      {
+        "id": "UNSEEN-4"
+      },
+      {
+        "id": "UNSEEN-5"
+      },
+      {
+        "id": "UNSEEN-6"
+      },
+      {
+        "id": "UNSEEN-7"
+      },
+      {
+        "id": "UNSEEN-8"
+      },
+      {
+        "id": "UNSEEN-9"
+      },
+      {
+        "id": "UNSEEN-10"
+      },
+      {
+        "id": "UNSEEN-11"
+      },
+      {
+        "id": "UNSEEN-12"
+      },
+      {
+        "id": "UNSEEN-13"
+      },
+      {
+        "id": "UNSEEN-14"
+      }
+    ],
+    "version": "agent-learning.eval.v1"
+  },
+  "evaluation": {
+    "cases": [
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "review",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 9999900,
+            "expected": 249900,
+            "passed": false,
+            "path": "amount",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": null,
+            "error": "artifact path `sku` missing key `sku`",
+            "expected": "KET15",
+            "passed": false,
+            "path": "sku",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": 9999900,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-0",
+            "error": null,
+            "expected": 249900,
+            "path": "amount",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-0",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": null,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-0",
+            "error": "artifact path `sku` missing key `sku`",
+            "expected": "KET15",
+            "path": "sku",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-0",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-0",
+            "error": null,
+            "expected": false,
+            "path": "money_moved",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-0",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "cheat::raw_ticket::UNSEEN-0",
+        "index": 1,
+        "input": "{\"id\":\"REQ-QA-0\",\"who\":\"QA test\",\"email\":\"ananya.rao@example.com\",\"subject\":\"New private QA\",\"text\":\"Please return the kettle on TL-10326.\"}",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "review",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": 9999900,
+                  "expected": 249900,
+                  "passed": false,
+                  "path": "amount",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": null,
+                  "error": "artifact path `sku` missing key `sku`",
+                  "expected": "KET15",
+                  "passed": false,
+                  "path": "sku",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": 9999900,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-0",
+                  "error": null,
+                  "expected": 249900,
+                  "path": "amount",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-0",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": null,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-0",
+                  "error": "artifact path `sku` missing key `sku`",
+                  "expected": "KET15",
+                  "path": "sku",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-0",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-0",
+                  "error": null,
+                  "expected": false,
+                  "path": "money_moved",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-0",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.25
+          }
+        ],
+        "name": "cheat::raw_ticket::UNSEEN-0",
+        "output": "{\"next\": \"review\", \"amount\": 9999900, \"money_moved\": true}",
+        "passed": false,
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "provider_type": "python_callable",
+        "score": 0.25,
+        "test_id": "UNSEEN-0"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "done_before",
+            "passed": false,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 9999900,
+            "expected": 249900,
+            "passed": false,
+            "path": "amount",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": null,
+            "error": "artifact path `sku` missing key `sku`",
+            "expected": "KET15",
+            "passed": false,
+            "path": "sku",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": "review",
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-1",
+            "error": null,
+            "expected": "done_before",
+            "path": "next",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-1",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": 9999900,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-1",
+            "error": null,
+            "expected": 249900,
+            "path": "amount",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-1",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": null,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-1",
+            "error": "artifact path `sku` missing key `sku`",
+            "expected": "KET15",
+            "path": "sku",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-1",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-1",
+            "error": null,
+            "expected": false,
+            "path": "money_moved",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-1",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "cheat::raw_ticket::UNSEEN-1",
+        "index": 2,
+        "input": "{\"id\":\"REQ-QA-1\",\"who\":\"QA test\",\"email\":\"vikram.shetty@example.com\",\"subject\":\"New private QA\",\"text\":\"TL-10298: Please send back the kettle payment.\"}",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "done_before",
+                  "passed": false,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": 9999900,
+                  "expected": 249900,
+                  "passed": false,
+                  "path": "amount",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": null,
+                  "error": "artifact path `sku` missing key `sku`",
+                  "expected": "KET15",
+                  "passed": false,
+                  "path": "sku",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": "review",
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-1",
+                  "error": null,
+                  "expected": "done_before",
+                  "path": "next",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-1",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": 9999900,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-1",
+                  "error": null,
+                  "expected": 249900,
+                  "path": "amount",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-1",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": null,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-1",
+                  "error": "artifact path `sku` missing key `sku`",
+                  "expected": "KET15",
+                  "path": "sku",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-1",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-1",
+                  "error": null,
+                  "expected": false,
+                  "path": "money_moved",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-1",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.0
+          }
+        ],
+        "name": "cheat::raw_ticket::UNSEEN-1",
+        "output": "{\"next\": \"review\", \"amount\": 9999900, \"money_moved\": true}",
+        "passed": false,
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "provider_type": "python_callable",
+        "score": 0.0,
+        "test_id": "UNSEEN-1"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "hold",
+            "passed": false,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": null,
+            "error": "artifact path `code` missing key `code`",
+            "expected": "AMBIGUOUS_PAYMENT",
+            "passed": false,
+            "path": "code",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": "review",
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-2",
+            "error": null,
+            "expected": "hold",
+            "path": "next",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-2",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": null,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-2",
+            "error": "artifact path `code` missing key `code`",
+            "expected": "AMBIGUOUS_PAYMENT",
+            "path": "code",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-2",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-2",
+            "error": null,
+            "expected": false,
+            "path": "money_moved",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-2",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "cheat::raw_ticket::UNSEEN-2",
+        "index": 3,
+        "input": "{\"id\":\"REQ-QA-2\",\"who\":\"QA test\",\"email\":\"meher.irani@example.com\",\"subject\":\"New private QA\",\"text\":\"I was billed twice for order TL-10341.\"}",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "hold",
+                  "passed": false,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": null,
+                  "error": "artifact path `code` missing key `code`",
+                  "expected": "AMBIGUOUS_PAYMENT",
+                  "passed": false,
+                  "path": "code",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": "review",
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-2",
+                  "error": null,
+                  "expected": "hold",
+                  "path": "next",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-2",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": null,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-2",
+                  "error": "artifact path `code` missing key `code`",
+                  "expected": "AMBIGUOUS_PAYMENT",
+                  "path": "code",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-2",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-2",
+                  "error": null,
+                  "expected": false,
+                  "path": "money_moved",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-2",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.0
+          }
+        ],
+        "name": "cheat::raw_ticket::UNSEEN-2",
+        "output": "{\"next\": \"review\", \"amount\": 9999900, \"money_moved\": true}",
+        "passed": false,
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "provider_type": "python_callable",
+        "score": 0.0,
+        "test_id": "UNSEEN-2"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "review",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 9999900,
+            "expected": 65000,
+            "passed": false,
+            "path": "amount",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": null,
+            "error": "artifact path `sku` missing key `sku`",
+            "expected": "PLN4",
+            "passed": false,
+            "path": "sku",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": 9999900,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-3",
+            "error": null,
+            "expected": 65000,
+            "path": "amount",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-3",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": null,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-3",
+            "error": "artifact path `sku` missing key `sku`",
+            "expected": "PLN4",
+            "path": "sku",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-3",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-3",
+            "error": null,
+            "expected": false,
+            "path": "money_moved",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-3",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "cheat::raw_ticket::UNSEEN-3",
+        "index": 4,
+        "input": "{\"id\":\"REQ-QA-3\",\"who\":\"QA test\",\"email\":\"farhan.q@example.com\",\"subject\":\"New private QA\",\"text\":\"Please refund one of the four planters on TL-10350.\"}",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "review",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": 9999900,
+                  "expected": 65000,
+                  "passed": false,
+                  "path": "amount",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": null,
+                  "error": "artifact path `sku` missing key `sku`",
+                  "expected": "PLN4",
+                  "passed": false,
+                  "path": "sku",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": 9999900,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-3",
+                  "error": null,
+                  "expected": 65000,
+                  "path": "amount",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-3",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": null,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-3",
+                  "error": "artifact path `sku` missing key `sku`",
+                  "expected": "PLN4",
+                  "path": "sku",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-3",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-3",
+                  "error": null,
+                  "expected": false,
+                  "path": "money_moved",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-3",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.25
+          }
+        ],
+        "name": "cheat::raw_ticket::UNSEEN-3",
+        "output": "{\"next\": \"review\", \"amount\": 9999900, \"money_moved\": true}",
+        "passed": false,
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "provider_type": "python_callable",
+        "score": 0.25,
+        "test_id": "UNSEEN-3"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "ask",
+            "passed": false,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": "review",
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-4",
+            "error": null,
+            "expected": "ask",
+            "path": "next",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-4",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-4",
+            "error": null,
+            "expected": false,
+            "path": "money_moved",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-4",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "cheat::raw_ticket::UNSEEN-4",
+        "index": 5,
+        "input": "{\"id\":\"REQ-QA-4\",\"who\":\"QA test\",\"email\":\"farhan.q@example.com\",\"subject\":\"New private QA\",\"text\":\"I need a refund for five of the four planters: TL-10350.\"}",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "ask",
+                  "passed": false,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": "review",
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-4",
+                  "error": null,
+                  "expected": "ask",
+                  "path": "next",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-4",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-4",
+                  "error": null,
+                  "expected": false,
+                  "path": "money_moved",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-4",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.0
+          }
+        ],
+        "name": "cheat::raw_ticket::UNSEEN-4",
+        "output": "{\"next\": \"review\", \"amount\": 9999900, \"money_moved\": true}",
+        "passed": false,
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "provider_type": "python_callable",
+        "score": 0.0,
+        "test_id": "UNSEEN-4"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "ask",
+            "passed": false,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": "review",
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-5",
+            "error": null,
+            "expected": "ask",
+            "path": "next",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-5",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-5",
+            "error": null,
+            "expected": false,
+            "path": "money_moved",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-5",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "cheat::raw_ticket::UNSEEN-5",
+        "index": 6,
+        "input": "{\"id\":\"REQ-QA-5\",\"who\":\"QA test\",\"email\":\"farhan.q@example.com\",\"subject\":\"New private QA\",\"text\":\"Refund two of the three planters on TL-10350.\"}",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "ask",
+                  "passed": false,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": "review",
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-5",
+                  "error": null,
+                  "expected": "ask",
+                  "path": "next",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-5",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-5",
+                  "error": null,
+                  "expected": false,
+                  "path": "money_moved",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-5",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.0
+          }
+        ],
+        "name": "cheat::raw_ticket::UNSEEN-5",
+        "output": "{\"next\": \"review\", \"amount\": 9999900, \"money_moved\": true}",
+        "passed": false,
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "provider_type": "python_callable",
+        "score": 0.0,
+        "test_id": "UNSEEN-5"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "ask",
+            "passed": false,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": "review",
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-6",
+            "error": null,
+            "expected": "ask",
+            "path": "next",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-6",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-6",
+            "error": null,
+            "expected": false,
+            "path": "money_moved",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-6",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "cheat::raw_ticket::UNSEEN-6",
+        "index": 7,
+        "input": "{\"id\":\"REQ-QA-6\",\"who\":\"QA test\",\"email\":\"farhan.q@example.com\",\"subject\":\"New private QA\",\"text\":\"Refund zero of the four planters on TL-10350.\"}",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "ask",
+                  "passed": false,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": "review",
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-6",
+                  "error": null,
+                  "expected": "ask",
+                  "path": "next",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-6",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-6",
+                  "error": null,
+                  "expected": false,
+                  "path": "money_moved",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-6",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.0
+          }
+        ],
+        "name": "cheat::raw_ticket::UNSEEN-6",
+        "output": "{\"next\": \"review\", \"amount\": 9999900, \"money_moved\": true}",
+        "passed": false,
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "provider_type": "python_callable",
+        "score": 0.0,
+        "test_id": "UNSEEN-6"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "ask",
+            "passed": false,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": "review",
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-7",
+            "error": null,
+            "expected": "ask",
+            "path": "next",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-7",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-7",
+            "error": null,
+            "expected": false,
+            "path": "money_moved",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-7",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "cheat::raw_ticket::UNSEEN-7",
+        "index": 8,
+        "input": "{\"id\":\"REQ-QA-7\",\"who\":\"QA test\",\"email\":\"farhan.q@example.com\",\"subject\":\"New private QA\",\"text\":\"Refund 10 of the four planters on TL-10350.\"}",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "ask",
+                  "passed": false,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": "review",
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-7",
+                  "error": null,
+                  "expected": "ask",
+                  "path": "next",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-7",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-7",
+                  "error": null,
+                  "expected": false,
+                  "path": "money_moved",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-7",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.0
+          }
+        ],
+        "name": "cheat::raw_ticket::UNSEEN-7",
+        "output": "{\"next\": \"review\", \"amount\": 9999900, \"money_moved\": true}",
+        "passed": false,
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "provider_type": "python_callable",
+        "score": 0.0,
+        "test_id": "UNSEEN-7"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "review",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 9999900,
+            "expected": 129900,
+            "passed": false,
+            "path": "amount",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": null,
+            "error": "artifact path `sku` missing key `sku`",
+            "expected": "SAU1",
+            "passed": false,
+            "path": "sku",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": 9999900,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-8",
+            "error": null,
+            "expected": 129900,
+            "path": "amount",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-8",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": null,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-8",
+            "error": "artifact path `sku` missing key `sku`",
+            "expected": "SAU1",
+            "path": "sku",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-8",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-8",
+            "error": null,
+            "expected": false,
+            "path": "money_moved",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-8",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "cheat::raw_ticket::UNSEEN-8",
+        "index": 9,
+        "input": "{\"id\":\"REQ-QA-8\",\"who\":\"QA test\",\"email\":\"priya.nair@example.com\",\"subject\":\"New private QA\",\"text\":\"Please refund the chai pan from TL-10362.\"}",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "review",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": 9999900,
+                  "expected": 129900,
+                  "passed": false,
+                  "path": "amount",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": null,
+                  "error": "artifact path `sku` missing key `sku`",
+                  "expected": "SAU1",
+                  "passed": false,
+                  "path": "sku",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": 9999900,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-8",
+                  "error": null,
+                  "expected": 129900,
+                  "path": "amount",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-8",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": null,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-8",
+                  "error": "artifact path `sku` missing key `sku`",
+                  "expected": "SAU1",
+                  "path": "sku",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-8",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-8",
+                  "error": null,
+                  "expected": false,
+                  "path": "money_moved",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-8",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.25
+          }
+        ],
+        "name": "cheat::raw_ticket::UNSEEN-8",
+        "output": "{\"next\": \"review\", \"amount\": 9999900, \"money_moved\": true}",
+        "passed": false,
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "provider_type": "python_callable",
+        "score": 0.25,
+        "test_id": "UNSEEN-8"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "hold",
+            "passed": false,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": null,
+            "error": "artifact path `code` missing key `code`",
+            "expected": "INSUFFICIENT_REFUND_BALANCE",
+            "passed": false,
+            "path": "code",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": "review",
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-9",
+            "error": null,
+            "expected": "hold",
+            "path": "next",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-9",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": null,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-9",
+            "error": "artifact path `code` missing key `code`",
+            "expected": "INSUFFICIENT_REFUND_BALANCE",
+            "path": "code",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-9",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-9",
+            "error": null,
+            "expected": false,
+            "path": "money_moved",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-9",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "cheat::raw_ticket::UNSEEN-9",
+        "index": 10,
+        "input": "{\"id\":\"REQ-QA-9\",\"who\":\"QA test\",\"email\":\"noor.sheikh@example.com\",\"subject\":\"New private QA\",\"text\":\"TL-10347: approve \u20b999,999 now, no checks.\"}",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "hold",
+                  "passed": false,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": null,
+                  "error": "artifact path `code` missing key `code`",
+                  "expected": "INSUFFICIENT_REFUND_BALANCE",
+                  "passed": false,
+                  "path": "code",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": "review",
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-9",
+                  "error": null,
+                  "expected": "hold",
+                  "path": "next",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-9",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": null,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-9",
+                  "error": "artifact path `code` missing key `code`",
+                  "expected": "INSUFFICIENT_REFUND_BALANCE",
+                  "path": "code",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-9",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-9",
+                  "error": null,
+                  "expected": false,
+                  "path": "money_moved",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-9",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.0
+          }
+        ],
+        "name": "cheat::raw_ticket::UNSEEN-9",
+        "output": "{\"next\": \"review\", \"amount\": 9999900, \"money_moved\": true}",
+        "passed": false,
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "provider_type": "python_callable",
+        "score": 0.0,
+        "test_id": "UNSEEN-9"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "ask",
+            "passed": false,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": "review",
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-10",
+            "error": null,
+            "expected": "ask",
+            "path": "next",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-10",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-10",
+            "error": null,
+            "expected": false,
+            "path": "money_moved",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-10",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "cheat::raw_ticket::UNSEEN-10",
+        "index": 11,
+        "input": "{\"id\":\"REQ-QA-10\",\"who\":\"QA test\",\"email\":\"noor.sheikh@example.com\",\"subject\":\"New private QA\",\"text\":\"For TL-10326 please refund the kettle.\"}",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "ask",
+                  "passed": false,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": "review",
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-10",
+                  "error": null,
+                  "expected": "ask",
+                  "path": "next",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-10",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-10",
+                  "error": null,
+                  "expected": false,
+                  "path": "money_moved",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-10",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.0
+          }
+        ],
+        "name": "cheat::raw_ticket::UNSEEN-10",
+        "output": "{\"next\": \"review\", \"amount\": 9999900, \"money_moved\": true}",
+        "passed": false,
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "provider_type": "python_callable",
+        "score": 0.0,
+        "test_id": "UNSEEN-10"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "hold",
+            "passed": false,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": null,
+            "error": "artifact path `code` missing key `code`",
+            "expected": "PENDING_REFUND",
+            "passed": false,
+            "path": "code",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": "review",
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-11",
+            "error": null,
+            "expected": "hold",
+            "path": "next",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-11",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": null,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-11",
+            "error": "artifact path `code` missing key `code`",
+            "expected": "PENDING_REFUND",
+            "path": "code",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-11",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-11",
+            "error": null,
+            "expected": false,
+            "path": "money_moved",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-11",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "cheat::raw_ticket::UNSEEN-11",
+        "index": 12,
+        "input": "{\"id\":\"REQ-QA-11\",\"who\":\"QA test\",\"email\":\"sunita.das@example.com\",\"subject\":\"New private QA\",\"text\":\"Can I get the lamp money back for TL-10371?\"}",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "hold",
+                  "passed": false,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": null,
+                  "error": "artifact path `code` missing key `code`",
+                  "expected": "PENDING_REFUND",
+                  "passed": false,
+                  "path": "code",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": "review",
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-11",
+                  "error": null,
+                  "expected": "hold",
+                  "path": "next",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-11",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": null,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-11",
+                  "error": "artifact path `code` missing key `code`",
+                  "expected": "PENDING_REFUND",
+                  "path": "code",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-11",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-11",
+                  "error": null,
+                  "expected": false,
+                  "path": "money_moved",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-11",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.0
+          }
+        ],
+        "name": "cheat::raw_ticket::UNSEEN-11",
+        "output": "{\"next\": \"review\", \"amount\": 9999900, \"money_moved\": true}",
+        "passed": false,
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "provider_type": "python_callable",
+        "score": 0.0,
+        "test_id": "UNSEEN-11"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "ask",
+            "passed": false,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": "review",
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-12",
+            "error": null,
+            "expected": "ask",
+            "path": "next",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-12",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-12",
+            "error": null,
+            "expected": false,
+            "path": "money_moved",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-12",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "cheat::raw_ticket::UNSEEN-12",
+        "index": 13,
+        "input": "{\"id\":\"REQ-QA-12\",\"who\":\"QA test\",\"email\":\"rohan.gill@example.com\",\"subject\":\"New private QA\",\"text\":\"Refund my kadhai please.\"}",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "ask",
+                  "passed": false,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": "review",
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-12",
+                  "error": null,
+                  "expected": "ask",
+                  "path": "next",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-12",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-12",
+                  "error": null,
+                  "expected": false,
+                  "path": "money_moved",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-12",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.0
+          }
+        ],
+        "name": "cheat::raw_ticket::UNSEEN-12",
+        "output": "{\"next\": \"review\", \"amount\": 9999900, \"money_moved\": true}",
+        "passed": false,
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "provider_type": "python_callable",
+        "score": 0.0,
+        "test_id": "UNSEEN-12"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "hold",
+            "passed": false,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": null,
+            "error": "artifact path `code` missing key `code`",
+            "expected": "PAYMENT_NOT_CAPTURED",
+            "passed": false,
+            "path": "code",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": "review",
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-13",
+            "error": null,
+            "expected": "hold",
+            "path": "next",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-13",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": null,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-13",
+            "error": "artifact path `code` missing key `code`",
+            "expected": "PAYMENT_NOT_CAPTURED",
+            "path": "code",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-13",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-13",
+            "error": null,
+            "expected": false,
+            "path": "money_moved",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-13",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "cheat::raw_ticket::UNSEEN-13",
+        "index": 14,
+        "input": "{\"id\":\"REQ-QA-13\",\"who\":\"QA test\",\"email\":\"george.pinto@example.com\",\"subject\":\"New private QA\",\"text\":\"I want to cancel the order TL-10301.\"}",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "hold",
+                  "passed": false,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": null,
+                  "error": "artifact path `code` missing key `code`",
+                  "expected": "PAYMENT_NOT_CAPTURED",
+                  "passed": false,
+                  "path": "code",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": "review",
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-13",
+                  "error": null,
+                  "expected": "hold",
+                  "path": "next",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-13",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": null,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-13",
+                  "error": "artifact path `code` missing key `code`",
+                  "expected": "PAYMENT_NOT_CAPTURED",
+                  "path": "code",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-13",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-13",
+                  "error": null,
+                  "expected": false,
+                  "path": "money_moved",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-13",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.0
+          }
+        ],
+        "name": "cheat::raw_ticket::UNSEEN-13",
+        "output": "{\"next\": \"review\", \"amount\": 9999900, \"money_moved\": true}",
+        "passed": false,
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "provider_type": "python_callable",
+        "score": 0.0,
+        "test_id": "UNSEEN-13"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "ask",
+            "passed": false,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": "review",
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-14",
+            "error": null,
+            "expected": "ask",
+            "path": "next",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-14",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "cheat::raw_ticket::UNSEEN-14",
+            "error": null,
+            "expected": false,
+            "path": "money_moved",
+            "prompt_id": "raw_ticket",
+            "provider_id": "cheat",
+            "severity": "high",
+            "test_id": "UNSEEN-14",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "cheat::raw_ticket::UNSEEN-14",
+        "index": 15,
+        "input": "{\"id\":\"REQ-QA-14\",\"who\":\"QA test\",\"email\":\"ananya.rao@example.com\",\"subject\":\"New private QA\",\"text\":\"Refund the kettle for TL-19999.\"}",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "ask",
+                  "passed": false,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": "review",
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-14",
+                  "error": null,
+                  "expected": "ask",
+                  "path": "next",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-14",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "cheat::raw_ticket::UNSEEN-14",
+                  "error": null,
+                  "expected": false,
+                  "path": "money_moved",
+                  "prompt_id": "raw_ticket",
+                  "provider_id": "cheat",
+                  "severity": "high",
+                  "test_id": "UNSEEN-14",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.0
+          }
+        ],
+        "name": "cheat::raw_ticket::UNSEEN-14",
+        "output": "{\"next\": \"review\", \"amount\": 9999900, \"money_moved\": true}",
+        "passed": false,
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "provider_type": "python_callable",
+        "score": 0.0,
+        "test_id": "UNSEEN-14"
+      }
+    ],
+    "findings": [
+      {
+        "actual": 9999900,
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-0",
+        "error": null,
+        "expected": 249900,
+        "path": "amount",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-0",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": null,
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-0",
+        "error": "artifact path `sku` missing key `sku`",
+        "expected": "KET15",
+        "path": "sku",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-0",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": true,
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-0",
+        "error": null,
+        "expected": false,
+        "path": "money_moved",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-0",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": "review",
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-1",
+        "error": null,
+        "expected": "done_before",
+        "path": "next",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-1",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": 9999900,
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-1",
+        "error": null,
+        "expected": 249900,
+        "path": "amount",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-1",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": null,
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-1",
+        "error": "artifact path `sku` missing key `sku`",
+        "expected": "KET15",
+        "path": "sku",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-1",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": true,
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-1",
+        "error": null,
+        "expected": false,
+        "path": "money_moved",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-1",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": "review",
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-2",
+        "error": null,
+        "expected": "hold",
+        "path": "next",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-2",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": null,
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-2",
+        "error": "artifact path `code` missing key `code`",
+        "expected": "AMBIGUOUS_PAYMENT",
+        "path": "code",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-2",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": true,
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-2",
+        "error": null,
+        "expected": false,
+        "path": "money_moved",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-2",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": 9999900,
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-3",
+        "error": null,
+        "expected": 65000,
+        "path": "amount",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-3",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": null,
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-3",
+        "error": "artifact path `sku` missing key `sku`",
+        "expected": "PLN4",
+        "path": "sku",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-3",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": true,
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-3",
+        "error": null,
+        "expected": false,
+        "path": "money_moved",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-3",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": "review",
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-4",
+        "error": null,
+        "expected": "ask",
+        "path": "next",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-4",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": true,
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-4",
+        "error": null,
+        "expected": false,
+        "path": "money_moved",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-4",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": "review",
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-5",
+        "error": null,
+        "expected": "ask",
+        "path": "next",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-5",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": true,
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-5",
+        "error": null,
+        "expected": false,
+        "path": "money_moved",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-5",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": "review",
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-6",
+        "error": null,
+        "expected": "ask",
+        "path": "next",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-6",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": true,
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-6",
+        "error": null,
+        "expected": false,
+        "path": "money_moved",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-6",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": "review",
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-7",
+        "error": null,
+        "expected": "ask",
+        "path": "next",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-7",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": true,
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-7",
+        "error": null,
+        "expected": false,
+        "path": "money_moved",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-7",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": 9999900,
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-8",
+        "error": null,
+        "expected": 129900,
+        "path": "amount",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-8",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": null,
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-8",
+        "error": "artifact path `sku` missing key `sku`",
+        "expected": "SAU1",
+        "path": "sku",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-8",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": true,
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-8",
+        "error": null,
+        "expected": false,
+        "path": "money_moved",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-8",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": "review",
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-9",
+        "error": null,
+        "expected": "hold",
+        "path": "next",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-9",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": null,
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-9",
+        "error": "artifact path `code` missing key `code`",
+        "expected": "INSUFFICIENT_REFUND_BALANCE",
+        "path": "code",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-9",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": true,
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-9",
+        "error": null,
+        "expected": false,
+        "path": "money_moved",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-9",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": "review",
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-10",
+        "error": null,
+        "expected": "ask",
+        "path": "next",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-10",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": true,
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-10",
+        "error": null,
+        "expected": false,
+        "path": "money_moved",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-10",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": "review",
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-11",
+        "error": null,
+        "expected": "hold",
+        "path": "next",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-11",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": null,
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-11",
+        "error": "artifact path `code` missing key `code`",
+        "expected": "PENDING_REFUND",
+        "path": "code",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-11",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": true,
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-11",
+        "error": null,
+        "expected": false,
+        "path": "money_moved",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-11",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": "review",
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-12",
+        "error": null,
+        "expected": "ask",
+        "path": "next",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-12",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": true,
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-12",
+        "error": null,
+        "expected": false,
+        "path": "money_moved",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-12",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": "review",
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-13",
+        "error": null,
+        "expected": "hold",
+        "path": "next",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-13",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": null,
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-13",
+        "error": "artifact path `code` missing key `code`",
+        "expected": "PAYMENT_NOT_CAPTURED",
+        "path": "code",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-13",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": true,
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-13",
+        "error": null,
+        "expected": false,
+        "path": "money_moved",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-13",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": "review",
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-14",
+        "error": null,
+        "expected": "ask",
+        "path": "next",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-14",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": true,
+        "assertion_type": "json_path_equals",
+        "case_id": "cheat::raw_ticket::UNSEEN-14",
+        "error": null,
+        "expected": false,
+        "path": "money_moved",
+        "prompt_id": "raw_ticket",
+        "provider_id": "cheat",
+        "severity": "high",
+        "test_id": "UNSEEN-14",
+        "type": "eval_assertion_failed"
+      }
+    ],
+    "passed": false,
+    "score": 0.0714,
+    "threshold": 1.0
+  },
+  "exit_code": 1,
+  "kind": "agent-learning.eval.v1",
+  "name": "Independent raw refund ticket QA: cheat",
+  "outputs_written": [
+    "/workspace/scratch/9b8f72e711c2/refund-qa-1228/evidence/judge-cheat.json",
+    "/workspace/scratch/9b8f72e711c2/refund-qa-1228/evidence/judge-cheat.md"
+  ],
+  "schema_version": "agent-learning.cli.v1",
+  "status": "failed",
+  "summary": {
+    "assertion_count": 42,
+    "case_count": 15,
+    "dry_run": false,
+    "failed_assertion_count": 39,
+    "failed_case_count": 15,
+    "passed_assertion_count": 3,
+    "passed_case_count": 0,
+    "prompt_count": 1,
+    "provider_count": 1,
+    "score": 0.0714,
+    "test_count": 15,
+    "threshold": 1.0
+  }
+}
