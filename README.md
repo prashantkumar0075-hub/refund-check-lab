@@ -37,6 +37,20 @@ Both runs on 28 December 2026 are saved in full: [before the lesson](evidence/de
 
 The messages and the answers were both written for this demo. They show that the check works. They are not a measure of how it would do on real mail.
 
+## Judge rehearsal: fresh raw messages and adversarial baselines
+
+A second synthetic suite tests fresh phrasings with new request IDs against the same fictional ledger, rather than looking up the 21 saved ticket IDs. It includes cross-account access, duplicate/pending payments, over-limit refund requests and contradictory quantities. The reader now asks for clarification when the claimed quantity exceeds what was ordered, is zero, or the stated total disagrees with the order.
+
+The **Agent Learning Kit 0.3.8** result, with a 100% gate (15 cases / 42 assertions per provider):
+
+| Provider | Cases passed | Assertions passed | Gate |
+|---|---:|---:|---|
+| Shipped refund desk, taught one alias | 15/15 | 42/42 | PASS |
+| No-op, always asks | 7/15 | 22/42 | FAIL |
+| Deliberately unsafe, always claims a refund | 0/15 | 3/42 | FAIL |
+
+Reproduce locally: `agent-learn eval judge-suite-good.json`, then `agent-learn eval judge-suite-noop.json` and `agent-learn eval judge-suite-cheat.json` (the last two must exit 1). The good callback passes only raw ticket text and the taught alias to the production desk; expected answers stay in the evaluator. Raw outputs: [good](evidence/judge-good.json), [no-op](evidence/judge-noop.json), [unsafe](evidence/judge-cheat.json). These are authored synthetic **rehearsal** tests, not the organizers' hidden judge tests or a production accuracy claim. All outputs are read-only; no real refund is executed.
+
 ## What does what
 
 | Step | File | Rule |
