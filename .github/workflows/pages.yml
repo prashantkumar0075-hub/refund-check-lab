@@ -2,6 +2,7 @@ name: Test and publish the desk
 on:
   push:
     branches: [main]
+  workflow_dispatch:
 permissions:
   contents: read
   pages: write
