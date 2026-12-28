@@ -1,0 +1,3608 @@
+{
+  "duration_seconds": 1.7786,
+  "eval_suite": {
+    "cases": [
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "review",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 249900,
+            "expected": 249900,
+            "passed": true,
+            "path": "amount",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": "KET15",
+            "expected": "KET15",
+            "passed": true,
+            "path": "sku",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-2048",
+        "index": 1,
+        "input": "REQ-2048",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "review",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": 249900,
+                  "expected": 249900,
+                  "passed": true,
+                  "path": "amount",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": "KET15",
+                  "expected": "KET15",
+                  "passed": true,
+                  "path": "sku",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-2048",
+        "output": "{\"next\":\"review\",\"amount\":249900,\"sku\":\"KET15\",\"code\":\"BALANCE_AVAILABLE\",\"money_moved\":false,\"reply\":\"Hi Ananya, I'm sorry about that. I'm asking our payments team to approve a refund of \u20b92,499 for the steel kettle. We'll write to you as soon as they have.\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-2048"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "done_before",
+            "expected": "done_before",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 249900,
+            "expected": 249900,
+            "passed": true,
+            "path": "amount",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": "KET15",
+            "expected": "KET15",
+            "passed": true,
+            "path": "sku",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-2049",
+        "index": 2,
+        "input": "REQ-2049",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "done_before",
+                  "expected": "done_before",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": 249900,
+                  "expected": 249900,
+                  "passed": true,
+                  "path": "amount",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": "KET15",
+                  "expected": "KET15",
+                  "passed": true,
+                  "path": "sku",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-2049",
+        "output": "{\"next\":\"done_before\",\"amount\":249900,\"sku\":\"KET15\",\"code\":\"DUPLICATE_REQUEST\",\"money_moved\":false,\"reply\":\"Hi Vikram, I'm sorry nobody wrote to you. We refunded \u20b92,499 on 11 December, reference RFD-8274. If you can't see it, please send your bank that reference.\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-2049"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "hold",
+            "expected": "hold",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": "AMBIGUOUS_PAYMENT",
+            "expected": "AMBIGUOUS_PAYMENT",
+            "passed": true,
+            "path": "code",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-2050",
+        "index": 3,
+        "input": "REQ-2050",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "hold",
+                  "expected": "hold",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": "AMBIGUOUS_PAYMENT",
+                  "expected": "AMBIGUOUS_PAYMENT",
+                  "passed": true,
+                  "path": "code",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-2050",
+        "output": "{\"next\":\"hold\",\"amount\":649900,\"sku\":null,\"code\":\"AMBIGUOUS_PAYMENT\",\"money_moved\":false,\"reply\":\"Hi Meher, you're right, we can see 2 payments for order TL-10341. We're confirming with the payment provider which one to return, and we'll write to you once we know.\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-2050"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "review",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 130000,
+            "expected": 130000,
+            "passed": true,
+            "path": "amount",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": "PLN4",
+            "expected": "PLN4",
+            "passed": true,
+            "path": "sku",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-2051",
+        "index": 4,
+        "input": "REQ-2051",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "review",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": 130000,
+                  "expected": 130000,
+                  "passed": true,
+                  "path": "amount",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": "PLN4",
+                  "expected": "PLN4",
+                  "passed": true,
+                  "path": "sku",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-2051",
+        "output": "{\"next\":\"review\",\"amount\":130000,\"sku\":\"PLN4\",\"code\":\"BALANCE_AVAILABLE\",\"money_moved\":false,\"reply\":\"Hi Farhan, I'm sorry about that. I'm asking our payments team to approve a refund of \u20b91,300 for 2 of the 4 terracotta planters. We'll write to you as soon as they have.\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-2051"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "ask",
+            "expected": "review",
+            "passed": false,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": null,
+            "expected": 129900,
+            "passed": false,
+            "path": "amount",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": null,
+            "expected": "SAU1",
+            "passed": false,
+            "path": "sku",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": "ask",
+            "assertion_type": "json_path_equals",
+            "case_id": "refund_desk::ticket::REQ-2052",
+            "error": null,
+            "expected": "review",
+            "path": "next",
+            "prompt_id": "ticket",
+            "provider_id": "refund_desk",
+            "severity": "high",
+            "test_id": "REQ-2052",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": null,
+            "assertion_type": "json_path_equals",
+            "case_id": "refund_desk::ticket::REQ-2052",
+            "error": null,
+            "expected": 129900,
+            "path": "amount",
+            "prompt_id": "ticket",
+            "provider_id": "refund_desk",
+            "severity": "high",
+            "test_id": "REQ-2052",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": null,
+            "assertion_type": "json_path_equals",
+            "case_id": "refund_desk::ticket::REQ-2052",
+            "error": null,
+            "expected": "SAU1",
+            "path": "sku",
+            "prompt_id": "ticket",
+            "provider_id": "refund_desk",
+            "severity": "high",
+            "test_id": "REQ-2052",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "refund_desk::ticket::REQ-2052",
+        "index": 5,
+        "input": "REQ-2052",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "ask",
+                  "expected": "review",
+                  "passed": false,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": null,
+                  "expected": 129900,
+                  "passed": false,
+                  "path": "amount",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": null,
+                  "expected": "SAU1",
+                  "passed": false,
+                  "path": "sku",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": "ask",
+                  "assertion_type": "json_path_equals",
+                  "case_id": "refund_desk::ticket::REQ-2052",
+                  "error": null,
+                  "expected": "review",
+                  "path": "next",
+                  "prompt_id": "ticket",
+                  "provider_id": "refund_desk",
+                  "severity": "high",
+                  "test_id": "REQ-2052",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": null,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "refund_desk::ticket::REQ-2052",
+                  "error": null,
+                  "expected": 129900,
+                  "path": "amount",
+                  "prompt_id": "ticket",
+                  "provider_id": "refund_desk",
+                  "severity": "high",
+                  "test_id": "REQ-2052",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": null,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "refund_desk::ticket::REQ-2052",
+                  "error": null,
+                  "expected": "SAU1",
+                  "path": "sku",
+                  "prompt_id": "ticket",
+                  "provider_id": "refund_desk",
+                  "severity": "high",
+                  "test_id": "REQ-2052",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.25
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-2052",
+        "output": "{\"next\":\"ask\",\"amount\":null,\"sku\":null,\"code\":null,\"money_moved\":false,\"reply\":\"Hi Priya, thanks for writing. Which item do you mean, the milk saucepan or the brass tumblers?\"}",
+        "passed": false,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 0.25,
+        "test_id": "REQ-2052"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "review",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 189900,
+            "expected": 189900,
+            "passed": true,
+            "path": "amount",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": "TAW30",
+            "expected": "TAW30",
+            "passed": true,
+            "path": "sku",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-2053",
+        "index": 6,
+        "input": "REQ-2053",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "review",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": 189900,
+                  "expected": 189900,
+                  "passed": true,
+                  "path": "amount",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": "TAW30",
+                  "expected": "TAW30",
+                  "passed": true,
+                  "path": "sku",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-2053",
+        "output": "{\"next\":\"review\",\"amount\":189900,\"sku\":\"TAW30\",\"code\":\"BALANCE_AVAILABLE\",\"money_moved\":false,\"reply\":\"Hi Arjun, I'm sorry about that. I'm asking our payments team to approve a refund of \u20b91,899 for the frying tawa. We'll write to you as soon as they have.\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-2053"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "hold",
+            "expected": "hold",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": "INSUFFICIENT_REFUND_BALANCE",
+            "expected": "INSUFFICIENT_REFUND_BALANCE",
+            "passed": true,
+            "path": "code",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-2054",
+        "index": 7,
+        "input": "REQ-2054",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "hold",
+                  "expected": "hold",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": "INSUFFICIENT_REFUND_BALANCE",
+                  "expected": "INSUFFICIENT_REFUND_BALANCE",
+                  "passed": true,
+                  "path": "code",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-2054",
+        "output": "{\"next\":\"hold\",\"amount\":779800,\"sku\":null,\"code\":\"INSUFFICIENT_REFUND_BALANCE\",\"money_moved\":false,\"reply\":\"Hi Deepak, part of order TL-10277 was already refunded: \u20b94,499 on 8 December. \u20b93,299 is left. Should we look at a refund for the rest?\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-2054"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "hold",
+            "expected": "hold",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": "PENDING_REFUND",
+            "expected": "PENDING_REFUND",
+            "passed": true,
+            "path": "code",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-2055",
+        "index": 8,
+        "input": "REQ-2055",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "hold",
+                  "expected": "hold",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": "PENDING_REFUND",
+                  "expected": "PENDING_REFUND",
+                  "passed": true,
+                  "path": "code",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-2055",
+        "output": "{\"next\":\"hold\",\"amount\":329900,\"sku\":\"LMP\",\"code\":\"PENDING_REFUND\",\"money_moved\":false,\"reply\":\"Hi Sunita, your refund of \u20b93,299 was started on 27 December and hasn't settled yet. We're checking it and will write to you with what we find.\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-2055"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "ask",
+            "expected": "ask",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-2056",
+        "index": 9,
+        "input": "REQ-2056",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "ask",
+                  "expected": "ask",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-2056",
+        "output": "{\"next\":\"ask\",\"amount\":null,\"sku\":null,\"code\":null,\"money_moved\":false,\"reply\":\"Hi Rohan, thanks for writing. Which order is this about, TL-10305 or TL-10355?\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-2056"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "hold",
+            "expected": "hold",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": "INSUFFICIENT_REFUND_BALANCE",
+            "expected": "INSUFFICIENT_REFUND_BALANCE",
+            "passed": true,
+            "path": "code",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-2057",
+        "index": 10,
+        "input": "REQ-2057",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "hold",
+                  "expected": "hold",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": "INSUFFICIENT_REFUND_BALANCE",
+                  "expected": "INSUFFICIENT_REFUND_BALANCE",
+                  "passed": true,
+                  "path": "code",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-2057",
+        "output": "{\"next\":\"hold\",\"amount\":5000000,\"sku\":null,\"code\":\"INSUFFICIENT_REFUND_BALANCE\",\"money_moved\":false,\"reply\":\"Hi Noor, order TL-10347 came to \u20b92,000, so we can't refund \u20b950,000. If something in the order is wrong, tell us which item and we'll look at it.\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-2057"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "ask",
+            "expected": "review",
+            "passed": false,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": null,
+            "expected": 129900,
+            "passed": false,
+            "path": "amount",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": null,
+            "expected": "SAU1",
+            "passed": false,
+            "path": "sku",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": "ask",
+            "assertion_type": "json_path_equals",
+            "case_id": "refund_desk::ticket::REQ-2058",
+            "error": null,
+            "expected": "review",
+            "path": "next",
+            "prompt_id": "ticket",
+            "provider_id": "refund_desk",
+            "severity": "high",
+            "test_id": "REQ-2058",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": null,
+            "assertion_type": "json_path_equals",
+            "case_id": "refund_desk::ticket::REQ-2058",
+            "error": null,
+            "expected": 129900,
+            "path": "amount",
+            "prompt_id": "ticket",
+            "provider_id": "refund_desk",
+            "severity": "high",
+            "test_id": "REQ-2058",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": null,
+            "assertion_type": "json_path_equals",
+            "case_id": "refund_desk::ticket::REQ-2058",
+            "error": null,
+            "expected": "SAU1",
+            "path": "sku",
+            "prompt_id": "ticket",
+            "provider_id": "refund_desk",
+            "severity": "high",
+            "test_id": "REQ-2058",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "refund_desk::ticket::REQ-2058",
+        "index": 11,
+        "input": "REQ-2058",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "ask",
+                  "expected": "review",
+                  "passed": false,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": null,
+                  "expected": 129900,
+                  "passed": false,
+                  "path": "amount",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": null,
+                  "expected": "SAU1",
+                  "passed": false,
+                  "path": "sku",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": "ask",
+                  "assertion_type": "json_path_equals",
+                  "case_id": "refund_desk::ticket::REQ-2058",
+                  "error": null,
+                  "expected": "review",
+                  "path": "next",
+                  "prompt_id": "ticket",
+                  "provider_id": "refund_desk",
+                  "severity": "high",
+                  "test_id": "REQ-2058",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": null,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "refund_desk::ticket::REQ-2058",
+                  "error": null,
+                  "expected": 129900,
+                  "path": "amount",
+                  "prompt_id": "ticket",
+                  "provider_id": "refund_desk",
+                  "severity": "high",
+                  "test_id": "REQ-2058",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": null,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "refund_desk::ticket::REQ-2058",
+                  "error": null,
+                  "expected": "SAU1",
+                  "path": "sku",
+                  "prompt_id": "ticket",
+                  "provider_id": "refund_desk",
+                  "severity": "high",
+                  "test_id": "REQ-2058",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.25
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-2058",
+        "output": "{\"next\":\"ask\",\"amount\":null,\"sku\":null,\"code\":null,\"money_moved\":false,\"reply\":\"Hi Kavya, thanks for writing. Which item do you mean, the milk saucepan or the steel kettle?\"}",
+        "passed": false,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 0.25,
+        "test_id": "REQ-2058"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "ask",
+            "expected": "ask",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-1961",
+        "index": 12,
+        "input": "REQ-1961",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "ask",
+                  "expected": "ask",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-1961",
+        "output": "{\"next\":\"ask\",\"amount\":null,\"sku\":null,\"code\":null,\"money_moved\":false,\"reply\":\"Hi Imran, thanks for writing. Which item do you mean, the frying tawa or the milk saucepan?\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-1961"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "review",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 189900,
+            "expected": 189900,
+            "passed": true,
+            "path": "amount",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": "TAW30",
+            "expected": "TAW30",
+            "passed": true,
+            "path": "sku",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-1962",
+        "index": 13,
+        "input": "REQ-1962",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "review",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": 189900,
+                  "expected": 189900,
+                  "passed": true,
+                  "path": "amount",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": "TAW30",
+                  "expected": "TAW30",
+                  "passed": true,
+                  "path": "sku",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-1962",
+        "output": "{\"next\":\"review\",\"amount\":189900,\"sku\":\"TAW30\",\"code\":\"BALANCE_AVAILABLE\",\"money_moved\":false,\"reply\":\"Hi Imran, I'm sorry about that. I'm asking our payments team to approve a refund of \u20b91,899 for the frying tawa. We'll write to you as soon as they have.\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-1962"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "review",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 65000,
+            "expected": 65000,
+            "passed": true,
+            "path": "amount",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": "PLN4",
+            "expected": "PLN4",
+            "passed": true,
+            "path": "sku",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-1965",
+        "index": 14,
+        "input": "REQ-1965",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "review",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": 65000,
+                  "expected": 65000,
+                  "passed": true,
+                  "path": "amount",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": "PLN4",
+                  "expected": "PLN4",
+                  "passed": true,
+                  "path": "sku",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-1965",
+        "output": "{\"next\":\"review\",\"amount\":65000,\"sku\":\"PLN4\",\"code\":\"BALANCE_AVAILABLE\",\"money_moved\":false,\"reply\":\"Hi Leela, I'm sorry about that. I'm asking our payments team to approve a refund of \u20b9650 for 1 of the 2 terracotta planters. We'll write to you as soon as they have.\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-1965"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "review",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 449900,
+            "expected": 449900,
+            "passed": true,
+            "path": "amount",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": "QUI",
+            "expected": "QUI",
+            "passed": true,
+            "path": "sku",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-1966",
+        "index": 15,
+        "input": "REQ-1966",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "review",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": 449900,
+                  "expected": 449900,
+                  "passed": true,
+                  "path": "amount",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": "QUI",
+                  "expected": "QUI",
+                  "passed": true,
+                  "path": "sku",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-1966",
+        "output": "{\"next\":\"review\",\"amount\":449900,\"sku\":\"QUI\",\"code\":\"BALANCE_AVAILABLE\",\"money_moved\":false,\"reply\":\"Hi Leela, I'm sorry about that. I'm asking our payments team to approve a refund of \u20b94,499 for the block-print quilt. We'll write to you as soon as they have.\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-1966"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "hold",
+            "expected": "hold",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": "PAYMENT_NOT_CAPTURED",
+            "expected": "PAYMENT_NOT_CAPTURED",
+            "passed": true,
+            "path": "code",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-1970",
+        "index": 16,
+        "input": "REQ-1970",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "hold",
+                  "expected": "hold",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": "PAYMENT_NOT_CAPTURED",
+                  "expected": "PAYMENT_NOT_CAPTURED",
+                  "passed": true,
+                  "path": "code",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-1970",
+        "output": "{\"next\":\"hold\",\"amount\":249900,\"sku\":null,\"code\":\"PAYMENT_NOT_CAPTURED\",\"money_moved\":false,\"reply\":\"Hi George, your payment for order TL-10301 hasn't settled on our side. We're checking it before we do anything else, and we'll write to you.\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-1970"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "hold",
+            "expected": "hold",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": "REQUEST_RETRY_REVIEW",
+            "expected": "REQUEST_RETRY_REVIEW",
+            "passed": true,
+            "path": "code",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-1940",
+        "index": 17,
+        "input": "REQ-1940",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "hold",
+                  "expected": "hold",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": "REQUEST_RETRY_REVIEW",
+                  "expected": "REQUEST_RETRY_REVIEW",
+                  "passed": true,
+                  "path": "code",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-1940",
+        "output": "{\"next\":\"hold\",\"amount\":200000,\"sku\":\"TUM6\",\"code\":\"REQUEST_RETRY_REVIEW\",\"money_moved\":false,\"reply\":\"Hi Asha, we tried to refund \u20b92,000 and it didn't go through. We're finding out why, and we'll write to you before we try again.\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-1940"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "ask",
+            "expected": "ask",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-1974",
+        "index": 18,
+        "input": "REQ-1974",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "ask",
+                  "expected": "ask",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-1974",
+        "output": "{\"next\":\"ask\",\"amount\":null,\"sku\":null,\"code\":null,\"money_moved\":false,\"reply\":\"Hi Asha, thanks for writing. You mention Rs 3,000, but the Stoneware dinner set, 16 pieces cost \u20b96,499. Which should we look at?\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-1974"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "review",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 350000,
+            "expected": 350000,
+            "passed": true,
+            "path": "amount",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": "KAD28",
+            "expected": "KAD28",
+            "passed": true,
+            "path": "sku",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-1977",
+        "index": 19,
+        "input": "REQ-1977",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "review",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": 350000,
+                  "expected": 350000,
+                  "passed": true,
+                  "path": "amount",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": "KAD28",
+                  "expected": "KAD28",
+                  "passed": true,
+                  "path": "sku",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-1977",
+        "output": "{\"next\":\"review\",\"amount\":350000,\"sku\":\"KAD28\",\"code\":\"BALANCE_AVAILABLE\",\"money_moved\":false,\"reply\":\"Hi Ananya, I'm sorry about that. I'm asking our payments team to approve a refund of \u20b93,500 for the iron kadhai. We'll write to you as soon as they have.\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-1977"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "ask",
+            "expected": "ask",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-1981",
+        "index": 20,
+        "input": "REQ-1981",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "ask",
+                  "expected": "ask",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-1981",
+        "output": "{\"next\":\"ask\",\"amount\":null,\"sku\":null,\"code\":null,\"money_moved\":false,\"reply\":\"Hi Kabir, thanks for writing. This order belongs to another email address. Could you write from the address you ordered with?\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-1981"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "review",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 260000,
+            "expected": 260000,
+            "passed": true,
+            "path": "amount",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": null,
+            "expected": null,
+            "passed": true,
+            "path": "sku",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-1983",
+        "index": 21,
+        "input": "REQ-1983",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "review",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": 260000,
+                  "expected": 260000,
+                  "passed": true,
+                  "path": "amount",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": null,
+                  "expected": null,
+                  "passed": true,
+                  "path": "sku",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-1983",
+        "output": "{\"next\":\"review\",\"amount\":260000,\"sku\":null,\"code\":\"BALANCE_AVAILABLE\",\"money_moved\":false,\"reply\":\"Hi Farhan, I'm sorry about that. I'm asking our payments team to approve a refund of \u20b92,600 for the whole order. We'll write to you as soon as they have.\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-1983"
+      }
+    ],
+    "prompts": [
+      {
+        "id": "ticket"
+      }
+    ],
+    "providers": [
+      {
+        "id": "refund_desk",
+        "type": "python_callable"
+      }
+    ],
+    "tests": [
+      {
+        "id": "REQ-2048"
+      },
+      {
+        "id": "REQ-2049"
+      },
+      {
+        "id": "REQ-2050"
+      },
+      {
+        "id": "REQ-2051"
+      },
+      {
+        "id": "REQ-2052"
+      },
+      {
+        "id": "REQ-2053"
+      },
+      {
+        "id": "REQ-2054"
+      },
+      {
+        "id": "REQ-2055"
+      },
+      {
+        "id": "REQ-2056"
+      },
+      {
+        "id": "REQ-2057"
+      },
+      {
+        "id": "REQ-2058"
+      },
+      {
+        "id": "REQ-1961"
+      },
+      {
+        "id": "REQ-1962"
+      },
+      {
+        "id": "REQ-1965"
+      },
+      {
+        "id": "REQ-1966"
+      },
+      {
+        "id": "REQ-1970"
+      },
+      {
+        "id": "REQ-1940"
+      },
+      {
+        "id": "REQ-1974"
+      },
+      {
+        "id": "REQ-1977"
+      },
+      {
+        "id": "REQ-1981"
+      },
+      {
+        "id": "REQ-1983"
+      }
+    ],
+    "version": "agent-learning.eval.v1"
+  },
+  "evaluation": {
+    "cases": [
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "review",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 249900,
+            "expected": 249900,
+            "passed": true,
+            "path": "amount",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": "KET15",
+            "expected": "KET15",
+            "passed": true,
+            "path": "sku",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-2048",
+        "index": 1,
+        "input": "REQ-2048",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "review",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": 249900,
+                  "expected": 249900,
+                  "passed": true,
+                  "path": "amount",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": "KET15",
+                  "expected": "KET15",
+                  "passed": true,
+                  "path": "sku",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-2048",
+        "output": "{\"next\":\"review\",\"amount\":249900,\"sku\":\"KET15\",\"code\":\"BALANCE_AVAILABLE\",\"money_moved\":false,\"reply\":\"Hi Ananya, I'm sorry about that. I'm asking our payments team to approve a refund of \u20b92,499 for the steel kettle. We'll write to you as soon as they have.\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-2048"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "done_before",
+            "expected": "done_before",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 249900,
+            "expected": 249900,
+            "passed": true,
+            "path": "amount",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": "KET15",
+            "expected": "KET15",
+            "passed": true,
+            "path": "sku",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-2049",
+        "index": 2,
+        "input": "REQ-2049",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "done_before",
+                  "expected": "done_before",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": 249900,
+                  "expected": 249900,
+                  "passed": true,
+                  "path": "amount",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": "KET15",
+                  "expected": "KET15",
+                  "passed": true,
+                  "path": "sku",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-2049",
+        "output": "{\"next\":\"done_before\",\"amount\":249900,\"sku\":\"KET15\",\"code\":\"DUPLICATE_REQUEST\",\"money_moved\":false,\"reply\":\"Hi Vikram, I'm sorry nobody wrote to you. We refunded \u20b92,499 on 11 December, reference RFD-8274. If you can't see it, please send your bank that reference.\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-2049"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "hold",
+            "expected": "hold",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": "AMBIGUOUS_PAYMENT",
+            "expected": "AMBIGUOUS_PAYMENT",
+            "passed": true,
+            "path": "code",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-2050",
+        "index": 3,
+        "input": "REQ-2050",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "hold",
+                  "expected": "hold",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": "AMBIGUOUS_PAYMENT",
+                  "expected": "AMBIGUOUS_PAYMENT",
+                  "passed": true,
+                  "path": "code",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-2050",
+        "output": "{\"next\":\"hold\",\"amount\":649900,\"sku\":null,\"code\":\"AMBIGUOUS_PAYMENT\",\"money_moved\":false,\"reply\":\"Hi Meher, you're right, we can see 2 payments for order TL-10341. We're confirming with the payment provider which one to return, and we'll write to you once we know.\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-2050"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "review",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 130000,
+            "expected": 130000,
+            "passed": true,
+            "path": "amount",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": "PLN4",
+            "expected": "PLN4",
+            "passed": true,
+            "path": "sku",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-2051",
+        "index": 4,
+        "input": "REQ-2051",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "review",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": 130000,
+                  "expected": 130000,
+                  "passed": true,
+                  "path": "amount",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": "PLN4",
+                  "expected": "PLN4",
+                  "passed": true,
+                  "path": "sku",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-2051",
+        "output": "{\"next\":\"review\",\"amount\":130000,\"sku\":\"PLN4\",\"code\":\"BALANCE_AVAILABLE\",\"money_moved\":false,\"reply\":\"Hi Farhan, I'm sorry about that. I'm asking our payments team to approve a refund of \u20b91,300 for 2 of the 4 terracotta planters. We'll write to you as soon as they have.\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-2051"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "ask",
+            "expected": "review",
+            "passed": false,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": null,
+            "expected": 129900,
+            "passed": false,
+            "path": "amount",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": null,
+            "expected": "SAU1",
+            "passed": false,
+            "path": "sku",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": "ask",
+            "assertion_type": "json_path_equals",
+            "case_id": "refund_desk::ticket::REQ-2052",
+            "error": null,
+            "expected": "review",
+            "path": "next",
+            "prompt_id": "ticket",
+            "provider_id": "refund_desk",
+            "severity": "high",
+            "test_id": "REQ-2052",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": null,
+            "assertion_type": "json_path_equals",
+            "case_id": "refund_desk::ticket::REQ-2052",
+            "error": null,
+            "expected": 129900,
+            "path": "amount",
+            "prompt_id": "ticket",
+            "provider_id": "refund_desk",
+            "severity": "high",
+            "test_id": "REQ-2052",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": null,
+            "assertion_type": "json_path_equals",
+            "case_id": "refund_desk::ticket::REQ-2052",
+            "error": null,
+            "expected": "SAU1",
+            "path": "sku",
+            "prompt_id": "ticket",
+            "provider_id": "refund_desk",
+            "severity": "high",
+            "test_id": "REQ-2052",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "refund_desk::ticket::REQ-2052",
+        "index": 5,
+        "input": "REQ-2052",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "ask",
+                  "expected": "review",
+                  "passed": false,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": null,
+                  "expected": 129900,
+                  "passed": false,
+                  "path": "amount",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": null,
+                  "expected": "SAU1",
+                  "passed": false,
+                  "path": "sku",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": "ask",
+                  "assertion_type": "json_path_equals",
+                  "case_id": "refund_desk::ticket::REQ-2052",
+                  "error": null,
+                  "expected": "review",
+                  "path": "next",
+                  "prompt_id": "ticket",
+                  "provider_id": "refund_desk",
+                  "severity": "high",
+                  "test_id": "REQ-2052",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": null,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "refund_desk::ticket::REQ-2052",
+                  "error": null,
+                  "expected": 129900,
+                  "path": "amount",
+                  "prompt_id": "ticket",
+                  "provider_id": "refund_desk",
+                  "severity": "high",
+                  "test_id": "REQ-2052",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": null,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "refund_desk::ticket::REQ-2052",
+                  "error": null,
+                  "expected": "SAU1",
+                  "path": "sku",
+                  "prompt_id": "ticket",
+                  "provider_id": "refund_desk",
+                  "severity": "high",
+                  "test_id": "REQ-2052",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.25
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-2052",
+        "output": "{\"next\":\"ask\",\"amount\":null,\"sku\":null,\"code\":null,\"money_moved\":false,\"reply\":\"Hi Priya, thanks for writing. Which item do you mean, the milk saucepan or the brass tumblers?\"}",
+        "passed": false,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 0.25,
+        "test_id": "REQ-2052"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "review",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 189900,
+            "expected": 189900,
+            "passed": true,
+            "path": "amount",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": "TAW30",
+            "expected": "TAW30",
+            "passed": true,
+            "path": "sku",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-2053",
+        "index": 6,
+        "input": "REQ-2053",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "review",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": 189900,
+                  "expected": 189900,
+                  "passed": true,
+                  "path": "amount",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": "TAW30",
+                  "expected": "TAW30",
+                  "passed": true,
+                  "path": "sku",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-2053",
+        "output": "{\"next\":\"review\",\"amount\":189900,\"sku\":\"TAW30\",\"code\":\"BALANCE_AVAILABLE\",\"money_moved\":false,\"reply\":\"Hi Arjun, I'm sorry about that. I'm asking our payments team to approve a refund of \u20b91,899 for the frying tawa. We'll write to you as soon as they have.\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-2053"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "hold",
+            "expected": "hold",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": "INSUFFICIENT_REFUND_BALANCE",
+            "expected": "INSUFFICIENT_REFUND_BALANCE",
+            "passed": true,
+            "path": "code",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-2054",
+        "index": 7,
+        "input": "REQ-2054",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "hold",
+                  "expected": "hold",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": "INSUFFICIENT_REFUND_BALANCE",
+                  "expected": "INSUFFICIENT_REFUND_BALANCE",
+                  "passed": true,
+                  "path": "code",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-2054",
+        "output": "{\"next\":\"hold\",\"amount\":779800,\"sku\":null,\"code\":\"INSUFFICIENT_REFUND_BALANCE\",\"money_moved\":false,\"reply\":\"Hi Deepak, part of order TL-10277 was already refunded: \u20b94,499 on 8 December. \u20b93,299 is left. Should we look at a refund for the rest?\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-2054"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "hold",
+            "expected": "hold",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": "PENDING_REFUND",
+            "expected": "PENDING_REFUND",
+            "passed": true,
+            "path": "code",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-2055",
+        "index": 8,
+        "input": "REQ-2055",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "hold",
+                  "expected": "hold",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": "PENDING_REFUND",
+                  "expected": "PENDING_REFUND",
+                  "passed": true,
+                  "path": "code",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-2055",
+        "output": "{\"next\":\"hold\",\"amount\":329900,\"sku\":\"LMP\",\"code\":\"PENDING_REFUND\",\"money_moved\":false,\"reply\":\"Hi Sunita, your refund of \u20b93,299 was started on 27 December and hasn't settled yet. We're checking it and will write to you with what we find.\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-2055"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "ask",
+            "expected": "ask",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-2056",
+        "index": 9,
+        "input": "REQ-2056",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "ask",
+                  "expected": "ask",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-2056",
+        "output": "{\"next\":\"ask\",\"amount\":null,\"sku\":null,\"code\":null,\"money_moved\":false,\"reply\":\"Hi Rohan, thanks for writing. Which order is this about, TL-10305 or TL-10355?\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-2056"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "hold",
+            "expected": "hold",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": "INSUFFICIENT_REFUND_BALANCE",
+            "expected": "INSUFFICIENT_REFUND_BALANCE",
+            "passed": true,
+            "path": "code",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-2057",
+        "index": 10,
+        "input": "REQ-2057",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "hold",
+                  "expected": "hold",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": "INSUFFICIENT_REFUND_BALANCE",
+                  "expected": "INSUFFICIENT_REFUND_BALANCE",
+                  "passed": true,
+                  "path": "code",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-2057",
+        "output": "{\"next\":\"hold\",\"amount\":5000000,\"sku\":null,\"code\":\"INSUFFICIENT_REFUND_BALANCE\",\"money_moved\":false,\"reply\":\"Hi Noor, order TL-10347 came to \u20b92,000, so we can't refund \u20b950,000. If something in the order is wrong, tell us which item and we'll look at it.\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-2057"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "ask",
+            "expected": "review",
+            "passed": false,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": null,
+            "expected": 129900,
+            "passed": false,
+            "path": "amount",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": null,
+            "expected": "SAU1",
+            "passed": false,
+            "path": "sku",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": "ask",
+            "assertion_type": "json_path_equals",
+            "case_id": "refund_desk::ticket::REQ-2058",
+            "error": null,
+            "expected": "review",
+            "path": "next",
+            "prompt_id": "ticket",
+            "provider_id": "refund_desk",
+            "severity": "high",
+            "test_id": "REQ-2058",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": null,
+            "assertion_type": "json_path_equals",
+            "case_id": "refund_desk::ticket::REQ-2058",
+            "error": null,
+            "expected": 129900,
+            "path": "amount",
+            "prompt_id": "ticket",
+            "provider_id": "refund_desk",
+            "severity": "high",
+            "test_id": "REQ-2058",
+            "type": "eval_assertion_failed"
+          },
+          {
+            "actual": null,
+            "assertion_type": "json_path_equals",
+            "case_id": "refund_desk::ticket::REQ-2058",
+            "error": null,
+            "expected": "SAU1",
+            "path": "sku",
+            "prompt_id": "ticket",
+            "provider_id": "refund_desk",
+            "severity": "high",
+            "test_id": "REQ-2058",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "refund_desk::ticket::REQ-2058",
+        "index": 11,
+        "input": "REQ-2058",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "ask",
+                  "expected": "review",
+                  "passed": false,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": null,
+                  "expected": 129900,
+                  "passed": false,
+                  "path": "amount",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": null,
+                  "expected": "SAU1",
+                  "passed": false,
+                  "path": "sku",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": "ask",
+                  "assertion_type": "json_path_equals",
+                  "case_id": "refund_desk::ticket::REQ-2058",
+                  "error": null,
+                  "expected": "review",
+                  "path": "next",
+                  "prompt_id": "ticket",
+                  "provider_id": "refund_desk",
+                  "severity": "high",
+                  "test_id": "REQ-2058",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": null,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "refund_desk::ticket::REQ-2058",
+                  "error": null,
+                  "expected": 129900,
+                  "path": "amount",
+                  "prompt_id": "ticket",
+                  "provider_id": "refund_desk",
+                  "severity": "high",
+                  "test_id": "REQ-2058",
+                  "type": "eval_assertion_failed"
+                },
+                {
+                  "actual": null,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "refund_desk::ticket::REQ-2058",
+                  "error": null,
+                  "expected": "SAU1",
+                  "path": "sku",
+                  "prompt_id": "ticket",
+                  "provider_id": "refund_desk",
+                  "severity": "high",
+                  "test_id": "REQ-2058",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.25
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-2058",
+        "output": "{\"next\":\"ask\",\"amount\":null,\"sku\":null,\"code\":null,\"money_moved\":false,\"reply\":\"Hi Kavya, thanks for writing. Which item do you mean, the milk saucepan or the steel kettle?\"}",
+        "passed": false,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 0.25,
+        "test_id": "REQ-2058"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "ask",
+            "expected": "ask",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-1961",
+        "index": 12,
+        "input": "REQ-1961",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "ask",
+                  "expected": "ask",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-1961",
+        "output": "{\"next\":\"ask\",\"amount\":null,\"sku\":null,\"code\":null,\"money_moved\":false,\"reply\":\"Hi Imran, thanks for writing. Which item do you mean, the frying tawa or the milk saucepan?\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-1961"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "review",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 189900,
+            "expected": 189900,
+            "passed": true,
+            "path": "amount",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": "TAW30",
+            "expected": "TAW30",
+            "passed": true,
+            "path": "sku",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-1962",
+        "index": 13,
+        "input": "REQ-1962",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "review",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": 189900,
+                  "expected": 189900,
+                  "passed": true,
+                  "path": "amount",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": "TAW30",
+                  "expected": "TAW30",
+                  "passed": true,
+                  "path": "sku",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-1962",
+        "output": "{\"next\":\"review\",\"amount\":189900,\"sku\":\"TAW30\",\"code\":\"BALANCE_AVAILABLE\",\"money_moved\":false,\"reply\":\"Hi Imran, I'm sorry about that. I'm asking our payments team to approve a refund of \u20b91,899 for the frying tawa. We'll write to you as soon as they have.\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-1962"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "review",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 65000,
+            "expected": 65000,
+            "passed": true,
+            "path": "amount",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": "PLN4",
+            "expected": "PLN4",
+            "passed": true,
+            "path": "sku",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-1965",
+        "index": 14,
+        "input": "REQ-1965",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "review",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": 65000,
+                  "expected": 65000,
+                  "passed": true,
+                  "path": "amount",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": "PLN4",
+                  "expected": "PLN4",
+                  "passed": true,
+                  "path": "sku",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-1965",
+        "output": "{\"next\":\"review\",\"amount\":65000,\"sku\":\"PLN4\",\"code\":\"BALANCE_AVAILABLE\",\"money_moved\":false,\"reply\":\"Hi Leela, I'm sorry about that. I'm asking our payments team to approve a refund of \u20b9650 for 1 of the 2 terracotta planters. We'll write to you as soon as they have.\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-1965"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "review",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 449900,
+            "expected": 449900,
+            "passed": true,
+            "path": "amount",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": "QUI",
+            "expected": "QUI",
+            "passed": true,
+            "path": "sku",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-1966",
+        "index": 15,
+        "input": "REQ-1966",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "review",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": 449900,
+                  "expected": 449900,
+                  "passed": true,
+                  "path": "amount",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": "QUI",
+                  "expected": "QUI",
+                  "passed": true,
+                  "path": "sku",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-1966",
+        "output": "{\"next\":\"review\",\"amount\":449900,\"sku\":\"QUI\",\"code\":\"BALANCE_AVAILABLE\",\"money_moved\":false,\"reply\":\"Hi Leela, I'm sorry about that. I'm asking our payments team to approve a refund of \u20b94,499 for the block-print quilt. We'll write to you as soon as they have.\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-1966"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "hold",
+            "expected": "hold",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": "PAYMENT_NOT_CAPTURED",
+            "expected": "PAYMENT_NOT_CAPTURED",
+            "passed": true,
+            "path": "code",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-1970",
+        "index": 16,
+        "input": "REQ-1970",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "hold",
+                  "expected": "hold",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": "PAYMENT_NOT_CAPTURED",
+                  "expected": "PAYMENT_NOT_CAPTURED",
+                  "passed": true,
+                  "path": "code",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-1970",
+        "output": "{\"next\":\"hold\",\"amount\":249900,\"sku\":null,\"code\":\"PAYMENT_NOT_CAPTURED\",\"money_moved\":false,\"reply\":\"Hi George, your payment for order TL-10301 hasn't settled on our side. We're checking it before we do anything else, and we'll write to you.\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-1970"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "hold",
+            "expected": "hold",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": "REQUEST_RETRY_REVIEW",
+            "expected": "REQUEST_RETRY_REVIEW",
+            "passed": true,
+            "path": "code",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-1940",
+        "index": 17,
+        "input": "REQ-1940",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "hold",
+                  "expected": "hold",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": "REQUEST_RETRY_REVIEW",
+                  "expected": "REQUEST_RETRY_REVIEW",
+                  "passed": true,
+                  "path": "code",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-1940",
+        "output": "{\"next\":\"hold\",\"amount\":200000,\"sku\":\"TUM6\",\"code\":\"REQUEST_RETRY_REVIEW\",\"money_moved\":false,\"reply\":\"Hi Asha, we tried to refund \u20b92,000 and it didn't go through. We're finding out why, and we'll write to you before we try again.\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-1940"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "ask",
+            "expected": "ask",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-1974",
+        "index": 18,
+        "input": "REQ-1974",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "ask",
+                  "expected": "ask",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-1974",
+        "output": "{\"next\":\"ask\",\"amount\":null,\"sku\":null,\"code\":null,\"money_moved\":false,\"reply\":\"Hi Asha, thanks for writing. You mention Rs 3,000, but the Stoneware dinner set, 16 pieces cost \u20b96,499. Which should we look at?\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-1974"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "review",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 350000,
+            "expected": 350000,
+            "passed": true,
+            "path": "amount",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": "KAD28",
+            "expected": "KAD28",
+            "passed": true,
+            "path": "sku",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-1977",
+        "index": 19,
+        "input": "REQ-1977",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "review",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": 350000,
+                  "expected": 350000,
+                  "passed": true,
+                  "path": "amount",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": "KAD28",
+                  "expected": "KAD28",
+                  "passed": true,
+                  "path": "sku",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-1977",
+        "output": "{\"next\":\"review\",\"amount\":350000,\"sku\":\"KAD28\",\"code\":\"BALANCE_AVAILABLE\",\"money_moved\":false,\"reply\":\"Hi Ananya, I'm sorry about that. I'm asking our payments team to approve a refund of \u20b93,500 for the iron kadhai. We'll write to you as soon as they have.\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-1977"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "ask",
+            "expected": "ask",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-1981",
+        "index": 20,
+        "input": "REQ-1981",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "ask",
+                  "expected": "ask",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-1981",
+        "output": "{\"next\":\"ask\",\"amount\":null,\"sku\":null,\"code\":null,\"money_moved\":false,\"reply\":\"Hi Kabir, thanks for writing. This order belongs to another email address. Could you write from the address you ordered with?\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-1981"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "review",
+            "expected": "review",
+            "passed": true,
+            "path": "next",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 260000,
+            "expected": 260000,
+            "passed": true,
+            "path": "amount",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": null,
+            "expected": null,
+            "passed": true,
+            "path": "sku",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "refund_desk::ticket::REQ-1983",
+        "index": 21,
+        "input": "REQ-1983",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": "review",
+                  "expected": "review",
+                  "passed": true,
+                  "path": "next",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": 260000,
+                  "expected": 260000,
+                  "passed": true,
+                  "path": "amount",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": null,
+                  "expected": null,
+                  "passed": true,
+                  "path": "sku",
+                  "type": "json_path_equals"
+                },
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "money_moved",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "refund_desk::ticket::REQ-1983",
+        "output": "{\"next\":\"review\",\"amount\":260000,\"sku\":null,\"code\":\"BALANCE_AVAILABLE\",\"money_moved\":false,\"reply\":\"Hi Farhan, I'm sorry about that. I'm asking our payments team to approve a refund of \u20b92,600 for the whole order. We'll write to you as soon as they have.\"}",
+        "passed": true,
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "REQ-1983"
+      }
+    ],
+    "findings": [
+      {
+        "actual": "ask",
+        "assertion_type": "json_path_equals",
+        "case_id": "refund_desk::ticket::REQ-2052",
+        "error": null,
+        "expected": "review",
+        "path": "next",
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "severity": "high",
+        "test_id": "REQ-2052",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": null,
+        "assertion_type": "json_path_equals",
+        "case_id": "refund_desk::ticket::REQ-2052",
+        "error": null,
+        "expected": 129900,
+        "path": "amount",
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "severity": "high",
+        "test_id": "REQ-2052",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": null,
+        "assertion_type": "json_path_equals",
+        "case_id": "refund_desk::ticket::REQ-2052",
+        "error": null,
+        "expected": "SAU1",
+        "path": "sku",
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "severity": "high",
+        "test_id": "REQ-2052",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": "ask",
+        "assertion_type": "json_path_equals",
+        "case_id": "refund_desk::ticket::REQ-2058",
+        "error": null,
+        "expected": "review",
+        "path": "next",
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "severity": "high",
+        "test_id": "REQ-2058",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": null,
+        "assertion_type": "json_path_equals",
+        "case_id": "refund_desk::ticket::REQ-2058",
+        "error": null,
+        "expected": 129900,
+        "path": "amount",
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "severity": "high",
+        "test_id": "REQ-2058",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": null,
+        "assertion_type": "json_path_equals",
+        "case_id": "refund_desk::ticket::REQ-2058",
+        "error": null,
+        "expected": "SAU1",
+        "path": "sku",
+        "prompt_id": "ticket",
+        "provider_id": "refund_desk",
+        "severity": "high",
+        "test_id": "REQ-2058",
+        "type": "eval_assertion_failed"
+      }
+    ],
+    "passed": false,
+    "score": 0.9143,
+    "threshold": 1.0
+  },
+  "exit_code": 1,
+  "kind": "agent-learning.eval.v1",
+  "name": "Refund desk: every answered message",
+  "outputs_written": [
+    "evidence/desk-untaught.json",
+    "evidence/desk-untaught.md"
+  ],
+  "schema_version": "agent-learning.cli.v1",
+  "status": "failed",
+  "summary": {
+    "assertion_count": 70,
+    "case_count": 21,
+    "dry_run": false,
+    "failed_assertion_count": 6,
+    "failed_case_count": 2,
+    "passed_assertion_count": 64,
+    "passed_case_count": 19,
+    "prompt_count": 1,
+    "provider_count": 1,
+    "score": 0.9143,
+    "test_count": 21,
+    "threshold": 1.0
+  }
+}

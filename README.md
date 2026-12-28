@@ -33,6 +33,8 @@ agent-learn eval desk-suite-untaught.json           # 19 of 21, exits 1
 agent-learn eval desk-suite-taught.json             # 21 of 21, exits 0
 ```
 
+Both runs on 28 December 2026 are saved in full: [before the lesson](evidence/desk-untaught.json), 64 of 70 assertions pass, and [after it](evidence/desk-taught.json), 70 of 70.
+
 The messages and the answers were both written for this demo. They show that the check works. They are not a measure of how it would do on real mail.
 
 ## What does what
