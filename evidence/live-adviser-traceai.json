@@ -1,0 +1,1254 @@
+{
+  "exporter": "local in-memory TraceAI",
+  "spans": [
+    {
+      "name": "refund_check.validate",
+      "context": {
+        "trace_id": "0x355f41a7c801440aa7a0d5655f0e2306",
+        "span_id": "0x8078c2b8f88044f3",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": "0xcfdba7732a084e41",
+      "start_time": "2026-12-24T06:56:19.755931Z",
+      "end_time": "2026-12-24T06:56:19.756055Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.policy": "refund-check/1.0",
+        "refund.outcome": "passed"
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.lookup_order_payment",
+      "context": {
+        "trace_id": "0x355f41a7c801440aa7a0d5655f0e2306",
+        "span_id": "0xbab0f791a1634a70",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": "0xcfdba7732a084e41",
+      "start_time": "2026-12-24T06:56:19.756254Z",
+      "end_time": "2026-12-24T06:56:19.756316Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.policy": "refund-check/1.0",
+        "refund.outcome": "linked"
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.reconcile_refund_history",
+      "context": {
+        "trace_id": "0x355f41a7c801440aa7a0d5655f0e2306",
+        "span_id": "0x909fdebe8a344c4c",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": "0xcfdba7732a084e41",
+      "start_time": "2026-12-24T06:56:19.756431Z",
+      "end_time": "2026-12-24T06:56:19.756527Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.policy": "refund-check/1.0",
+        "refund.outcome": "recommend_review",
+        "refund.reason_code": "BALANCE_AVAILABLE"
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.human_review_gate",
+      "context": {
+        "trace_id": "0x355f41a7c801440aa7a0d5655f0e2306",
+        "span_id": "0x0d69dffd8ac94667",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": "0xcfdba7732a084e41",
+      "start_time": "2026-12-24T06:56:19.756633Z",
+      "end_time": "2026-12-24T06:56:19.756709Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.policy": "refund-check/1.0",
+        "refund.outcome": "recommend_review",
+        "refund.reason_code": "BALANCE_AVAILABLE"
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.agent",
+      "context": {
+        "trace_id": "0x355f41a7c801440aa7a0d5655f0e2306",
+        "span_id": "0xcfdba7732a084e41",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": "0x6954abe29b794947",
+      "start_time": "2026-12-24T06:56:19.755760Z",
+      "end_time": "2026-12-24T06:56:19.756784Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.policy": "refund-check/1.0",
+        "refund.outcome": "recommend_review",
+        "refund.reason_code": "BALANCE_AVAILABLE",
+        "refund.money_moved": false,
+        "refund.evidence_count": 4
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.qwen_select_review_action",
+      "context": {
+        "trace_id": "0x355f41a7c801440aa7a0d5655f0e2306",
+        "span_id": "0xecc230ce00224e19",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": "0x6954abe29b794947",
+      "start_time": "2026-12-24T06:56:19.756869Z",
+      "end_time": "2026-12-24T06:56:24.593726Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.adviser.status": "suggested",
+        "refund.adviser.validated": true,
+        "refund.adviser.action_code": "confirm_return_policy"
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.local_model_advice",
+      "context": {
+        "trace_id": "0x355f41a7c801440aa7a0d5655f0e2306",
+        "span_id": "0x6954abe29b794947",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": null,
+      "start_time": "2026-12-24T06:56:19.755467Z",
+      "end_time": "2026-12-24T06:56:24.593883Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.authoritative_decision": "recommend_review",
+        "refund.money_moved": false
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.validate",
+      "context": {
+        "trace_id": "0x9ad1d8aa38454f01b9defbbae98183ed",
+        "span_id": "0x1e86d64b371b47fd",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": "0x2b381e7f74ac4fb0",
+      "start_time": "2026-12-24T06:56:24.595344Z",
+      "end_time": "2026-12-24T06:56:24.595418Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.policy": "refund-check/1.0",
+        "refund.outcome": "passed"
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.lookup_order_payment",
+      "context": {
+        "trace_id": "0x9ad1d8aa38454f01b9defbbae98183ed",
+        "span_id": "0x811d7473d0c64169",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": "0x2b381e7f74ac4fb0",
+      "start_time": "2026-12-24T06:56:24.595507Z",
+      "end_time": "2026-12-24T06:56:24.595544Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.policy": "refund-check/1.0",
+        "refund.outcome": "linked"
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.reconcile_refund_history",
+      "context": {
+        "trace_id": "0x9ad1d8aa38454f01b9defbbae98183ed",
+        "span_id": "0x8c534bcdcd114c36",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": "0x2b381e7f74ac4fb0",
+      "start_time": "2026-12-24T06:56:24.595622Z",
+      "end_time": "2026-12-24T06:56:24.595678Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.policy": "refund-check/1.0",
+        "refund.outcome": "duplicate",
+        "refund.reason_code": "DUPLICATE_REQUEST"
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.human_review_gate",
+      "context": {
+        "trace_id": "0x9ad1d8aa38454f01b9defbbae98183ed",
+        "span_id": "0x8695777f24394866",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": "0x2b381e7f74ac4fb0",
+      "start_time": "2026-12-24T06:56:24.595746Z",
+      "end_time": "2026-12-24T06:56:24.595792Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.policy": "refund-check/1.0",
+        "refund.outcome": "duplicate",
+        "refund.reason_code": "DUPLICATE_REQUEST"
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.agent",
+      "context": {
+        "trace_id": "0x9ad1d8aa38454f01b9defbbae98183ed",
+        "span_id": "0x2b381e7f74ac4fb0",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": "0xac060b7cf40c47c1",
+      "start_time": "2026-12-24T06:56:24.595121Z",
+      "end_time": "2026-12-24T06:56:24.595882Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.policy": "refund-check/1.0",
+        "refund.outcome": "duplicate",
+        "refund.reason_code": "DUPLICATE_REQUEST",
+        "refund.money_moved": false,
+        "refund.evidence_count": 4
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.qwen_select_review_action",
+      "context": {
+        "trace_id": "0x9ad1d8aa38454f01b9defbbae98183ed",
+        "span_id": "0x02a7a1678ddd4c29",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": "0xac060b7cf40c47c1",
+      "start_time": "2026-12-24T06:56:24.595932Z",
+      "end_time": "2026-12-24T06:56:27.023692Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.adviser.status": "suggested",
+        "refund.adviser.validated": true,
+        "refund.adviser.action_code": "record_duplicate"
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.local_model_advice",
+      "context": {
+        "trace_id": "0x9ad1d8aa38454f01b9defbbae98183ed",
+        "span_id": "0xac060b7cf40c47c1",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": null,
+      "start_time": "2026-12-24T06:56:24.594905Z",
+      "end_time": "2026-12-24T06:56:27.023842Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.authoritative_decision": "duplicate",
+        "refund.money_moved": false
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.validate",
+      "context": {
+        "trace_id": "0xa570c496c8a4430c98c8888071f9c7d9",
+        "span_id": "0x2610bf4d496548b1",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": "0xec18d9c6a5934ca8",
+      "start_time": "2026-12-24T06:56:27.024761Z",
+      "end_time": "2026-12-24T06:56:27.024859Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.policy": "refund-check/1.0",
+        "refund.outcome": "passed"
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.lookup_order_payment",
+      "context": {
+        "trace_id": "0xa570c496c8a4430c98c8888071f9c7d9",
+        "span_id": "0x34a1579f0d874d39",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": "0xec18d9c6a5934ca8",
+      "start_time": "2026-12-24T06:56:27.024947Z",
+      "end_time": "2026-12-24T06:56:27.024986Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.policy": "refund-check/1.0",
+        "refund.outcome": "linked"
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.reconcile_refund_history",
+      "context": {
+        "trace_id": "0xa570c496c8a4430c98c8888071f9c7d9",
+        "span_id": "0xcbedf5cc6e91404e",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": "0xec18d9c6a5934ca8",
+      "start_time": "2026-12-24T06:56:27.025082Z",
+      "end_time": "2026-12-24T06:56:27.025138Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.policy": "refund-check/1.0"
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.exception_gate",
+      "context": {
+        "trace_id": "0xa570c496c8a4430c98c8888071f9c7d9",
+        "span_id": "0x6fcf7e5e4ab04488",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": "0xec18d9c6a5934ca8",
+      "start_time": "2026-12-24T06:56:27.025238Z",
+      "end_time": "2026-12-24T06:56:27.025287Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.policy": "refund-check/1.0",
+        "refund.outcome": "held",
+        "refund.reason_code": "REQUEST_ID_CONFLICT"
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.human_review_gate",
+      "context": {
+        "trace_id": "0xa570c496c8a4430c98c8888071f9c7d9",
+        "span_id": "0xe144ad715b814998",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": "0xec18d9c6a5934ca8",
+      "start_time": "2026-12-24T06:56:27.025354Z",
+      "end_time": "2026-12-24T06:56:27.025399Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.policy": "refund-check/1.0",
+        "refund.outcome": "abstain",
+        "refund.reason_code": "REQUEST_ID_CONFLICT"
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.agent",
+      "context": {
+        "trace_id": "0xa570c496c8a4430c98c8888071f9c7d9",
+        "span_id": "0xec18d9c6a5934ca8",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": "0x9563072e67594481",
+      "start_time": "2026-12-24T06:56:27.024682Z",
+      "end_time": "2026-12-24T06:56:27.025446Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.policy": "refund-check/1.0",
+        "refund.outcome": "abstain",
+        "refund.reason_code": "REQUEST_ID_CONFLICT",
+        "refund.money_moved": false,
+        "refund.evidence_count": 4
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.qwen_select_review_action",
+      "context": {
+        "trace_id": "0xa570c496c8a4430c98c8888071f9c7d9",
+        "span_id": "0x375a7e5229384ba2",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": "0x9563072e67594481",
+      "start_time": "2026-12-24T06:56:27.025481Z",
+      "end_time": "2026-12-24T06:56:29.807096Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.adviser.status": "suggested",
+        "refund.adviser.validated": true,
+        "refund.adviser.action_code": "escalate_manual_review"
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.local_model_advice",
+      "context": {
+        "trace_id": "0xa570c496c8a4430c98c8888071f9c7d9",
+        "span_id": "0x9563072e67594481",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": null,
+      "start_time": "2026-12-24T06:56:27.024548Z",
+      "end_time": "2026-12-24T06:56:29.807276Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.authoritative_decision": "abstain",
+        "refund.money_moved": false
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.validate",
+      "context": {
+        "trace_id": "0x56714bdb69a448ab85a0545bf3af5fa2",
+        "span_id": "0x7bde4b7acfc241f8",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": "0xa6c230ce02e2488f",
+      "start_time": "2026-12-24T06:56:29.808305Z",
+      "end_time": "2026-12-24T06:56:29.808362Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.policy": "refund-check/1.0",
+        "refund.outcome": "passed"
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.lookup_order_payment",
+      "context": {
+        "trace_id": "0x56714bdb69a448ab85a0545bf3af5fa2",
+        "span_id": "0x8a993a218d484b4f",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": "0xa6c230ce02e2488f",
+      "start_time": "2026-12-24T06:56:29.808440Z",
+      "end_time": "2026-12-24T06:56:29.808473Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.policy": "refund-check/1.0",
+        "refund.outcome": "linked"
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.reconcile_refund_history",
+      "context": {
+        "trace_id": "0x56714bdb69a448ab85a0545bf3af5fa2",
+        "span_id": "0xc63aa8ddcb624444",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": "0xa6c230ce02e2488f",
+      "start_time": "2026-12-24T06:56:29.808544Z",
+      "end_time": "2026-12-24T06:56:29.808568Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.policy": "refund-check/1.0"
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.exception_gate",
+      "context": {
+        "trace_id": "0x56714bdb69a448ab85a0545bf3af5fa2",
+        "span_id": "0x0efe954e2c844cc6",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": "0xa6c230ce02e2488f",
+      "start_time": "2026-12-24T06:56:29.808642Z",
+      "end_time": "2026-12-24T06:56:29.809110Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.policy": "refund-check/1.0",
+        "refund.outcome": "held",
+        "refund.reason_code": "PENDING_REFUND"
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.human_review_gate",
+      "context": {
+        "trace_id": "0x56714bdb69a448ab85a0545bf3af5fa2",
+        "span_id": "0xcb86b6ef193b42c0",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": "0xa6c230ce02e2488f",
+      "start_time": "2026-12-24T06:56:29.809218Z",
+      "end_time": "2026-12-24T06:56:29.809276Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.policy": "refund-check/1.0",
+        "refund.outcome": "abstain",
+        "refund.reason_code": "PENDING_REFUND"
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.agent",
+      "context": {
+        "trace_id": "0x56714bdb69a448ab85a0545bf3af5fa2",
+        "span_id": "0xa6c230ce02e2488f",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": "0x1550c23d30cc4e0f",
+      "start_time": "2026-12-24T06:56:29.808221Z",
+      "end_time": "2026-12-24T06:56:29.809355Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.policy": "refund-check/1.0",
+        "refund.outcome": "abstain",
+        "refund.reason_code": "PENDING_REFUND",
+        "refund.money_moved": false,
+        "refund.evidence_count": 4
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.qwen_select_review_action",
+      "context": {
+        "trace_id": "0x56714bdb69a448ab85a0545bf3af5fa2",
+        "span_id": "0xe3cecf237260493c",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": "0x1550c23d30cc4e0f",
+      "start_time": "2026-12-24T06:56:29.809400Z",
+      "end_time": "2026-12-24T06:56:32.998475Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.adviser.status": "suggested",
+        "refund.adviser.validated": true,
+        "refund.adviser.action_code": "retrieve_ledger_records"
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.local_model_advice",
+      "context": {
+        "trace_id": "0x56714bdb69a448ab85a0545bf3af5fa2",
+        "span_id": "0x1550c23d30cc4e0f",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": null,
+      "start_time": "2026-12-24T06:56:29.808069Z",
+      "end_time": "2026-12-24T06:56:32.998599Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.authoritative_decision": "abstain",
+        "refund.money_moved": false
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.validate",
+      "context": {
+        "trace_id": "0xd6db338f41dd4c0896562a4b524767f2",
+        "span_id": "0x03bcafdc34254812",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": "0x5eacacca625f45fe",
+      "start_time": "2026-12-24T06:56:33.000333Z",
+      "end_time": "2026-12-24T06:56:33.000418Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.policy": "refund-check/1.0",
+        "refund.outcome": "passed"
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.lookup_order_payment",
+      "context": {
+        "trace_id": "0xd6db338f41dd4c0896562a4b524767f2",
+        "span_id": "0xf9c35fce8a3d45fc",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": "0x5eacacca625f45fe",
+      "start_time": "2026-12-24T06:56:33.000517Z",
+      "end_time": "2026-12-24T06:56:33.000556Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.policy": "refund-check/1.0",
+        "refund.outcome": "linked"
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.reconcile_refund_history",
+      "context": {
+        "trace_id": "0xd6db338f41dd4c0896562a4b524767f2",
+        "span_id": "0x81e640aeca114c3f",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": "0x5eacacca625f45fe",
+      "start_time": "2026-12-24T06:56:33.000635Z",
+      "end_time": "2026-12-24T06:56:33.000693Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.policy": "refund-check/1.0",
+        "refund.outcome": "recommend_review",
+        "refund.reason_code": "BALANCE_AVAILABLE"
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.human_review_gate",
+      "context": {
+        "trace_id": "0xd6db338f41dd4c0896562a4b524767f2",
+        "span_id": "0x5543f246b4f24ee9",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": "0x5eacacca625f45fe",
+      "start_time": "2026-12-24T06:56:33.000762Z",
+      "end_time": "2026-12-24T06:56:33.000841Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.policy": "refund-check/1.0",
+        "refund.outcome": "recommend_review",
+        "refund.reason_code": "BALANCE_AVAILABLE"
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.agent",
+      "context": {
+        "trace_id": "0xd6db338f41dd4c0896562a4b524767f2",
+        "span_id": "0x5eacacca625f45fe",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": "0x8e33c5eabf0440ec",
+      "start_time": "2026-12-24T06:56:33.000071Z",
+      "end_time": "2026-12-24T06:56:33.001173Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.policy": "refund-check/1.0",
+        "refund.outcome": "recommend_review",
+        "refund.reason_code": "BALANCE_AVAILABLE",
+        "refund.money_moved": false,
+        "refund.evidence_count": 4
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.qwen_select_review_action",
+      "context": {
+        "trace_id": "0xd6db338f41dd4c0896562a4b524767f2",
+        "span_id": "0x422701a4b0cb4c34",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": "0x8e33c5eabf0440ec",
+      "start_time": "2026-12-24T06:56:33.001243Z",
+      "end_time": "2026-12-24T06:56:33.926410Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.adviser.status": "suggested",
+        "refund.adviser.validated": true,
+        "refund.adviser.action_code": "confirm_return_policy"
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    },
+    {
+      "name": "refund_check.local_model_advice",
+      "context": {
+        "trace_id": "0xd6db338f41dd4c0896562a4b524767f2",
+        "span_id": "0x8e33c5eabf0440ec",
+        "trace_state": "[]"
+      },
+      "kind": "SpanKind.INTERNAL",
+      "parent_id": null,
+      "start_time": "2026-12-24T06:56:32.999798Z",
+      "end_time": "2026-12-24T06:56:33.926532Z",
+      "status": {
+        "status_code": "OK"
+      },
+      "attributes": {
+        "refund.authoritative_decision": "recommend_review",
+        "refund.money_moved": false
+      },
+      "events": [],
+      "links": [],
+      "resource": {
+        "attributes": {
+          "project_name": "Refund Check Lab Local Model QA",
+          "project_type": "observe",
+          "project_version_name": "DEFAULT_PROJECT_VERSION_NAME",
+          "project_version_id": "6cf47830-e66d-4472-94c9-f4c703a2a97a",
+          "eval_tags": "[]",
+          "metadata": "{}",
+          "semantic_convention": "fi"
+        },
+        "schema_url": ""
+      }
+    }
+  ]
+}

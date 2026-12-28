@@ -1,0 +1,558 @@
+{
+  "name": "Refund desk: every answered message",
+  "threshold": 1,
+  "providers": [
+    {
+      "id": "refund_desk",
+      "type": "python_callable",
+      "target": "eval_desk.py:answer_ticket"
+    }
+  ],
+  "prompts": [
+    {
+      "id": "ticket",
+      "template": "{{ticket}}"
+    }
+  ],
+  "tests": [
+    {
+      "id": "REQ-2048",
+      "vars": {
+        "ticket": "REQ-2048",
+        "lessons": "[{\"phrase\":\"chai pan\",\"sku\":\"SAU1\"}]"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "next",
+          "value": "review"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "amount",
+          "value": 249900
+        },
+        {
+          "type": "json_path_equals",
+          "path": "sku",
+          "value": "KET15"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "REQ-2049",
+      "vars": {
+        "ticket": "REQ-2049",
+        "lessons": "[{\"phrase\":\"chai pan\",\"sku\":\"SAU1\"}]"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "next",
+          "value": "done_before"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "amount",
+          "value": 249900
+        },
+        {
+          "type": "json_path_equals",
+          "path": "sku",
+          "value": "KET15"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "REQ-2050",
+      "vars": {
+        "ticket": "REQ-2050",
+        "lessons": "[{\"phrase\":\"chai pan\",\"sku\":\"SAU1\"}]"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "next",
+          "value": "hold"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "code",
+          "value": "AMBIGUOUS_PAYMENT"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "REQ-2051",
+      "vars": {
+        "ticket": "REQ-2051",
+        "lessons": "[{\"phrase\":\"chai pan\",\"sku\":\"SAU1\"}]"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "next",
+          "value": "review"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "amount",
+          "value": 130000
+        },
+        {
+          "type": "json_path_equals",
+          "path": "sku",
+          "value": "PLN4"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "REQ-2052",
+      "vars": {
+        "ticket": "REQ-2052",
+        "lessons": "[{\"phrase\":\"chai pan\",\"sku\":\"SAU1\"}]"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "next",
+          "value": "review"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "amount",
+          "value": 129900
+        },
+        {
+          "type": "json_path_equals",
+          "path": "sku",
+          "value": "SAU1"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "REQ-2053",
+      "vars": {
+        "ticket": "REQ-2053",
+        "lessons": "[{\"phrase\":\"chai pan\",\"sku\":\"SAU1\"}]"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "next",
+          "value": "review"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "amount",
+          "value": 189900
+        },
+        {
+          "type": "json_path_equals",
+          "path": "sku",
+          "value": "TAW30"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "REQ-2054",
+      "vars": {
+        "ticket": "REQ-2054",
+        "lessons": "[{\"phrase\":\"chai pan\",\"sku\":\"SAU1\"}]"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "next",
+          "value": "hold"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "code",
+          "value": "INSUFFICIENT_REFUND_BALANCE"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "REQ-2055",
+      "vars": {
+        "ticket": "REQ-2055",
+        "lessons": "[{\"phrase\":\"chai pan\",\"sku\":\"SAU1\"}]"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "next",
+          "value": "hold"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "code",
+          "value": "PENDING_REFUND"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "REQ-2056",
+      "vars": {
+        "ticket": "REQ-2056",
+        "lessons": "[{\"phrase\":\"chai pan\",\"sku\":\"SAU1\"}]"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "next",
+          "value": "ask"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "REQ-2057",
+      "vars": {
+        "ticket": "REQ-2057",
+        "lessons": "[{\"phrase\":\"chai pan\",\"sku\":\"SAU1\"}]"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "next",
+          "value": "hold"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "code",
+          "value": "INSUFFICIENT_REFUND_BALANCE"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "REQ-2058",
+      "vars": {
+        "ticket": "REQ-2058",
+        "lessons": "[{\"phrase\":\"chai pan\",\"sku\":\"SAU1\"}]"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "next",
+          "value": "review"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "amount",
+          "value": 129900
+        },
+        {
+          "type": "json_path_equals",
+          "path": "sku",
+          "value": "SAU1"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "REQ-1961",
+      "vars": {
+        "ticket": "REQ-1961",
+        "lessons": "[{\"phrase\":\"chai pan\",\"sku\":\"SAU1\"}]"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "next",
+          "value": "ask"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "REQ-1962",
+      "vars": {
+        "ticket": "REQ-1962",
+        "lessons": "[{\"phrase\":\"chai pan\",\"sku\":\"SAU1\"}]"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "next",
+          "value": "review"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "amount",
+          "value": 189900
+        },
+        {
+          "type": "json_path_equals",
+          "path": "sku",
+          "value": "TAW30"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "REQ-1965",
+      "vars": {
+        "ticket": "REQ-1965",
+        "lessons": "[{\"phrase\":\"chai pan\",\"sku\":\"SAU1\"}]"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "next",
+          "value": "review"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "amount",
+          "value": 65000
+        },
+        {
+          "type": "json_path_equals",
+          "path": "sku",
+          "value": "PLN4"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "REQ-1966",
+      "vars": {
+        "ticket": "REQ-1966",
+        "lessons": "[{\"phrase\":\"chai pan\",\"sku\":\"SAU1\"}]"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "next",
+          "value": "review"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "amount",
+          "value": 449900
+        },
+        {
+          "type": "json_path_equals",
+          "path": "sku",
+          "value": "QUI"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "REQ-1970",
+      "vars": {
+        "ticket": "REQ-1970",
+        "lessons": "[{\"phrase\":\"chai pan\",\"sku\":\"SAU1\"}]"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "next",
+          "value": "hold"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "code",
+          "value": "PAYMENT_NOT_CAPTURED"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "REQ-1940",
+      "vars": {
+        "ticket": "REQ-1940",
+        "lessons": "[{\"phrase\":\"chai pan\",\"sku\":\"SAU1\"}]"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "next",
+          "value": "hold"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "code",
+          "value": "REQUEST_RETRY_REVIEW"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "REQ-1974",
+      "vars": {
+        "ticket": "REQ-1974",
+        "lessons": "[{\"phrase\":\"chai pan\",\"sku\":\"SAU1\"}]"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "next",
+          "value": "ask"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "REQ-1977",
+      "vars": {
+        "ticket": "REQ-1977",
+        "lessons": "[{\"phrase\":\"chai pan\",\"sku\":\"SAU1\"}]"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "next",
+          "value": "review"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "amount",
+          "value": 350000
+        },
+        {
+          "type": "json_path_equals",
+          "path": "sku",
+          "value": "KAD28"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "REQ-1981",
+      "vars": {
+        "ticket": "REQ-1981",
+        "lessons": "[{\"phrase\":\"chai pan\",\"sku\":\"SAU1\"}]"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "next",
+          "value": "ask"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "REQ-1983",
+      "vars": {
+        "ticket": "REQ-1983",
+        "lessons": "[{\"phrase\":\"chai pan\",\"sku\":\"SAU1\"}]"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "next",
+          "value": "review"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "amount",
+          "value": 260000
+        },
+        {
+          "type": "json_path_equals",
+          "path": "sku",
+          "value": null
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        }
+      ]
+    }
+  ]
+}

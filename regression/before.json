@@ -1,0 +1,379 @@
+{
+  "name": "Historical validator regression: before",
+  "threshold": 1,
+  "providers": [
+    {
+      "id": "historical_omega_validator",
+      "type": "python_callable",
+      "target": "adapter.py:evaluate_case"
+    }
+  ],
+  "prompts": [
+    {
+      "id": "validation_case",
+      "template": "{{validator}}"
+    }
+  ],
+  "tests": [
+    {
+      "id": "positive_cents_1",
+      "vars": {
+        "validator": "positive_cents",
+        "value": 1,
+        "subtype": null
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "valid",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "positive_cents_2",
+      "vars": {
+        "validator": "positive_cents",
+        "value": 0,
+        "subtype": null
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "valid",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "positive_cents_3",
+      "vars": {
+        "validator": "positive_cents",
+        "value": -1,
+        "subtype": null
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "valid",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "positive_cents_4",
+      "vars": {
+        "validator": "positive_cents",
+        "value": true,
+        "subtype": null
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "valid",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "positive_cents_5",
+      "vars": {
+        "validator": "positive_cents",
+        "value": 1.2,
+        "subtype": null
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "valid",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "positive_cents_6",
+      "vars": {
+        "validator": "positive_cents",
+        "value": "1",
+        "subtype": null
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "valid",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "positive_cents_7",
+      "vars": {
+        "validator": "positive_cents",
+        "value": null,
+        "subtype": null
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "valid",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "positive_cents_8",
+      "vars": {
+        "validator": "positive_cents",
+        "value": 1,
+        "subtype": "int"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "valid",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "currency_code_1",
+      "vars": {
+        "validator": "currency_code",
+        "value": "INR",
+        "subtype": null
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "valid",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "currency_code_2",
+      "vars": {
+        "validator": "currency_code",
+        "value": "USD",
+        "subtype": null
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "valid",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "currency_code_3",
+      "vars": {
+        "validator": "currency_code",
+        "value": "usd",
+        "subtype": null
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "valid",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "currency_code_4",
+      "vars": {
+        "validator": "currency_code",
+        "value": "US",
+        "subtype": null
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "valid",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "currency_code_5",
+      "vars": {
+        "validator": "currency_code",
+        "value": "U1D",
+        "subtype": null
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "valid",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "currency_code_6",
+      "vars": {
+        "validator": "currency_code",
+        "value": "\u00c4BC",
+        "subtype": null
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "valid",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "currency_code_7",
+      "vars": {
+        "validator": "currency_code",
+        "value": null,
+        "subtype": null
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "valid",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "currency_code_8",
+      "vars": {
+        "validator": "currency_code",
+        "value": "USD",
+        "subtype": "str"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "valid",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "record_id_1",
+      "vars": {
+        "validator": "record_id",
+        "value": "ord-123",
+        "subtype": null
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "valid",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "record_id_2",
+      "vars": {
+        "validator": "record_id",
+        "value": "",
+        "subtype": null
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "valid",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "record_id_3",
+      "vars": {
+        "validator": "record_id",
+        "value": " abc",
+        "subtype": null
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "valid",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "record_id_4",
+      "vars": {
+        "validator": "record_id",
+        "value": "abc ",
+        "subtype": null
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "valid",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "record_id_5",
+      "vars": {
+        "validator": "record_id",
+        "value": "\tabc",
+        "subtype": null
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "valid",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "record_id_6",
+      "vars": {
+        "validator": "record_id",
+        "value": "abc\n",
+        "subtype": null
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "valid",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "record_id_7",
+      "vars": {
+        "validator": "record_id",
+        "value": null,
+        "subtype": null
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "valid",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "record_id_8",
+      "vars": {
+        "validator": "record_id",
+        "value": "order",
+        "subtype": "str"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "valid",
+          "value": false
+        }
+      ]
+    }
+  ]
+}

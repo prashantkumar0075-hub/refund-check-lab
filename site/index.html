@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Refund Check Lab: read the message, check the money, then reply</title>
+<meta name="description" content="A refund desk that reads a customer's message, checks what was paid and already paid back, and drafts the reply. It never moves money, and it keeps a lesson only if nothing it already had right turns wrong.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#ticket">Skip to the message</a>
+<header>
+  <div class="mark" aria-hidden="true"></div>
+  <div class="name"><h1>Refund Check Lab</h1><p>Reads the message, checks the money, drafts the reply. A person decides, and no money moves here.</p></div>
+  <a class="score" href="#learned"><b id="score-now"></b><span>answered the way the shop did</span></a>
+</header>
+<main>
+  <nav class="inbox" aria-label="Customer messages">
+    <h2>Tulsi Lane Home, 28 December</h2>
+    <ul id="inbox"></ul>
+    <button id="compose" type="button">Write a message yourself</button>
+  </nav>
+  <section class="ticket" id="ticket" tabindex="-1" aria-live="polite" aria-label="Message and answer"></section>
+  <aside class="money" id="money" aria-label="The money on this order"></aside>
+</main>
+<section class="learned" id="learned" aria-label="What the desk has learned"></section>
+<footer>
+  <p>Tulsi Lane Home, its customers, orders and payments are invented for this demo. Everything runs in your browser and nothing is sent anywhere.</p>
+  <p><a href="https://github.com/prashantkumar0075-hub/refund-check-lab">Code, tests and evaluation runs</a></p>
+</footer>
+<noscript><p class="noscript">This desk needs JavaScript to read the messages.</p></noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>

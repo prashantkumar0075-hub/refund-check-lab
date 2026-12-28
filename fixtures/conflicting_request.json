@@ -1,0 +1,36 @@
+{
+  "provenance": "synthetic QA scenario, structured to resemble a retail refund ledger; no real data",
+  "request": {
+    "id": "REQ-2048",
+    "order_id": "ORD-10326",
+    "currency": "INR",
+    "amount_cents": 249900
+  },
+  "orders": [
+    {
+      "id": "ORD-10326",
+      "currency": "INR",
+      "amount_cents": 799900
+    }
+  ],
+  "payments": [
+    {
+      "id": "PAY-60419",
+      "order_id": "ORD-10326",
+      "currency": "INR",
+      "amount_cents": 799900,
+      "status": "captured"
+    }
+  ],
+  "refunds": [
+    {
+      "id": "RFD-8301",
+      "request_id": "REQ-2048",
+      "order_id": "ORD-10326",
+      "payment_id": "PAY-60419",
+      "currency": "INR",
+      "amount_cents": 150000,
+      "status": "succeeded"
+    }
+  ]
+}

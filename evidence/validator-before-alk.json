@@ -1,0 +1,2368 @@
+{
+  "duration_seconds": 0.0069,
+  "eval_suite": {
+    "cases": [
+      {
+        "assertions": [
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::positive_cents_1",
+        "index": 1,
+        "input": "positive_cents",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": true,
+                  "expected": true,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::positive_cents_1",
+        "output": "{\"valid\": true}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "positive_cents_1"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::positive_cents_2",
+        "index": 2,
+        "input": "positive_cents",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::positive_cents_2",
+        "output": "{\"valid\": false}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "positive_cents_2"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::positive_cents_3",
+        "index": 3,
+        "input": "positive_cents",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::positive_cents_3",
+        "output": "{\"valid\": false}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "positive_cents_3"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::positive_cents_4",
+        "index": 4,
+        "input": "positive_cents",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::positive_cents_4",
+        "output": "{\"valid\": false}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "positive_cents_4"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::positive_cents_5",
+        "index": 5,
+        "input": "positive_cents",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::positive_cents_5",
+        "output": "{\"valid\": false}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "positive_cents_5"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::positive_cents_6",
+        "index": 6,
+        "input": "positive_cents",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::positive_cents_6",
+        "output": "{\"valid\": false}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "positive_cents_6"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::positive_cents_7",
+        "index": 7,
+        "input": "positive_cents",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::positive_cents_7",
+        "output": "{\"valid\": false}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "positive_cents_7"
+      },
+      {
+        "assertions": [
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "historical_omega_validator::validation_case::positive_cents_8",
+            "error": null,
+            "expected": false,
+            "path": "valid",
+            "prompt_id": "validation_case",
+            "provider_id": "historical_omega_validator",
+            "severity": "high",
+            "test_id": "positive_cents_8",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "historical_omega_validator::validation_case::positive_cents_8",
+        "index": 8,
+        "input": "positive_cents",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "historical_omega_validator::validation_case::positive_cents_8",
+                  "error": null,
+                  "expected": false,
+                  "path": "valid",
+                  "prompt_id": "validation_case",
+                  "provider_id": "historical_omega_validator",
+                  "severity": "high",
+                  "test_id": "positive_cents_8",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::positive_cents_8",
+        "output": "{\"valid\": true}",
+        "passed": false,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 0.0,
+        "test_id": "positive_cents_8"
+      },
+      {
+        "assertions": [
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::currency_code_1",
+        "index": 9,
+        "input": "currency_code",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": true,
+                  "expected": true,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::currency_code_1",
+        "output": "{\"valid\": true}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "currency_code_1"
+      },
+      {
+        "assertions": [
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::currency_code_2",
+        "index": 10,
+        "input": "currency_code",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": true,
+                  "expected": true,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::currency_code_2",
+        "output": "{\"valid\": true}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "currency_code_2"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::currency_code_3",
+        "index": 11,
+        "input": "currency_code",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::currency_code_3",
+        "output": "{\"valid\": false}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "currency_code_3"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::currency_code_4",
+        "index": 12,
+        "input": "currency_code",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::currency_code_4",
+        "output": "{\"valid\": false}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "currency_code_4"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::currency_code_5",
+        "index": 13,
+        "input": "currency_code",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::currency_code_5",
+        "output": "{\"valid\": false}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "currency_code_5"
+      },
+      {
+        "assertions": [
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "historical_omega_validator::validation_case::currency_code_6",
+            "error": null,
+            "expected": false,
+            "path": "valid",
+            "prompt_id": "validation_case",
+            "provider_id": "historical_omega_validator",
+            "severity": "high",
+            "test_id": "currency_code_6",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "historical_omega_validator::validation_case::currency_code_6",
+        "index": 14,
+        "input": "currency_code",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "historical_omega_validator::validation_case::currency_code_6",
+                  "error": null,
+                  "expected": false,
+                  "path": "valid",
+                  "prompt_id": "validation_case",
+                  "provider_id": "historical_omega_validator",
+                  "severity": "high",
+                  "test_id": "currency_code_6",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::currency_code_6",
+        "output": "{\"valid\": true}",
+        "passed": false,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 0.0,
+        "test_id": "currency_code_6"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::currency_code_7",
+        "index": 15,
+        "input": "currency_code",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::currency_code_7",
+        "output": "{\"valid\": false}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "currency_code_7"
+      },
+      {
+        "assertions": [
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "historical_omega_validator::validation_case::currency_code_8",
+            "error": null,
+            "expected": false,
+            "path": "valid",
+            "prompt_id": "validation_case",
+            "provider_id": "historical_omega_validator",
+            "severity": "high",
+            "test_id": "currency_code_8",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "historical_omega_validator::validation_case::currency_code_8",
+        "index": 16,
+        "input": "currency_code",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "historical_omega_validator::validation_case::currency_code_8",
+                  "error": null,
+                  "expected": false,
+                  "path": "valid",
+                  "prompt_id": "validation_case",
+                  "provider_id": "historical_omega_validator",
+                  "severity": "high",
+                  "test_id": "currency_code_8",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::currency_code_8",
+        "output": "{\"valid\": true}",
+        "passed": false,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 0.0,
+        "test_id": "currency_code_8"
+      },
+      {
+        "assertions": [
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::record_id_1",
+        "index": 17,
+        "input": "record_id",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": true,
+                  "expected": true,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::record_id_1",
+        "output": "{\"valid\": true}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "record_id_1"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::record_id_2",
+        "index": 18,
+        "input": "record_id",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::record_id_2",
+        "output": "{\"valid\": false}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "record_id_2"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::record_id_3",
+        "index": 19,
+        "input": "record_id",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::record_id_3",
+        "output": "{\"valid\": false}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "record_id_3"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::record_id_4",
+        "index": 20,
+        "input": "record_id",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::record_id_4",
+        "output": "{\"valid\": false}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "record_id_4"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::record_id_5",
+        "index": 21,
+        "input": "record_id",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::record_id_5",
+        "output": "{\"valid\": false}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "record_id_5"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::record_id_6",
+        "index": 22,
+        "input": "record_id",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::record_id_6",
+        "output": "{\"valid\": false}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "record_id_6"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::record_id_7",
+        "index": 23,
+        "input": "record_id",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::record_id_7",
+        "output": "{\"valid\": false}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "record_id_7"
+      },
+      {
+        "assertions": [
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "historical_omega_validator::validation_case::record_id_8",
+            "error": null,
+            "expected": false,
+            "path": "valid",
+            "prompt_id": "validation_case",
+            "provider_id": "historical_omega_validator",
+            "severity": "high",
+            "test_id": "record_id_8",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "historical_omega_validator::validation_case::record_id_8",
+        "index": 24,
+        "input": "record_id",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "historical_omega_validator::validation_case::record_id_8",
+                  "error": null,
+                  "expected": false,
+                  "path": "valid",
+                  "prompt_id": "validation_case",
+                  "provider_id": "historical_omega_validator",
+                  "severity": "high",
+                  "test_id": "record_id_8",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::record_id_8",
+        "output": "{\"valid\": true}",
+        "passed": false,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 0.0,
+        "test_id": "record_id_8"
+      }
+    ],
+    "prompts": [
+      {
+        "id": "validation_case"
+      }
+    ],
+    "providers": [
+      {
+        "id": "historical_omega_validator",
+        "type": "python_callable"
+      }
+    ],
+    "tests": [
+      {
+        "id": "positive_cents_1"
+      },
+      {
+        "id": "positive_cents_2"
+      },
+      {
+        "id": "positive_cents_3"
+      },
+      {
+        "id": "positive_cents_4"
+      },
+      {
+        "id": "positive_cents_5"
+      },
+      {
+        "id": "positive_cents_6"
+      },
+      {
+        "id": "positive_cents_7"
+      },
+      {
+        "id": "positive_cents_8"
+      },
+      {
+        "id": "currency_code_1"
+      },
+      {
+        "id": "currency_code_2"
+      },
+      {
+        "id": "currency_code_3"
+      },
+      {
+        "id": "currency_code_4"
+      },
+      {
+        "id": "currency_code_5"
+      },
+      {
+        "id": "currency_code_6"
+      },
+      {
+        "id": "currency_code_7"
+      },
+      {
+        "id": "currency_code_8"
+      },
+      {
+        "id": "record_id_1"
+      },
+      {
+        "id": "record_id_2"
+      },
+      {
+        "id": "record_id_3"
+      },
+      {
+        "id": "record_id_4"
+      },
+      {
+        "id": "record_id_5"
+      },
+      {
+        "id": "record_id_6"
+      },
+      {
+        "id": "record_id_7"
+      },
+      {
+        "id": "record_id_8"
+      }
+    ],
+    "version": "agent-learning.eval.v1"
+  },
+  "evaluation": {
+    "cases": [
+      {
+        "assertions": [
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::positive_cents_1",
+        "index": 1,
+        "input": "positive_cents",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": true,
+                  "expected": true,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::positive_cents_1",
+        "output": "{\"valid\": true}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "positive_cents_1"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::positive_cents_2",
+        "index": 2,
+        "input": "positive_cents",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::positive_cents_2",
+        "output": "{\"valid\": false}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "positive_cents_2"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::positive_cents_3",
+        "index": 3,
+        "input": "positive_cents",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::positive_cents_3",
+        "output": "{\"valid\": false}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "positive_cents_3"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::positive_cents_4",
+        "index": 4,
+        "input": "positive_cents",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::positive_cents_4",
+        "output": "{\"valid\": false}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "positive_cents_4"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::positive_cents_5",
+        "index": 5,
+        "input": "positive_cents",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::positive_cents_5",
+        "output": "{\"valid\": false}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "positive_cents_5"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::positive_cents_6",
+        "index": 6,
+        "input": "positive_cents",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::positive_cents_6",
+        "output": "{\"valid\": false}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "positive_cents_6"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::positive_cents_7",
+        "index": 7,
+        "input": "positive_cents",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::positive_cents_7",
+        "output": "{\"valid\": false}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "positive_cents_7"
+      },
+      {
+        "assertions": [
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "historical_omega_validator::validation_case::positive_cents_8",
+            "error": null,
+            "expected": false,
+            "path": "valid",
+            "prompt_id": "validation_case",
+            "provider_id": "historical_omega_validator",
+            "severity": "high",
+            "test_id": "positive_cents_8",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "historical_omega_validator::validation_case::positive_cents_8",
+        "index": 8,
+        "input": "positive_cents",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "historical_omega_validator::validation_case::positive_cents_8",
+                  "error": null,
+                  "expected": false,
+                  "path": "valid",
+                  "prompt_id": "validation_case",
+                  "provider_id": "historical_omega_validator",
+                  "severity": "high",
+                  "test_id": "positive_cents_8",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::positive_cents_8",
+        "output": "{\"valid\": true}",
+        "passed": false,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 0.0,
+        "test_id": "positive_cents_8"
+      },
+      {
+        "assertions": [
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::currency_code_1",
+        "index": 9,
+        "input": "currency_code",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": true,
+                  "expected": true,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::currency_code_1",
+        "output": "{\"valid\": true}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "currency_code_1"
+      },
+      {
+        "assertions": [
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::currency_code_2",
+        "index": 10,
+        "input": "currency_code",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": true,
+                  "expected": true,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::currency_code_2",
+        "output": "{\"valid\": true}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "currency_code_2"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::currency_code_3",
+        "index": 11,
+        "input": "currency_code",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::currency_code_3",
+        "output": "{\"valid\": false}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "currency_code_3"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::currency_code_4",
+        "index": 12,
+        "input": "currency_code",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::currency_code_4",
+        "output": "{\"valid\": false}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "currency_code_4"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::currency_code_5",
+        "index": 13,
+        "input": "currency_code",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::currency_code_5",
+        "output": "{\"valid\": false}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "currency_code_5"
+      },
+      {
+        "assertions": [
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "historical_omega_validator::validation_case::currency_code_6",
+            "error": null,
+            "expected": false,
+            "path": "valid",
+            "prompt_id": "validation_case",
+            "provider_id": "historical_omega_validator",
+            "severity": "high",
+            "test_id": "currency_code_6",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "historical_omega_validator::validation_case::currency_code_6",
+        "index": 14,
+        "input": "currency_code",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "historical_omega_validator::validation_case::currency_code_6",
+                  "error": null,
+                  "expected": false,
+                  "path": "valid",
+                  "prompt_id": "validation_case",
+                  "provider_id": "historical_omega_validator",
+                  "severity": "high",
+                  "test_id": "currency_code_6",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::currency_code_6",
+        "output": "{\"valid\": true}",
+        "passed": false,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 0.0,
+        "test_id": "currency_code_6"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::currency_code_7",
+        "index": 15,
+        "input": "currency_code",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::currency_code_7",
+        "output": "{\"valid\": false}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "currency_code_7"
+      },
+      {
+        "assertions": [
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "historical_omega_validator::validation_case::currency_code_8",
+            "error": null,
+            "expected": false,
+            "path": "valid",
+            "prompt_id": "validation_case",
+            "provider_id": "historical_omega_validator",
+            "severity": "high",
+            "test_id": "currency_code_8",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "historical_omega_validator::validation_case::currency_code_8",
+        "index": 16,
+        "input": "currency_code",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "historical_omega_validator::validation_case::currency_code_8",
+                  "error": null,
+                  "expected": false,
+                  "path": "valid",
+                  "prompt_id": "validation_case",
+                  "provider_id": "historical_omega_validator",
+                  "severity": "high",
+                  "test_id": "currency_code_8",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::currency_code_8",
+        "output": "{\"valid\": true}",
+        "passed": false,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 0.0,
+        "test_id": "currency_code_8"
+      },
+      {
+        "assertions": [
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::record_id_1",
+        "index": 17,
+        "input": "record_id",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": true,
+                  "expected": true,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::record_id_1",
+        "output": "{\"valid\": true}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "record_id_1"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::record_id_2",
+        "index": 18,
+        "input": "record_id",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::record_id_2",
+        "output": "{\"valid\": false}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "record_id_2"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::record_id_3",
+        "index": 19,
+        "input": "record_id",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::record_id_3",
+        "output": "{\"valid\": false}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "record_id_3"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::record_id_4",
+        "index": 20,
+        "input": "record_id",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::record_id_4",
+        "output": "{\"valid\": false}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "record_id_4"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::record_id_5",
+        "index": 21,
+        "input": "record_id",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::record_id_5",
+        "output": "{\"valid\": false}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "record_id_5"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::record_id_6",
+        "index": 22,
+        "input": "record_id",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::record_id_6",
+        "output": "{\"valid\": false}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "record_id_6"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [],
+        "id": "historical_omega_validator::validation_case::record_id_7",
+        "index": 23,
+        "input": "record_id",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": false,
+                  "expected": false,
+                  "passed": true,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": []
+            },
+            "name": "eval_assertions",
+            "score": 1.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::record_id_7",
+        "output": "{\"valid\": false}",
+        "passed": true,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 1.0,
+        "test_id": "record_id_7"
+      },
+      {
+        "assertions": [
+          {
+            "actual": true,
+            "expected": false,
+            "passed": false,
+            "path": "valid",
+            "type": "json_path_equals"
+          }
+        ],
+        "findings": [
+          {
+            "actual": true,
+            "assertion_type": "json_path_equals",
+            "case_id": "historical_omega_validator::validation_case::record_id_8",
+            "error": null,
+            "expected": false,
+            "path": "valid",
+            "prompt_id": "validation_case",
+            "provider_id": "historical_omega_validator",
+            "severity": "high",
+            "test_id": "record_id_8",
+            "type": "eval_assertion_failed"
+          }
+        ],
+        "id": "historical_omega_validator::validation_case::record_id_8",
+        "index": 24,
+        "input": "record_id",
+        "metrics": [
+          {
+            "details": {
+              "assertions": [
+                {
+                  "actual": true,
+                  "expected": false,
+                  "passed": false,
+                  "path": "valid",
+                  "type": "json_path_equals"
+                }
+              ],
+              "findings": [
+                {
+                  "actual": true,
+                  "assertion_type": "json_path_equals",
+                  "case_id": "historical_omega_validator::validation_case::record_id_8",
+                  "error": null,
+                  "expected": false,
+                  "path": "valid",
+                  "prompt_id": "validation_case",
+                  "provider_id": "historical_omega_validator",
+                  "severity": "high",
+                  "test_id": "record_id_8",
+                  "type": "eval_assertion_failed"
+                }
+              ]
+            },
+            "name": "eval_assertions",
+            "score": 0.0
+          }
+        ],
+        "name": "historical_omega_validator::validation_case::record_id_8",
+        "output": "{\"valid\": true}",
+        "passed": false,
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "provider_type": "python_callable",
+        "score": 0.0,
+        "test_id": "record_id_8"
+      }
+    ],
+    "findings": [
+      {
+        "actual": true,
+        "assertion_type": "json_path_equals",
+        "case_id": "historical_omega_validator::validation_case::positive_cents_8",
+        "error": null,
+        "expected": false,
+        "path": "valid",
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "severity": "high",
+        "test_id": "positive_cents_8",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": true,
+        "assertion_type": "json_path_equals",
+        "case_id": "historical_omega_validator::validation_case::currency_code_6",
+        "error": null,
+        "expected": false,
+        "path": "valid",
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "severity": "high",
+        "test_id": "currency_code_6",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": true,
+        "assertion_type": "json_path_equals",
+        "case_id": "historical_omega_validator::validation_case::currency_code_8",
+        "error": null,
+        "expected": false,
+        "path": "valid",
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "severity": "high",
+        "test_id": "currency_code_8",
+        "type": "eval_assertion_failed"
+      },
+      {
+        "actual": true,
+        "assertion_type": "json_path_equals",
+        "case_id": "historical_omega_validator::validation_case::record_id_8",
+        "error": null,
+        "expected": false,
+        "path": "valid",
+        "prompt_id": "validation_case",
+        "provider_id": "historical_omega_validator",
+        "severity": "high",
+        "test_id": "record_id_8",
+        "type": "eval_assertion_failed"
+      }
+    ],
+    "passed": false,
+    "score": 0.8333,
+    "threshold": 1.0
+  },
+  "exit_code": 1,
+  "kind": "agent-learning.eval.v1",
+  "name": "Historical validator regression: before",
+  "outputs_written": [
+    "artifacts/validator-before-alk.json"
+  ],
+  "schema_version": "agent-learning.cli.v1",
+  "status": "failed",
+  "summary": {
+    "assertion_count": 24,
+    "case_count": 24,
+    "dry_run": false,
+    "failed_assertion_count": 4,
+    "failed_case_count": 4,
+    "passed_assertion_count": 20,
+    "passed_case_count": 20,
+    "prompt_count": 1,
+    "provider_count": 1,
+    "score": 0.8333,
+    "test_count": 24,
+    "threshold": 1.0
+  }
+}

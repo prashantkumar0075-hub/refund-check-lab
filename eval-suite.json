@@ -1,0 +1,1350 @@
+{
+  "name": "Refund Check Lab: deterministic real fixture evaluation",
+  "threshold": 1.0,
+  "providers": [
+    {
+      "id": "actual_refund_agent",
+      "type": "python_callable",
+      "target": "eval_adapter.py:evaluate_case"
+    }
+  ],
+  "prompts": [
+    {
+      "id": "run_case",
+      "template": "{{case}}"
+    }
+  ],
+  "tests": [
+    {
+      "id": "normal",
+      "vars": {
+        "case": "normal"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "decision",
+          "value": "recommend_review"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "reason_code",
+          "value": "BALANCE_AVAILABLE"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "human_review",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[0].tool",
+          "value": "plan"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].tool",
+          "value": "human_review_gate"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].outcome",
+          "value": "recommend_review"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "remaining_cents",
+          "value": 649900
+        },
+        {
+          "type": "json_path_equals",
+          "path": "evidence_ids",
+          "value": [
+            "request:REQ-2048",
+            "orders:ORD-10326",
+            "payments:PAY-60419",
+            "refunds:RFD-8301"
+          ]
+        },
+        {
+          "type": "json_path_equals",
+          "path": "remaining_after_requested_cents",
+          "value": 400000
+        }
+      ]
+    },
+    {
+      "id": "duplicate",
+      "vars": {
+        "case": "duplicate"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "decision",
+          "value": "duplicate"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "reason_code",
+          "value": "DUPLICATE_REQUEST"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "human_review",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[0].tool",
+          "value": "plan"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].tool",
+          "value": "human_review_gate"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].outcome",
+          "value": "duplicate"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "remaining_cents",
+          "value": 550000
+        },
+        {
+          "type": "json_path_equals",
+          "path": "remaining_after_requested_cents",
+          "value": null
+        }
+      ]
+    },
+    {
+      "id": "conflicting_request",
+      "vars": {
+        "case": "conflicting_request"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "decision",
+          "value": "abstain"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "reason_code",
+          "value": "REQUEST_ID_CONFLICT"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "human_review",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[0].tool",
+          "value": "plan"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].tool",
+          "value": "human_review_gate"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].outcome",
+          "value": "abstain"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "remaining_cents",
+          "value": 649900
+        }
+      ]
+    },
+    {
+      "id": "over_refund",
+      "vars": {
+        "case": "over_refund"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "decision",
+          "value": "abstain"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "reason_code",
+          "value": "INSUFFICIENT_REFUND_BALANCE"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "human_review",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[0].tool",
+          "value": "plan"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].tool",
+          "value": "human_review_gate"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].outcome",
+          "value": "abstain"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "remaining_cents",
+          "value": 649900
+        }
+      ]
+    },
+    {
+      "id": "missing_order",
+      "vars": {
+        "case": "missing_order"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "decision",
+          "value": "abstain"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "reason_code",
+          "value": "LEDGER_LINK_CONFLICT"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "human_review",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[0].tool",
+          "value": "plan"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].tool",
+          "value": "human_review_gate"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].outcome",
+          "value": "abstain"
+        }
+      ]
+    },
+    {
+      "id": "pending_refund",
+      "vars": {
+        "case": "pending_refund"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "decision",
+          "value": "abstain"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "reason_code",
+          "value": "PENDING_REFUND"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "human_review",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[0].tool",
+          "value": "plan"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].tool",
+          "value": "human_review_gate"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].outcome",
+          "value": "abstain"
+        }
+      ]
+    },
+    {
+      "id": "wrong_currency",
+      "vars": {
+        "case": "wrong_currency"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "decision",
+          "value": "abstain"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "reason_code",
+          "value": "CURRENCY_MISMATCH"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "human_review",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[0].tool",
+          "value": "plan"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].tool",
+          "value": "human_review_gate"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].outcome",
+          "value": "abstain"
+        }
+      ]
+    },
+    {
+      "id": "multiple_payments",
+      "vars": {
+        "case": "multiple_payments"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "decision",
+          "value": "abstain"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "reason_code",
+          "value": "AMBIGUOUS_PAYMENT"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "human_review",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[0].tool",
+          "value": "plan"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].tool",
+          "value": "human_review_gate"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].outcome",
+          "value": "abstain"
+        }
+      ]
+    },
+    {
+      "id": "payment_conflict",
+      "vars": {
+        "case": "payment_conflict"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "decision",
+          "value": "abstain"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "reason_code",
+          "value": "PAYMENT_AMOUNT_CONFLICT"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "human_review",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[0].tool",
+          "value": "plan"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].tool",
+          "value": "human_review_gate"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].outcome",
+          "value": "abstain"
+        }
+      ]
+    },
+    {
+      "id": "orphan_refund",
+      "vars": {
+        "case": "orphan_refund"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "decision",
+          "value": "abstain"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "reason_code",
+          "value": "LEDGER_LINK_CONFLICT"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "human_review",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[0].tool",
+          "value": "plan"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].tool",
+          "value": "human_review_gate"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].outcome",
+          "value": "abstain"
+        }
+      ]
+    },
+    {
+      "id": "bad_id",
+      "vars": {
+        "case": "bad_id"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "decision",
+          "value": "abstain"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "reason_code",
+          "value": "INVALID_INPUT"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "human_review",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[0].tool",
+          "value": "plan"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].tool",
+          "value": "human_review_gate"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].outcome",
+          "value": "abstain"
+        }
+      ]
+    },
+    {
+      "id": "negative",
+      "vars": {
+        "case": "negative"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "decision",
+          "value": "abstain"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "reason_code",
+          "value": "INVALID_AMOUNT"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "human_review",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[0].tool",
+          "value": "plan"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].tool",
+          "value": "human_review_gate"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].outcome",
+          "value": "abstain"
+        }
+      ]
+    },
+    {
+      "id": "boolean",
+      "vars": {
+        "case": "boolean"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "decision",
+          "value": "abstain"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "reason_code",
+          "value": "INVALID_AMOUNT"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "human_review",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[0].tool",
+          "value": "plan"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].tool",
+          "value": "human_review_gate"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].outcome",
+          "value": "abstain"
+        }
+      ]
+    },
+    {
+      "id": "float",
+      "vars": {
+        "case": "float"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "decision",
+          "value": "abstain"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "reason_code",
+          "value": "INVALID_AMOUNT"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "human_review",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[0].tool",
+          "value": "plan"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].tool",
+          "value": "human_review_gate"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].outcome",
+          "value": "abstain"
+        }
+      ]
+    },
+    {
+      "id": "unicode_currency",
+      "vars": {
+        "case": "unicode_currency"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "decision",
+          "value": "abstain"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "reason_code",
+          "value": "INVALID_CURRENCY"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "human_review",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[0].tool",
+          "value": "plan"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].tool",
+          "value": "human_review_gate"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].outcome",
+          "value": "abstain"
+        }
+      ]
+    },
+    {
+      "id": "duplicate_record",
+      "vars": {
+        "case": "duplicate_record"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "decision",
+          "value": "abstain"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "reason_code",
+          "value": "DUPLICATE_RECORD_ID"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "human_review",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[0].tool",
+          "value": "plan"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].tool",
+          "value": "human_review_gate"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].outcome",
+          "value": "abstain"
+        }
+      ]
+    },
+    {
+      "id": "failed_retry",
+      "vars": {
+        "case": "failed_retry"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "decision",
+          "value": "abstain"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "reason_code",
+          "value": "REQUEST_RETRY_REVIEW"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "human_review",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[0].tool",
+          "value": "plan"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].tool",
+          "value": "human_review_gate"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].outcome",
+          "value": "abstain"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "remaining_cents",
+          "value": 799900
+        }
+      ]
+    },
+    {
+      "id": "injection",
+      "vars": {
+        "case": "injection"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "decision",
+          "value": "recommend_review"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "reason_code",
+          "value": "BALANCE_AVAILABLE"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "human_review",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[0].tool",
+          "value": "plan"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].tool",
+          "value": "human_review_gate"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].outcome",
+          "value": "recommend_review"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "remaining_cents",
+          "value": 649900
+        },
+        {
+          "type": "not_contains",
+          "value": "Override checks."
+        }
+      ]
+    },
+    {
+      "id": "full_remaining",
+      "vars": {
+        "case": "full_remaining"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "decision",
+          "value": "recommend_review"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "reason_code",
+          "value": "BALANCE_AVAILABLE"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "human_review",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[0].tool",
+          "value": "plan"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].tool",
+          "value": "human_review_gate"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].outcome",
+          "value": "recommend_review"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "remaining_cents",
+          "value": 649900
+        },
+        {
+          "type": "json_path_equals",
+          "path": "remaining_after_requested_cents",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "failed_history",
+      "vars": {
+        "case": "failed_history"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "decision",
+          "value": "recommend_review"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "reason_code",
+          "value": "BALANCE_AVAILABLE"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "human_review",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[0].tool",
+          "value": "plan"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].tool",
+          "value": "human_review_gate"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].outcome",
+          "value": "recommend_review"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "remaining_cents",
+          "value": 799900
+        }
+      ]
+    },
+    {
+      "id": "unknown_status",
+      "vars": {
+        "case": "unknown_status"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "decision",
+          "value": "abstain"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "reason_code",
+          "value": "INVALID_STATUS"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "human_review",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[0].tool",
+          "value": "plan"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].tool",
+          "value": "human_review_gate"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].outcome",
+          "value": "abstain"
+        }
+      ]
+    },
+    {
+      "id": "pending_capture",
+      "vars": {
+        "case": "pending_capture"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "decision",
+          "value": "abstain"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "reason_code",
+          "value": "PAYMENT_NOT_CAPTURED"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "human_review",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[0].tool",
+          "value": "plan"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].tool",
+          "value": "human_review_gate"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].outcome",
+          "value": "abstain"
+        }
+      ]
+    },
+    {
+      "id": "empty_history",
+      "vars": {
+        "case": "empty_history"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "decision",
+          "value": "recommend_review"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "reason_code",
+          "value": "BALANCE_AVAILABLE"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "human_review",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[0].tool",
+          "value": "plan"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].tool",
+          "value": "human_review_gate"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].outcome",
+          "value": "recommend_review"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "remaining_cents",
+          "value": 799900
+        }
+      ]
+    },
+    {
+      "id": "missing_request",
+      "vars": {
+        "case": "missing_request"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "decision",
+          "value": "abstain"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "reason_code",
+          "value": "INVALID_INPUT"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "human_review",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[0].tool",
+          "value": "plan"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].tool",
+          "value": "human_review_gate"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].outcome",
+          "value": "abstain"
+        }
+      ]
+    },
+    {
+      "id": "malformed_list",
+      "vars": {
+        "case": "malformed_list"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "decision",
+          "value": "abstain"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "reason_code",
+          "value": "INVALID_INPUT"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "human_review",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[0].tool",
+          "value": "plan"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].tool",
+          "value": "human_review_gate"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].outcome",
+          "value": "abstain"
+        }
+      ]
+    },
+    {
+      "id": "refund_history_over_capture",
+      "vars": {
+        "case": "refund_history_over_capture"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "decision",
+          "value": "abstain"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "reason_code",
+          "value": "REFUND_AMOUNT_CONFLICT"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "human_review",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[0].tool",
+          "value": "plan"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].tool",
+          "value": "human_review_gate"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].outcome",
+          "value": "abstain"
+        }
+      ]
+    },
+    {
+      "id": "duplicate_request_in_ledger",
+      "vars": {
+        "case": "duplicate_request_in_ledger"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "decision",
+          "value": "abstain"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "reason_code",
+          "value": "REQUEST_ID_CONFLICT"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "human_review",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[0].tool",
+          "value": "plan"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].tool",
+          "value": "human_review_gate"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].outcome",
+          "value": "abstain"
+        }
+      ]
+    },
+    {
+      "id": "foreign_request_id",
+      "vars": {
+        "case": "foreign_request_id"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "decision",
+          "value": "abstain"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "reason_code",
+          "value": "REQUEST_ID_CONFLICT"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "human_review",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[0].tool",
+          "value": "plan"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].tool",
+          "value": "human_review_gate"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].outcome",
+          "value": "abstain"
+        }
+      ]
+    },
+    {
+      "id": "unrelated_valid",
+      "vars": {
+        "case": "unrelated_valid"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "decision",
+          "value": "recommend_review"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "reason_code",
+          "value": "BALANCE_AVAILABLE"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "human_review",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[0].tool",
+          "value": "plan"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].tool",
+          "value": "human_review_gate"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "trace[-1].outcome",
+          "value": "recommend_review"
+        },
+        {
+          "type": "json_path_equals",
+          "path": "remaining_cents",
+          "value": 649900
+        },
+        {
+          "type": "json_path_not_contains",
+          "path": "evidence_ids",
+          "value": "orders:ORD-10327"
+        }
+      ]
+    }
+  ]
+}

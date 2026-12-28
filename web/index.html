@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Refund Check Lab | Evidence-first review</title>
+<link rel="stylesheet" href="/style.css">
+<script defer src="/app.js"></script>
+</head>
+<body>
+<header class="top"><div class="mark">RC</div><div><div class="eyebrow">Refund Check Lab</div><h1>Know before you refund.</h1></div><span class="chip">READ-ONLY · LOCAL</span></header>
+<main>
+<section class="intro"><p>Check the request against order, captured payment and settled refund evidence. A human must approve any financial action.</p><p class="provenance">All demonstration records are synthetic and realistic. No personal or production data.</p></section>
+<div class="layout">
+<section class="panel left">
+<div class="panel-title"><h2>Case input</h2><span class="stepnum">01</span></div>
+<label for="case-select">Choose a test scenario</label>
+<select id="case-select"></select>
+<div class="keyline"><span>Request record (JSON)</span><button id="reset" class="secondary">Reset case</button></div>
+<textarea id="case-json" spellcheck="false" aria-label="Editable JSON case"></textarea>
+<div class="buttons"><button id="run">Run refund check</button><span id="busy" role="status"></span></div>
+</section>
+<section class="panel right">
+<div class="panel-title"><h2>Review outcome</h2><span class="stepnum">02</span></div>
+<div id="decision" class="decision idle" aria-live="polite"><span class="statusmark">●</span><div><strong>Awaiting check</strong><p>Choose a scenario and run the agent.</p></div></div>
+<div class="metrics"><div><span>Requested</span><strong id="requested">—</strong></div><div><span>Verified remaining</span><strong id="remaining">—</strong></div><div><span>After requested</span><strong id="after">—</strong></div></div>
+<h3>Evidence used</h3><ul id="evidence" class="evidence"><li>Nothing checked yet.</li></ul>
+<h3>Agent trace</h3><ol id="steps" class="trace"><li>Run the check to see the actual decision steps.</li></ol>
+<div id="adviser" class="adviser" hidden></div>
+<div class="safe">No payment or refund was executed. The agent cannot move money.</div>
+</section>
+</div>
+<aside class="footer"><strong>Evaluation:</strong> This evidence-first demonstration uses Future AGI Agent Learning Kit offline for reproducible fixture checks. Optional local AI advice is constrained to human-review questions. Hosted Observe access remains pending; the on-screen trace is the agent's actual local tool/decision record.</aside>
+</main>
+</body>
+</html>

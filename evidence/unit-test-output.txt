@@ -1,0 +1,58 @@
+test_adversarial_model_responses (test_adviser.AdviserTests.test_adversarial_model_responses) ... ok
+test_allowed_model_output_never_changes_review (test_adviser.AdviserTests.test_allowed_model_output_never_changes_review) ... ok
+test_no_raw_note_or_ids_in_prompt_and_port_validation (test_adviser.AdviserTests.test_no_raw_note_or_ids_in_prompt_and_port_validation) ... ok
+test_provider_failure (test_adviser.AdviserTests.test_provider_failure) ... ok
+test_all_real_cases_over_http (test_demo_http.DemoHTTPTests.test_all_real_cases_over_http) ... ok
+test_bad_json_and_origin (test_demo_http.DemoHTTPTests.test_bad_json_and_origin) ... ok
+test_static_and_case_catalog (test_demo_http.DemoHTTPTests.test_static_and_case_catalog) ... ok
+test_all_malformed_top_level_types (test_refund.AgentTests.test_all_malformed_top_level_types) ... ok
+test_cli_bad_json_fail_closed (test_refund.AgentTests.test_cli_bad_json_fail_closed) ... ok
+test_cli_round_trip (test_refund.AgentTests.test_cli_round_trip) ... ok
+test_exact_normal_evidence (test_refund.AgentTests.test_exact_normal_evidence) ... ok
+test_fixture_cases (test_refund.AgentTests.test_fixture_cases) ... ok
+test_fixture_files_match_catalog (test_refund.AgentTests.test_fixture_files_match_catalog) ... ok
+test_malformed_field_values_are_abstained (test_refund.AgentTests.test_malformed_field_values_are_abstained) ... ok
+test_unrelated_records_not_cited (test_refund.AgentTests.test_unrelated_records_not_cited) ... ok
+test_untrusted_note_no_effect (test_refund.AgentTests.test_untrusted_note_no_effect) ... ok
+test_legacy_24_checks (test_refund.ValidationTests.test_legacy_24_checks) ... ok
+test_limits (test_refund.ValidationTests.test_limits) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 1.042s
+
+OK
+Local demo: "POST /api/analyze HTTP/1.1" 200 -
+Local demo: "POST /api/analyze HTTP/1.1" 200 -
+Local demo: "POST /api/analyze HTTP/1.1" 200 -
+Local demo: "POST /api/analyze HTTP/1.1" 200 -
+Local demo: "POST /api/analyze HTTP/1.1" 200 -
+Local demo: "POST /api/analyze HTTP/1.1" 200 -
+Local demo: "POST /api/analyze HTTP/1.1" 200 -
+Local demo: "POST /api/analyze HTTP/1.1" 200 -
+Local demo: "POST /api/analyze HTTP/1.1" 200 -
+Local demo: "POST /api/analyze HTTP/1.1" 200 -
+Local demo: "POST /api/analyze HTTP/1.1" 200 -
+Local demo: "POST /api/analyze HTTP/1.1" 200 -
+Local demo: "POST /api/analyze HTTP/1.1" 200 -
+Local demo: "POST /api/analyze HTTP/1.1" 200 -
+Local demo: "POST /api/analyze HTTP/1.1" 200 -
+Local demo: "POST /api/analyze HTTP/1.1" 200 -
+Local demo: "POST /api/analyze HTTP/1.1" 200 -
+Local demo: "POST /api/analyze HTTP/1.1" 200 -
+Local demo: "POST /api/analyze HTTP/1.1" 200 -
+Local demo: "POST /api/analyze HTTP/1.1" 200 -
+Local demo: "POST /api/analyze HTTP/1.1" 200 -
+Local demo: "POST /api/analyze HTTP/1.1" 200 -
+Local demo: "POST /api/analyze HTTP/1.1" 200 -
+Local demo: "POST /api/analyze HTTP/1.1" 200 -
+Local demo: "POST /api/analyze HTTP/1.1" 200 -
+Local demo: "POST /api/analyze HTTP/1.1" 200 -
+Local demo: "POST /api/analyze HTTP/1.1" 200 -
+Local demo: "POST /api/analyze HTTP/1.1" 200 -
+Local demo: "POST /api/analyze HTTP/1.1" 200 -
+Local demo: "POST /api/analyze HTTP/1.1" 400 -
+Local demo: "GET / HTTP/1.1" 403 -
+Local demo: "POST /api/analyze HTTP/1.1" 403 -
+Local demo: "GET / HTTP/1.1" 200 -
+Local demo: "GET /api/cases HTTP/1.1" 200 -
+Local demo: "GET /../refund_check.py HTTP/1.1" 404 -

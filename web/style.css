@@ -1,0 +1,24 @@
+:root {color-scheme:light; --ink:#142a3b; --muted:#526878; --line:#dbe4e8; --blue:#195c79; --page:#eef3f5; --green:#17633e; --red:#9b352d; --amber:#8b5a10}
+*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.45}
+.top{padding:22px clamp(20px,5vw,76px);display:flex;gap:14px;align-items:center;background:#163748;color:white;border-bottom:4px solid #56b4a3}
+.mark{border:1px solid #86cfc1;border-radius:8px;padding:12px;font-weight:800;letter-spacing:.12em;color:#b3e9dc}
+.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:#b3e9dc;font-weight:700}
+h1{font-size:clamp(22px,3vw,33px);margin:1px 0}.chip{margin-left:auto;font-size:12px;border:1px solid #74a3b2;border-radius:20px;padding:6px 10px;color:#e1f3f7}
+main{max-width:1400px;margin:auto;padding:24px clamp(14px,4vw,50px)}.intro{margin-bottom:18px;color:var(--muted);font-size:15px}.intro p{margin:4px 0}.provenance{font-size:12px;font-weight:650;color:#3d5969}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:20px}.panel{background:white;padding:20px;border:1px solid var(--line);border-radius:10px;min-width:0;box-shadow:0 3px 10px #203d4910}
+.panel-title{display:flex;align-items:center;justify-content:space-between;margin-bottom:17px}.panel-title h2{font-size:19px;margin:0}.stepnum{font-size:12px;color:var(--muted);font-weight:700}
+label{font-size:13px;font-weight:650;display:block;margin-bottom:6px}select,textarea{width:100%;border:1px solid #b9c9d1;border-radius:6px;padding:10px;background:#fff;color:var(--ink);font:inherit}
+.keyline{display:flex;align-items:center;justify-content:space-between;margin:14px 0 4px;color:var(--muted);font-size:12px;font-weight:600}
+textarea{height:365px;resize:vertical;font-family:ui-monospace,monospace;font-size:12px;line-height:1.5;background:#f8fbfc}
+button{font:inherit;font-weight:700;border:0;border-radius:6px;background:var(--blue);color:white;padding:11px 16px;cursor:pointer}.secondary{background:#e7eff2;color:var(--blue);padding:6px 10px;font-size:12px}
+button:disabled{opacity:.55;cursor:wait}button:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #7bd1c4;outline-offset:2px}.buttons{display:flex;align-items:center;gap:12px;margin-top:10px}
+.decision{display:flex;gap:12px;padding:13px;border-radius:8px;background:#eef4f6;border-left:5px solid #81949a;align-items:flex-start}
+.decision strong{font-size:18px}.decision p{margin:4px 0 0;font-size:13px}.statusmark{font-size:17px}.decision.recommend_review{border-color:#26815a;background:#e9f5ee;color:var(--green)}.decision.duplicate{border-color:#b77b19;background:#fff5df;color:var(--amber)}.decision.abstain{border-color:#c15249;background:#fdf0ee;color:var(--red)}
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0}.metrics div{padding:10px;background:#f3f7f8;border-radius:6px;min-width:0}.metrics span{display:block;font-size:11px;color:var(--muted);font-weight:600}.metrics strong{font-size:14px;overflow-wrap:anywhere}
+h3{font-size:14px;margin:15px 0 8px}.evidence{margin:0;padding:0;list-style:none;display:flex;gap:6px;flex-wrap:wrap}.evidence li{font-family:ui-monospace,monospace;background:#e8f1f4;border:1px solid #d3e3e9;padding:5px 7px;border-radius:4px;font-size:11px;overflow-wrap:anywhere;max-width:100%}
+.trace{padding-left:21px;margin:0;color:var(--muted)}.trace li{margin-bottom:7px;padding-left:2px;font-size:12px}.trace strong{display:block;color:var(--ink)}.safe{padding:10px 12px;border-radius:6px;margin-top:14px;font-size:12px;color:var(--green);background:#ebf5ef;font-weight:650}
+.footer{margin-top:18px;padding:13px;border:1px solid #cbdce2;border-radius:6px;color:var(--muted);font-size:12px}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.top{padding:14px}.chip{font-size:10px}.mark{padding:8px}.panel{padding:15px}textarea{height:260px}}
+@media(prefers-reduced-motion:no-preference){button:hover{filter:brightness(.95)}}
+
+.adviser{border:1px solid #b5cbd2;background:#f1f7f9;padding:10px 12px;border-radius:6px;margin-top:14px;font-size:13px}.adviser strong{display:block;color:var(--blue)}.adviser p{margin:4px 0 0;color:var(--muted)}
