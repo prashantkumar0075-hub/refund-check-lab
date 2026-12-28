@@ -2,7 +2,7 @@
 // It never sees a decision. If the words leave more than one answer open, it asks instead of guessing.
 import { CATALOG } from './shop.js';
 
-const NUM = { one: 1, a: 1, two: 2, both: 2, three: 3, four: 4, five: 5, six: 6 };
+const NUM = { zero: 0, one: 1, a: 1, two: 2, both: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10 };
 const find = (text, re) => { const m = re.exec(text); return m ? { quote: m[0], at: m.index, m } : null; };
 const short = i => `the ${i.name.split(',')[0].toLowerCase()}`;
 const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -46,7 +46,7 @@ export function readTicket(ticket, shop, lessons = []) {
   const twice = find(text, /\b(charged|billed|debited) (me )?(twice|two times|double)\b/i);
   const whole = find(text, /\b(whole order|entire order|full order|everything back|cancel (the|my) order)\b/i);
   const money = find(text, /(?:₹|\bRs\.? ?|\bINR ?)(\d[\d,]*(?:\.\d{1,2})?)/i);
-  const share = find(text, /\b(one|two|three|four|five|six|\d)\s+of\s+(?:the |my )?(one|two|three|four|five|six|\d)\b/i);
+  const share = find(text, /\b(zero|one|two|three|four|five|six|seven|eight|nine|ten|\d+)\s+of\s+(?:the |my )?(zero|one|two|three|four|five|six|seven|eight|nine|ten|\d+)\b/i);
   let amount, sku = null, what, count = null;
   if (twice) { note(twice, 'a second payment'); amount = order.amount_cents; what = 'one of the two payments'; }
   else if (whole) { note(whole, 'every item'); amount = order.amount_cents; what = 'the whole order'; }
@@ -55,7 +55,13 @@ export function readTicket(ticket, shop, lessons = []) {
     if (lines.length > 1) return ask(`Is it ${lines.map(short).join(' or ')}?`, lines.map(i => ({ label: i.name, sku: i.sku })));
     if (lines.length === 1) {
       const [line] = lines, n = share ? NUM[share.m[1].toLowerCase()] ?? Number(share.m[1]) : null;
-      if (n && n <= line.qty) { note(share, `${n} of ${line.qty}`); amount = line.price * n; } else amount = line.price * line.qty;
+      const statedTotal = share ? NUM[share.m[2].toLowerCase()] ?? Number(share.m[2]) : null;
+      // A contradictory stated quantity must not silently become a full-order refund.
+      if (share && (!Number.isSafeInteger(n) || n < 1 || n > line.qty || statedTotal !== line.qty)) {
+        note(share, 'quantity conflicts with the order');
+        return ask(`The order has ${line.qty} of this item. How many should we look at?`, []);
+      }
+      if (share) { note(share, `${n} of ${line.qty}`); amount = line.price * n; } else amount = line.price * line.qty;
       sku = line.sku; what = n && n < line.qty ? `${n} of ${line.qty} × ${line.name}` : line.name; count = n && n < line.qty ? n : null;
     }
     if (money) {
