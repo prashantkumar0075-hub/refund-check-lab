@@ -14,6 +14,8 @@ export function readTicket(ticket, shop, lessons = []) {
 
   // Which order: the number in the message, else the only order on that email address.
   let order;
+  const orderIds = new Set([...text.matchAll(/\bTL-\d{5}\b/gi), ...ticket.subject.matchAll(/\bTL-\d{5}\b/gi)].map(m => m[0].toUpperCase()));
+  if (orderIds.size > 1) return ask('Your message mentions different order numbers. Which single order should we look at?', []);
   const id = find(text, /\bTL-\d{5}\b/i) ?? find(ticket.subject, /\bTL-\d{5}\b/i);
   const mine = shop.orders.filter(o => o.email === ticket.email);
   if (id) {
@@ -54,14 +56,52 @@ export function readTicket(ticket, shop, lessons = []) {
     const lines = order.items.filter(i => skus.has(i.sku));
     if (lines.length > 1) return ask(`Is it ${lines.map(short).join(' or ')}?`, lines.map(i => ({ label: i.name, sku: i.sku })));
     if (lines.length === 1) {
-      const [line] = lines, n = share ? NUM[share.m[1].toLowerCase()] ?? Number(share.m[1]) : null;
-      const statedTotal = share ? NUM[share.m[2].toLowerCase()] ?? Number(share.m[2]) : null;
-      // A contradictory stated quantity must not silently become a full-order refund.
-      if (share && (!Number.isSafeInteger(n) || n < 1 || n > line.qty || statedTotal !== line.qty)) {
-        note(share, 'quantity conflicts with the order');
+      const [line] = lines;
+      const parseCount = token => NUM[token.toLowerCase()] ?? Number(token);
+      // Accept an explicit quantity immediately before the identified product.
+      // A fractional, negative, formatted or contradictory quantity must fail closed.
+      const productHit = skus.get(line.sku);
+      const directAt = at => {
+        const prefix = text.slice(0, at);
+        const explicit = /(?:^|[\s(])((?:all(?:\s+the)?(?:\s+(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|[+-]?\d[\d,.]*))?|zero|one|two|both|three|four|five|six|seven|eight|nine|ten|a|[+-]?\d[\d,.]*))\s*$/i.exec(prefix);
+        return explicit ? {quote: explicit[1], at: explicit.index + explicit[0].indexOf(explicit[1])} : null;
+      };
+      const direct = directAt(productHit.at);
+      const claims = new Map();
+      for (const item of named.filter(word => word.sku === line.sku)) {
+        for (const match of text.matchAll(new RegExp(`\\b${esc(item.phrase)}\\b`, 'gi'))) {
+          const claim = directAt(match.index);
+          if (claim) claims.set(claim.at, claim.quote.toLowerCase().replace(/\s+/g, ' '));
+        }
+      }
+      if (new Set(claims.values()).size > 1) {
+        return ask('Your message gives different quantities. How many of this item should we look at?', []);
+      }
+      let n = null, statedTotal = null;
+      const quantityHit = share ?? direct;
+      if (share) {
+        n = parseCount(share.m[1]);
+        statedTotal = parseCount(share.m[2]);
+      } else if (direct) {
+        const phrase = direct.quote.toLowerCase();
+        if (/^all(?:\s|$)/.test(phrase)) {
+          const tail = phrase.replace(/^all(?:\s+the)?\s*/, '');
+          n = tail ? parseCount(tail) : line.qty;
+          statedTotal = n;
+        } else {
+          n = parseCount(phrase);
+          if (phrase === 'both') statedTotal = 2;
+        }
+      }
+      if (quantityHit && (!Number.isSafeInteger(n) || n < 1 || n > line.qty ||
+          (statedTotal !== null && statedTotal !== line.qty))) {
+        note(quantityHit, 'quantity conflicts with the order');
         return ask(`The order has ${line.qty} of this item. How many should we look at?`, []);
       }
-      if (share) { note(share, `${n} of ${line.qty}`); amount = line.price * n; } else amount = line.price * line.qty;
+      if (!quantityHit && line.qty > 1) {
+        return ask(`The order has ${line.qty} of this item. How many should we look at?`, []);
+      }
+      if (quantityHit) { note(quantityHit, `${n} of ${line.qty}`); amount = line.price * n; } else amount = line.price * line.qty;
       sku = line.sku; what = n && n < line.qty ? `${n} of ${line.qty} × ${line.name}` : line.name; count = n && n < line.qty ? n : null;
     }
     if (money) {
@@ -69,7 +109,11 @@ export function readTicket(ticket, shop, lessons = []) {
       if (amount !== undefined && said_ !== amount) return ask(`You mention ${money.quote}, but the ${what} cost ${rupees(amount)}. Which should we look at?`, []);
       amount ??= said_; what ??= money.quote;
     }
-    if (amount === undefined && order.items.length === 1 && skus.size === 0) { const [line] = order.items; amount = line.price * line.qty; sku = line.sku; what = line.name; }
+    if (amount === undefined && order.items.length === 1 && skus.size === 0) {
+      const [line] = order.items;
+      if (line.qty > 1) return ask(`The order has ${line.qty} of this item. How many should we look at?`, []);
+      amount = line.price * line.qty; sku = line.sku; what = line.name;
+    }
     if (amount === undefined) {
       const phrase = find(text, /\bthe ([a-z]+(?: [a-z]+)?) (?:is|was|are|came|arrived|leaks|broke|has|does)\b/i);
       return ask(`Which item do you mean, ${order.items.map(short).join(' or ')}?`, order.items.map(i => ({ label: i.name, sku: i.sku })), phrase?.m[1].toLowerCase() ?? null, skus.size === 0);
