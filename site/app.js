@@ -8,7 +8,7 @@ const h = (tag, props = {}, ...kids) => {
 };
 const solid = kids => kids.flat(Infinity).filter(k => k !== null && k !== undefined && k !== false);
 const fill = (el, ...kids) => el.replaceChildren(...solid(kids));
-let lessons = [], current = TICKETS[0].id, own = null, last = null, sent = new Set(), changed = new Set();
+let lessons = [], current = TICKETS[0].id, own = null, last = null, changed = new Set();
 try { for (const l of JSON.parse(localStorage.getItem(KEY)) ?? []) { const r = tryLesson(l, lessons); if (r.kept) lessons = r.lessons; } } catch { lessons = []; }
 const remember = () => { try { localStorage.setItem(KEY, JSON.stringify(lessons)); } catch { /* private window: lessons last until the page closes */ } };
 const tickets = () => own ? [...TICKETS, own] : TICKETS;
@@ -32,12 +32,27 @@ function ticket() {
   const t = tickets().find(x => x.id === current); if (!t) return compose();
   const a = answer(t, lessons), box = h('textarea', { id: 'reply', rows: 4, value: a.reply });
   const title = { review: () => `${rupees(a.read.amount)} for human review`, done_before: () => 'Already refunded', hold: () => 'Hold this one', ask: () => 'Ask for clarification' }[a.next]();
-  const copy = h('button', { type: 'button', class: 'main', onclick: async () => { try { await navigator.clipboard.writeText(box.value); } catch { box.select(); document.execCommand?.('copy'); } sent.add(t.id); copy.textContent = 'Copied'; } }, 'Copy reply');
+  const copyStatus = h('span', { role: 'status', 'aria-live': 'polite' });
+  const copy = h('button', { type: 'button', class: 'main', onclick: async () => {
+    copy.disabled = true;
+    copyStatus.textContent = '';
+    const draft = box.value;
+    let copied = false, selected = false;
+    try { await navigator.clipboard.writeText(draft); copied = true; }
+    catch {
+      try { box.focus(); box.select(); selected = true; copied = document.execCommand?.('copy') === true; } catch { /* manual copy remains available */ }
+    }
+    const currentCopied = copied && (selected || draft === box.value);
+    copy.textContent = currentCopied ? 'Copied' : 'Copy reply';
+    copyStatus.textContent = currentCopied ? 'Draft copied to clipboard.' : copied ? 'The previous draft was copied. Copy the current draft again.' : selected ? 'Could not copy automatically. The draft is selected; copy it manually.' : 'Could not copy automatically. Select the draft and copy it manually.';
+    copy.disabled = false;
+  } }, 'Copy reply');
+  box.addEventListener('input', () => { copy.textContent = 'Copy reply'; copyStatus.textContent = ''; });
   fill($('#ticket'), 
     h('div', { class: 'from' }, h('h2', {}, t.who), h('span', {}, `${t.email}, ${t.at}`)), words(t, a),
     a.read.said.length ? h('ul', { class: 'means' }, a.read.said.map(s => h('li', {}, `“${s.quote}” `, h('b', {}, s.means)))) : null,
     h('div', { class: `next ${a.next}` }, h('h3', {}, title), h('p', {}, a.why)),
-    h('div', { class: 'reply' }, h('label', { htmlFor: 'reply' }, 'Draft reply'), box, h('div', { class: 'row' }, copy, a.next === 'review' ? h('span', {}, 'You decide on the refund in your own payment system.') : null)),
+    h('div', { class: 'reply' }, h('label', { htmlFor: 'reply' }, 'Draft reply'), box, h('div', { class: 'row' }, copy, copyStatus, a.next === 'review' ? h('span', {}, 'You decide on the refund in your own payment system.') : null)),
     a.next === 'ask' && a.read.teachable ? teach(t, a) : last?.id === t.id ? verdict(last) : null);
   money(t, a);
 }
@@ -95,7 +110,7 @@ function learned() {
   const save = () => { const url = URL.createObjectURL(new Blob([JSON.stringify(evalSuite(lessons), null, 2)], { type: 'application/json' })), a = h('a', { href: url, download: 'desk-suite.json' }); a.click(); setTimeout(() => URL.revokeObjectURL(url), 1000); };
   fill($('#learned'), 
     h('div', {}, h('h2', {}, lessons.length ? 'What you have taught it' : 'Teach a phrase and compare decisions'),
-      h('p', {}, wrong ? `${wrong} of these messages use words the desk doesn't know, so it asks the customer. Open Priya's message and teach it what a chai pan is.` : 'Every message is now demo cases matched expected decisions.'),
+      h('p', {}, wrong ? `${wrong} of these messages use words the desk doesn't know, so it asks the customer. Open Priya's message and teach it what a chai pan is.` : 'All demo cases now match their expected decisions.'),
       h('ul', { class: 'lessons' }, lessons.map(l => h('li', {}, h('span', {}, `“${l.phrase}” means ${CATALOG[l.sku].name}`), h('button', { type: 'button', 'aria-label': `Forget ${l.phrase}`, onclick: () => { lessons = lessons.filter(x => x !== l); last = null; changed.clear(); remember(); draw(); } }, 'Forget')))),
       h('div', { class: 'row' }, h('button', { type: 'button', class: 'quiet', onclick: save }, 'Download as a Future AGI test suite'))),
     h('ul', { class: 'cases', 'aria-label': `${now.length - wrong} of ${now.length} demo cases matched expected decisions` }, now.map(n => { const c = CASES.find(x => x.id === n.id); return h('li', { class: `${n.ok ? '' : 'no'} ${changed.has(n.id) ? 'changed' : ''}`, title: `${c.who}: ${c.text}` }, h('i', { 'aria-hidden': 'true' }, n.ok ? '✓' : '?'), c.who.split(' ')[0], h('span', { class: 'skip' }, n.ok ? ', right' : ', asks instead')); })));
