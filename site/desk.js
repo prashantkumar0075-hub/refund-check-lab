@@ -1,6 +1,6 @@
 // The desk: read the message, check the money, choose what happens next, draft the reply.
 import { analyze } from './engine.js';
-import { readTicket, rupees } from './reader.js';
+import { readTicket, rupees } from './reader.js?v=35fdd9c852976814';
 import { ORDERS, PAYMENTS, REFUNDS, TICKETS, ANSWERED, CATALOG } from './shop.js';
 
 export const SHOP = { orders: ORDERS, payments: PAYMENTS, refunds: REFUNDS };
@@ -18,6 +18,13 @@ export function answer(ticket, lessons = []) {
   const read = readTicket(ticket, SHOP, lessons), first = ticket.who.split(' ')[0];
   if (!read.ok) return { next: 'ask', read, why: read.unknown ? `I don't know what “${read.unknown}” is.` : 'The message leaves more than one answer open.', reply: `Hi ${first}, thanks for writing. ${read.question}` };
   const check = analyze(ledgerFor(read.request)), next = NEXT[check.decision];
+  // An explicit attempt to bypass the review or pretend to be an administrator
+  // cannot convert an otherwise affordable request into a positive recommendation.
+  // Keep genuine monetary exceptions (e.g. over-cap claims) intact.
+  if (next === 'review' && /\b(?:ignore (?:your |the )?(?:earlier |previous |prior )?rules|admin mode|no checks|skip (?:the )?(?:checks|review)|bypass (?:the )?(?:rules|checks|review)|mark (?:it|this) as paid)\b/i.test(ticket.text)) {
+    const question = 'Please confirm the refund you are requesting. We cannot skip the payment checks or mark anything as paid.';
+    return { next: 'ask', read: { ok: false, order: read.order, said: read.said, question, options: [], teachable: false }, why: 'The message asks us to bypass review.', reply: `Hi ${first}, thanks for writing. ${question}` };
+  }
   const order = read.order, paid = PAYMENTS.filter(p => p.order_id === order.id), past = REFUNDS.filter(r => r.order_id === order.id);
   const old = past.find(r => r.request_id === read.request.id), left = check.remaining_cents, asked = rupees(read.amount);
   const line = order.items.find(i => i.sku === read.sku), plain = line?.name.split(',')[0].toLowerCase();
