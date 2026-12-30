@@ -7,6 +7,38 @@ const find = (text, re) => { const m = re.exec(text); return m ? { quote: m[0], 
 const short = i => `the ${i.name.split(',')[0].toLowerCase()}`;
 const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
+// Scope/consent is independent of the money check. A complaint may be
+// a legitimate request, but explicit denial, withdrawal, conditional intent
+// and a purely informational inquiry must not turn item/amount text into a
+// positive refund recommendation. No customer has authorized a live refund.
+function clarifyIntent(text) {
+  const t = text.replace(/[’‘]/g, "'").replace(/\s+/g, " ");
+  const refundWords = "(?:refund(?:ed|ing|s)?|(?:my |the )?money back|(?:my |the )?payment back)";
+  const denied = [
+    new RegExp("\\b(?:do not|don't|does not|doesn't|did not|didn't|must not|mustn't|never)\\s+(?:want\\s+|need\\s+|seek\\s+|request\\s+|ask\\s+for\\s+|process\\s+|issue\\s+|make\\s+|send\\s+|give\\s+)?(?:a |an |any |the |my )?" + refundWords + "\\b", "i"),
+    new RegExp("\\b(?:not (?:asking for|requesting|seeking|wanting)|no|cancel|withdraw|retract|stop|pause|hold off on)\\s+(?:a |an |any |the |my )?" + refundWords + "\\b", "i"),
+    /\b(?:changed my mind|no longer want|do not proceed|don't proceed|not yet)\b.{0,100}\brefund\b|\brefund\b.{0,70}\b(?:changed my mind|not yet|no longer needed|no longer want|not needed|not necessary)\b/i,
+    /\b(?:please )?(?:don't|do not)\s+(?:refund|return my payment)\b/i,
+    /\b(?:do not|don't|not)\s+(?:wish to be refunded|authori[sz](?:e|ing)\s+(?:a |the |any )?refund)\b|\brefund\b.{0,80}\b(?:actually|on second thought)\s*[,;:-]?\s*(?:don't|do not|never mind|cancel that|forget it|stop)\b/i,
+    /\brefund\b.{0,50}\b(?:not required|not requested|not wanted|cancelled|canceled|withdrawn)\b/i
+  ];
+  if (denied.some(re => re.test(t))) return "It sounds as if you do not want a refund, or want us to pause it. Could you confirm what you would like us to do?";
+  const conditional = /\brefund\b.{0,100}\b(?:only if|if|unless|provided that|depending on)\b|\b(?:only if|unless|provided that|if)\b.{0,110}\brefund\b/i;
+  const tentative = /\b(?:is|would) (?:a|the|an) refund\b.{0,65}\b(?:possible|available|allowed|eligible)\b|\b(?:refund policy|how (?:does|do) refunds? work|am i eligible for (?:a |the )?refund)\b|\b(?:might|maybe|perhaps|considering)\b.{0,70}\brefund\b/i;
+  if (conditional.test(t) || tentative.test(t)) return "Are you requesting a refund now, or only asking about whether one might be available? Please confirm before we check an amount.";
+  // A simple positive acknowledgment does not establish refund intent.
+  // A positive request in a separate clause still takes precedence here;
+  // explicit denial above always wins when the request is contradictory.
+  const positive = /\b(?:refund(?:ed|ing|s)?|money back|return (?:it|the|my)|please return|want to return|send (?:it )?back|(?:charged|billed|debited) (?:me )?(?:twice|double)|cancel (?:the|my) order|everything back|approve)\b/i;
+  const acknowledgment = /\b(?:arrived fine|arrived safely|works? (?:fine|great|well|perfectly)|everything is (?:fine|good|great)|all good|no (?:issue|problem)s?|just (?:checking|asking)|thanks for the update|thank you for the update)\b/i;
+  if (acknowledgment.test(t) && !positive.test(t)) return "Thanks for the update. Are you asking us to check a refund, or just confirming the order?";
+  const complaint = /\b(?:broke|broken|cracked|damaged|dented|defective|leak(?:s|ed|ing)?|rust(?:ed|y|ing)?|wrong|too (?:small|large|heavy|big|short|long)|much smaller|not safe|loose|arrived in pieces|smells? of|does not (?:work|sit|fit)|doesn't (?:work|sit|fit)|flickers|missing)\b/i;
+  const clarification = /\b(?:i mean|what i meant|the item i meant|the one i mentioned)\b/i;
+  if (!positive.test(t) && !complaint.test(t) && !clarification.test(t))
+    return "Are you asking us to check a refund? Please confirm what you want us to do with this order.";
+  return null;
+}
+
 export function readTicket(ticket, shop, lessons = []) {
   const text = ticket.text, said = [];
   const note = (hit, means) => { if (hit) said.push({ quote: hit.quote, at: hit.at, means }); };
@@ -14,6 +46,8 @@ export function readTicket(ticket, shop, lessons = []) {
 
   // Which order: the number in the message, else the only order on that email address.
   let order;
+  const intentQuestion = clarifyIntent(text);
+  if (intentQuestion) return ask(intentQuestion, []);
   const orderIds = new Set([...text.matchAll(/\bTL-\d{5}\b/gi), ...ticket.subject.matchAll(/\bTL-\d{5}\b/gi)].map(m => m[0].toUpperCase()));
   if (orderIds.size > 1) return ask('Your message mentions different order numbers. Which single order should we look at?', []);
   const id = find(text, /\bTL-\d{5}\b/i) ?? find(ticket.subject, /\bTL-\d{5}\b/i);

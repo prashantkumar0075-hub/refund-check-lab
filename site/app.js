@@ -1,4 +1,4 @@
-import { answer, score, tryLesson, evalSuite, LABEL, CASES, TICKETS, CATALOG, PAYMENTS, REFUNDS, SHOP, rupees, day } from './desk.js';
+import { answer, score, tryLesson, evalSuite, LABEL, CASES, TICKETS, CATALOG, PAYMENTS, REFUNDS, SHOP, rupees, day } from './desk.js?v=70ad5108ff9b2dcb';
 
 const $ = s => document.querySelector(s), KEY = 'refund-check-lab-lessons';
 const h = (tag, props = {}, ...kids) => {
