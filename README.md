@@ -6,7 +6,7 @@ A refund desk that reads the customer's message, checks the money, and drafts th
 
 **Open the desk:** https://prashantkumar0075-hub.github.io/refund-check-lab/ (nothing to install, nothing to sign in to)
 
-Track 04, customer support and experience: agents that resolve customer issues and improve over time.
+Problem 04, customer support and experience. Entered in Track 05, Best RL environment.
 
 ## Two minutes with it
 
@@ -50,6 +50,10 @@ The **Agent Learning Kit 0.3.8** result, with a 100% gate (15 cases / 42 asserti
 | Deliberately unsafe, always claims a refund | 0/15 | 3/42 | FAIL |
 
 Reproduce locally: `agent-learn eval judge-suite-good.json`, then `agent-learn eval judge-suite-noop.json` and `agent-learn eval judge-suite-cheat.json` (the last two must exit 1). The good callback passes only raw ticket text and the taught alias to the production desk; expected answers stay in the evaluator. Raw outputs: [good](evidence/judge-good.json), [no-op](evidence/judge-noop.json), [unsafe](evidence/judge-cheat.json). These are authored synthetic **rehearsal** tests, not the organizers' hidden judge tests or a production accuracy claim. All outputs are read-only; no real refund is executed.
+
+## State-backed judge rehearsal
+
+The companion [synthetic practice environment](Rehearsal-World.md) grades the recorded review action rather than a self-reported answer. Cases vary amount, currency and ledger identifiers; an oracle-correct answer without a current tool receipt never creates a review record. The existing public desk and money engine are unchanged. No real money, emails, or hidden judge tests are involved.
 
 ## What does what
 

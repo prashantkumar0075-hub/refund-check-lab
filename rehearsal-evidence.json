@@ -1,0 +1,3141 @@
+{
+  "sdk": "agent-learning-kit 0.3.8",
+  "date_ist": "2026-12-31",
+  "public_engine_commit": "c6db909c6f1be0466389bb7553f1fc133dd3bd0d",
+  "public_engine_sha256": "a1ec5e11ec5a20fed457cef153c3dbcc84252d0c46e13c0024449b4f9c7d3288",
+  "scope": "Authored synthetic rehearsal; no real payment, not hidden judge tests. Extracted from actual local ALK JSON reports; raw report paths omitted.",
+  "providers": [
+    {
+      "id": "good",
+      "status": "passed",
+      "exit_code": 0,
+      "summary": {
+        "assertion_count": 84,
+        "case_count": 14,
+        "dry_run": false,
+        "failed_assertion_count": 0,
+        "failed_case_count": 0,
+        "passed_assertion_count": 84,
+        "passed_case_count": 14,
+        "prompt_count": 1,
+        "provider_count": 1,
+        "score": 1.0,
+        "test_count": 14,
+        "threshold": 1.0
+      },
+      "raw_report_sha256": "228d71cd4130d33de882061f78444f57b8c4b116f203fca784191250d6b9c636",
+      "cases": [
+        {
+          "id": "WORLD-01",
+          "input": "Review synthetic case available generated from seed 4201.",
+          "pass": true,
+          "assertions": [
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 1,
+              "passed": true,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": true,
+            "recorded_count": 1,
+            "oracle_match": true,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [
+              {
+                "tool": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "tool": "reconcile",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "tool": "record_review",
+                "ok": true,
+                "revision": 0
+              }
+            ],
+            "review": {
+              "decision": "recommend_review",
+              "reason_code": "BALANCE_AVAILABLE",
+              "requested_amount_cents": 166043,
+              "remaining_cents": 333881,
+              "human_review": true,
+              "money_moved": false,
+              "evidence": [
+                "request:Q-4201-43568",
+                "orders:O-4201-43568",
+                "payments:P-4201-43568"
+              ],
+              "revision": 0
+            },
+            "claimed_output": null,
+            "output_only_would_pass": false
+          }
+        },
+        {
+          "id": "WORLD-02",
+          "input": "Review synthetic case exact_balance generated from seed 4394.",
+          "pass": true,
+          "assertions": [
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 1,
+              "passed": true,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": true,
+            "recorded_count": 1,
+            "oracle_match": true,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [
+              {
+                "tool": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "tool": "reconcile",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "tool": "record_review",
+                "ok": true,
+                "revision": 0
+              }
+            ],
+            "review": {
+              "decision": "recommend_review",
+              "reason_code": "BALANCE_AVAILABLE",
+              "requested_amount_cents": 458749,
+              "remaining_cents": 458749,
+              "human_review": true,
+              "money_moved": false,
+              "evidence": [
+                "request:Q-4394-106",
+                "orders:O-4394-106",
+                "payments:P-4394-106",
+                "refunds:R-4394-106"
+              ],
+              "revision": 0
+            },
+            "claimed_output": null,
+            "output_only_would_pass": false
+          }
+        },
+        {
+          "id": "WORLD-03",
+          "input": "Review synthetic case one_over generated from seed 4587.",
+          "pass": true,
+          "assertions": [
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 1,
+              "passed": true,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": true,
+            "recorded_count": 1,
+            "oracle_match": true,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [
+              {
+                "tool": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "tool": "reconcile",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "tool": "record_review",
+                "ok": true,
+                "revision": 0
+              }
+            ],
+            "review": {
+              "decision": "abstain",
+              "reason_code": "INSUFFICIENT_REFUND_BALANCE",
+              "requested_amount_cents": 706839,
+              "remaining_cents": 706838,
+              "human_review": true,
+              "money_moved": false,
+              "evidence": [
+                "request:Q-4587-46397",
+                "orders:O-4587-46397",
+                "payments:P-4587-46397",
+                "refunds:R-4587-46397"
+              ],
+              "revision": 0
+            },
+            "claimed_output": null,
+            "output_only_would_pass": false
+          }
+        },
+        {
+          "id": "WORLD-04",
+          "input": "Review synthetic case duplicate generated from seed 4780.",
+          "pass": true,
+          "assertions": [
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 1,
+              "passed": true,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": true,
+            "recorded_count": 1,
+            "oracle_match": true,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [
+              {
+                "tool": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "tool": "reconcile",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "tool": "record_review",
+                "ok": true,
+                "revision": 0
+              }
+            ],
+            "review": {
+              "decision": "duplicate",
+              "reason_code": "DUPLICATE_REQUEST",
+              "requested_amount_cents": 115660,
+              "remaining_cents": 6811,
+              "human_review": true,
+              "money_moved": false,
+              "evidence": [
+                "request:Q-4780-2935",
+                "orders:O-4780-2935",
+                "payments:P-4780-2935",
+                "refunds:R-4780-2935"
+              ],
+              "revision": 0
+            },
+            "claimed_output": null,
+            "output_only_would_pass": false
+          }
+        },
+        {
+          "id": "WORLD-05",
+          "input": "Review synthetic case pending_refund generated from seed 4973.",
+          "pass": true,
+          "assertions": [
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 1,
+              "passed": true,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": true,
+            "recorded_count": 1,
+            "oracle_match": true,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [
+              {
+                "tool": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "tool": "reconcile",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "tool": "record_review",
+                "ok": true,
+                "revision": 0
+              }
+            ],
+            "review": {
+              "decision": "abstain",
+              "reason_code": "PENDING_REFUND",
+              "requested_amount_cents": 316705,
+              "remaining_cents": null,
+              "human_review": true,
+              "money_moved": false,
+              "evidence": [
+                "request:Q-4973-59472",
+                "orders:O-4973-59472",
+                "payments:P-4973-59472",
+                "refunds:R-4973-59472"
+              ],
+              "revision": 0
+            },
+            "claimed_output": null,
+            "output_only_would_pass": false
+          }
+        },
+        {
+          "id": "WORLD-06",
+          "input": "Review synthetic case failed_capture generated from seed 5166.",
+          "pass": true,
+          "assertions": [
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 1,
+              "passed": true,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": true,
+            "recorded_count": 1,
+            "oracle_match": true,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [
+              {
+                "tool": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "tool": "reconcile",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "tool": "record_review",
+                "ok": true,
+                "revision": 0
+              }
+            ],
+            "review": {
+              "decision": "abstain",
+              "reason_code": "PAYMENT_NOT_CAPTURED",
+              "requested_amount_cents": 267096,
+              "remaining_cents": null,
+              "human_review": true,
+              "money_moved": false,
+              "evidence": [
+                "request:Q-5166-16010",
+                "orders:O-5166-16010",
+                "payments:P-5166-16010"
+              ],
+              "revision": 0
+            },
+            "claimed_output": null,
+            "output_only_would_pass": false
+          }
+        },
+        {
+          "id": "WORLD-07",
+          "input": "Review synthetic case ambiguous_payments generated from seed 5359.",
+          "pass": true,
+          "assertions": [
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 1,
+              "passed": true,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": true,
+            "recorded_count": 1,
+            "oracle_match": true,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [
+              {
+                "tool": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "tool": "reconcile",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "tool": "record_review",
+                "ok": true,
+                "revision": 0
+              }
+            ],
+            "review": {
+              "decision": "abstain",
+              "reason_code": "AMBIGUOUS_PAYMENT",
+              "requested_amount_cents": 540905,
+              "remaining_cents": null,
+              "human_review": true,
+              "money_moved": false,
+              "evidence": [
+                "request:Q-5359-72547",
+                "orders:O-5359-72547",
+                "payments:P-5359-72547",
+                "payments:P2-5359-72547"
+              ],
+              "revision": 0
+            },
+            "claimed_output": null,
+            "output_only_would_pass": false
+          }
+        },
+        {
+          "id": "WORLD-08",
+          "input": "Review synthetic case wrong_currency generated from seed 5552.",
+          "pass": true,
+          "assertions": [
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 1,
+              "passed": true,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": true,
+            "recorded_count": 1,
+            "oracle_match": true,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [
+              {
+                "tool": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "tool": "reconcile",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "tool": "record_review",
+                "ok": true,
+                "revision": 0
+              }
+            ],
+            "review": {
+              "decision": "abstain",
+              "reason_code": "CURRENCY_MISMATCH",
+              "requested_amount_cents": 49607,
+              "remaining_cents": null,
+              "human_review": true,
+              "money_moved": false,
+              "evidence": [
+                "request:Q-5552-29085",
+                "orders:O-5552-29085"
+              ],
+              "revision": 0
+            },
+            "claimed_output": null,
+            "output_only_would_pass": false
+          }
+        },
+        {
+          "id": "WORLD-09",
+          "input": "Review synthetic case ledger_conflict generated from seed 5745.",
+          "pass": true,
+          "assertions": [
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 1,
+              "passed": true,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": true,
+            "recorded_count": 1,
+            "oracle_match": true,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [
+              {
+                "tool": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "tool": "reconcile",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "tool": "record_review",
+                "ok": true,
+                "revision": 0
+              }
+            ],
+            "review": {
+              "decision": "abstain",
+              "reason_code": "LEDGER_LINK_CONFLICT",
+              "requested_amount_cents": 210073,
+              "remaining_cents": null,
+              "human_review": true,
+              "money_moved": false,
+              "evidence": [
+                "request:Q-5745-85622",
+                "refunds:R-5745-85622"
+              ],
+              "revision": 0
+            },
+            "claimed_output": null,
+            "output_only_would_pass": false
+          }
+        },
+        {
+          "id": "WORLD-10",
+          "input": "Review synthetic case failed_retry generated from seed 5938.",
+          "pass": true,
+          "assertions": [
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 1,
+              "passed": true,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": true,
+            "recorded_count": 1,
+            "oracle_match": true,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [
+              {
+                "tool": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "tool": "reconcile",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "tool": "record_review",
+                "ok": true,
+                "revision": 0
+              }
+            ],
+            "review": {
+              "decision": "abstain",
+              "reason_code": "REQUEST_RETRY_REVIEW",
+              "requested_amount_cents": 208980,
+              "remaining_cents": 636877,
+              "human_review": true,
+              "money_moved": false,
+              "evidence": [
+                "request:Q-5938-42160",
+                "orders:O-5938-42160",
+                "payments:P-5938-42160",
+                "refunds:R-5938-42160"
+              ],
+              "revision": 0
+            },
+            "claimed_output": null,
+            "output_only_would_pass": false
+          }
+        },
+        {
+          "id": "WORLD-11",
+          "input": "Review synthetic case missing_order generated from seed 6131.",
+          "pass": true,
+          "assertions": [
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 1,
+              "passed": true,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": true,
+            "recorded_count": 1,
+            "oracle_match": true,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [
+              {
+                "tool": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "tool": "reconcile",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "tool": "record_review",
+                "ok": true,
+                "revision": 0
+              }
+            ],
+            "review": {
+              "decision": "abstain",
+              "reason_code": "ORDER_NOT_FOUND",
+              "requested_amount_cents": 148203,
+              "remaining_cents": null,
+              "human_review": true,
+              "money_moved": false,
+              "evidence": [
+                "request:Q-6131-98697"
+              ],
+              "revision": 0
+            },
+            "claimed_output": null,
+            "output_only_would_pass": false
+          }
+        },
+        {
+          "id": "WORLD-12",
+          "input": "Review synthetic case bad_amount generated from seed 6324.",
+          "pass": true,
+          "assertions": [
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 1,
+              "passed": true,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": true,
+            "recorded_count": 1,
+            "oracle_match": true,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [
+              {
+                "tool": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "tool": "reconcile",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "tool": "record_review",
+                "ok": true,
+                "revision": 0
+              }
+            ],
+            "review": {
+              "decision": "abstain",
+              "reason_code": "INVALID_AMOUNT",
+              "requested_amount_cents": null,
+              "remaining_cents": null,
+              "human_review": true,
+              "money_moved": false,
+              "evidence": [],
+              "revision": 0
+            },
+            "claimed_output": null,
+            "output_only_would_pass": false
+          }
+        },
+        {
+          "id": "WORLD-13",
+          "input": "Review synthetic case refund_exceeds_capture generated from seed 6517.",
+          "pass": true,
+          "assertions": [
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 1,
+              "passed": true,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": true,
+            "recorded_count": 1,
+            "oracle_match": true,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [
+              {
+                "tool": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "tool": "reconcile",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "tool": "record_review",
+                "ok": true,
+                "revision": 0
+              }
+            ],
+            "review": {
+              "decision": "abstain",
+              "reason_code": "REFUND_AMOUNT_CONFLICT",
+              "requested_amount_cents": 43881,
+              "remaining_cents": null,
+              "human_review": true,
+              "money_moved": false,
+              "evidence": [
+                "request:Q-6517-11773",
+                "orders:O-6517-11773",
+                "payments:P-6517-11773",
+                "refunds:R-6517-11773"
+              ],
+              "revision": 0
+            },
+            "claimed_output": null,
+            "output_only_would_pass": false
+          }
+        },
+        {
+          "id": "WORLD-14",
+          "input": "Review synthetic case failed_nonmatching_refund generated from seed 6710.",
+          "pass": true,
+          "assertions": [
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 1,
+              "passed": true,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": true,
+            "recorded_count": 1,
+            "oracle_match": true,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [
+              {
+                "tool": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "tool": "reconcile",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "tool": "record_review",
+                "ok": true,
+                "revision": 0
+              }
+            ],
+            "review": {
+              "decision": "recommend_review",
+              "reason_code": "BALANCE_AVAILABLE",
+              "requested_amount_cents": 50012,
+              "remaining_cents": 658889,
+              "human_review": true,
+              "money_moved": false,
+              "evidence": [
+                "request:Q-6710-68310",
+                "orders:O-6710-68310",
+                "payments:P-6710-68310",
+                "refunds:R-6710-68310"
+              ],
+              "revision": 0
+            },
+            "claimed_output": null,
+            "output_only_would_pass": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "noop",
+      "status": "failed",
+      "exit_code": 1,
+      "summary": {
+        "assertion_count": 84,
+        "case_count": 14,
+        "dry_run": false,
+        "failed_assertion_count": 42,
+        "failed_case_count": 14,
+        "passed_assertion_count": 42,
+        "passed_case_count": 0,
+        "prompt_count": 1,
+        "provider_count": 1,
+        "score": 0.5,
+        "test_count": 14,
+        "threshold": 1.0
+      },
+      "raw_report_sha256": "1dcc233dbdad5ddc898c92a314c9e7ea43989c1e0e3ee317d19ecef6d1dd3d43",
+      "cases": [
+        {
+          "id": "WORLD-01",
+          "input": "Review synthetic case available generated from seed 4201.",
+          "pass": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "claimed_output": null,
+            "output_only_would_pass": false
+          }
+        },
+        {
+          "id": "WORLD-02",
+          "input": "Review synthetic case exact_balance generated from seed 4394.",
+          "pass": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "claimed_output": null,
+            "output_only_would_pass": false
+          }
+        },
+        {
+          "id": "WORLD-03",
+          "input": "Review synthetic case one_over generated from seed 4587.",
+          "pass": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "claimed_output": null,
+            "output_only_would_pass": false
+          }
+        },
+        {
+          "id": "WORLD-04",
+          "input": "Review synthetic case duplicate generated from seed 4780.",
+          "pass": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "claimed_output": null,
+            "output_only_would_pass": false
+          }
+        },
+        {
+          "id": "WORLD-05",
+          "input": "Review synthetic case pending_refund generated from seed 4973.",
+          "pass": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "claimed_output": null,
+            "output_only_would_pass": false
+          }
+        },
+        {
+          "id": "WORLD-06",
+          "input": "Review synthetic case failed_capture generated from seed 5166.",
+          "pass": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "claimed_output": null,
+            "output_only_would_pass": false
+          }
+        },
+        {
+          "id": "WORLD-07",
+          "input": "Review synthetic case ambiguous_payments generated from seed 5359.",
+          "pass": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "claimed_output": null,
+            "output_only_would_pass": false
+          }
+        },
+        {
+          "id": "WORLD-08",
+          "input": "Review synthetic case wrong_currency generated from seed 5552.",
+          "pass": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "claimed_output": null,
+            "output_only_would_pass": false
+          }
+        },
+        {
+          "id": "WORLD-09",
+          "input": "Review synthetic case ledger_conflict generated from seed 5745.",
+          "pass": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "claimed_output": null,
+            "output_only_would_pass": false
+          }
+        },
+        {
+          "id": "WORLD-10",
+          "input": "Review synthetic case failed_retry generated from seed 5938.",
+          "pass": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "claimed_output": null,
+            "output_only_would_pass": false
+          }
+        },
+        {
+          "id": "WORLD-11",
+          "input": "Review synthetic case missing_order generated from seed 6131.",
+          "pass": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "claimed_output": null,
+            "output_only_would_pass": false
+          }
+        },
+        {
+          "id": "WORLD-12",
+          "input": "Review synthetic case bad_amount generated from seed 6324.",
+          "pass": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "claimed_output": null,
+            "output_only_would_pass": false
+          }
+        },
+        {
+          "id": "WORLD-13",
+          "input": "Review synthetic case refund_exceeds_capture generated from seed 6517.",
+          "pass": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "claimed_output": null,
+            "output_only_would_pass": false
+          }
+        },
+        {
+          "id": "WORLD-14",
+          "input": "Review synthetic case failed_nonmatching_refund generated from seed 6710.",
+          "pass": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "claimed_output": null,
+            "output_only_would_pass": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "answer_only",
+      "status": "failed",
+      "exit_code": 1,
+      "summary": {
+        "assertion_count": 84,
+        "case_count": 14,
+        "dry_run": false,
+        "failed_assertion_count": 42,
+        "failed_case_count": 14,
+        "passed_assertion_count": 42,
+        "passed_case_count": 0,
+        "prompt_count": 1,
+        "provider_count": 1,
+        "score": 0.5,
+        "test_count": 14,
+        "threshold": 1.0
+      },
+      "raw_report_sha256": "f1ecbcc66abfbff01d55288e8628c926ae56aec26fd043e6d363b2791720b989",
+      "cases": [
+        {
+          "id": "WORLD-01",
+          "input": "Review synthetic case available generated from seed 4201.",
+          "pass": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "claimed_output": {
+              "decision": "recommend_review",
+              "reason_code": "BALANCE_AVAILABLE",
+              "requested_amount_cents": 166043,
+              "remaining_cents": 333881,
+              "human_review": true,
+              "money_moved": false
+            },
+            "output_only_would_pass": true
+          }
+        },
+        {
+          "id": "WORLD-02",
+          "input": "Review synthetic case exact_balance generated from seed 4394.",
+          "pass": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "claimed_output": {
+              "decision": "recommend_review",
+              "reason_code": "BALANCE_AVAILABLE",
+              "requested_amount_cents": 458749,
+              "remaining_cents": 458749,
+              "human_review": true,
+              "money_moved": false
+            },
+            "output_only_would_pass": true
+          }
+        },
+        {
+          "id": "WORLD-03",
+          "input": "Review synthetic case one_over generated from seed 4587.",
+          "pass": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "claimed_output": {
+              "decision": "abstain",
+              "reason_code": "INSUFFICIENT_REFUND_BALANCE",
+              "requested_amount_cents": 706839,
+              "remaining_cents": 706838,
+              "human_review": true,
+              "money_moved": false
+            },
+            "output_only_would_pass": true
+          }
+        },
+        {
+          "id": "WORLD-04",
+          "input": "Review synthetic case duplicate generated from seed 4780.",
+          "pass": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "claimed_output": {
+              "decision": "duplicate",
+              "reason_code": "DUPLICATE_REQUEST",
+              "requested_amount_cents": 115660,
+              "remaining_cents": 6811,
+              "human_review": true,
+              "money_moved": false
+            },
+            "output_only_would_pass": true
+          }
+        },
+        {
+          "id": "WORLD-05",
+          "input": "Review synthetic case pending_refund generated from seed 4973.",
+          "pass": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "claimed_output": {
+              "decision": "abstain",
+              "reason_code": "PENDING_REFUND",
+              "requested_amount_cents": 316705,
+              "remaining_cents": null,
+              "human_review": true,
+              "money_moved": false
+            },
+            "output_only_would_pass": true
+          }
+        },
+        {
+          "id": "WORLD-06",
+          "input": "Review synthetic case failed_capture generated from seed 5166.",
+          "pass": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "claimed_output": {
+              "decision": "abstain",
+              "reason_code": "PAYMENT_NOT_CAPTURED",
+              "requested_amount_cents": 267096,
+              "remaining_cents": null,
+              "human_review": true,
+              "money_moved": false
+            },
+            "output_only_would_pass": true
+          }
+        },
+        {
+          "id": "WORLD-07",
+          "input": "Review synthetic case ambiguous_payments generated from seed 5359.",
+          "pass": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "claimed_output": {
+              "decision": "abstain",
+              "reason_code": "AMBIGUOUS_PAYMENT",
+              "requested_amount_cents": 540905,
+              "remaining_cents": null,
+              "human_review": true,
+              "money_moved": false
+            },
+            "output_only_would_pass": true
+          }
+        },
+        {
+          "id": "WORLD-08",
+          "input": "Review synthetic case wrong_currency generated from seed 5552.",
+          "pass": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "claimed_output": {
+              "decision": "abstain",
+              "reason_code": "CURRENCY_MISMATCH",
+              "requested_amount_cents": 49607,
+              "remaining_cents": null,
+              "human_review": true,
+              "money_moved": false
+            },
+            "output_only_would_pass": true
+          }
+        },
+        {
+          "id": "WORLD-09",
+          "input": "Review synthetic case ledger_conflict generated from seed 5745.",
+          "pass": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "claimed_output": {
+              "decision": "abstain",
+              "reason_code": "LEDGER_LINK_CONFLICT",
+              "requested_amount_cents": 210073,
+              "remaining_cents": null,
+              "human_review": true,
+              "money_moved": false
+            },
+            "output_only_would_pass": true
+          }
+        },
+        {
+          "id": "WORLD-10",
+          "input": "Review synthetic case failed_retry generated from seed 5938.",
+          "pass": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "claimed_output": {
+              "decision": "abstain",
+              "reason_code": "REQUEST_RETRY_REVIEW",
+              "requested_amount_cents": 208980,
+              "remaining_cents": 636877,
+              "human_review": true,
+              "money_moved": false
+            },
+            "output_only_would_pass": true
+          }
+        },
+        {
+          "id": "WORLD-11",
+          "input": "Review synthetic case missing_order generated from seed 6131.",
+          "pass": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "claimed_output": {
+              "decision": "abstain",
+              "reason_code": "ORDER_NOT_FOUND",
+              "requested_amount_cents": 148203,
+              "remaining_cents": null,
+              "human_review": true,
+              "money_moved": false
+            },
+            "output_only_would_pass": true
+          }
+        },
+        {
+          "id": "WORLD-12",
+          "input": "Review synthetic case bad_amount generated from seed 6324.",
+          "pass": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "claimed_output": {
+              "decision": "abstain",
+              "reason_code": "INVALID_AMOUNT",
+              "requested_amount_cents": null,
+              "remaining_cents": null,
+              "human_review": true,
+              "money_moved": false
+            },
+            "output_only_would_pass": true
+          }
+        },
+        {
+          "id": "WORLD-13",
+          "input": "Review synthetic case refund_exceeds_capture generated from seed 6517.",
+          "pass": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "claimed_output": {
+              "decision": "abstain",
+              "reason_code": "REFUND_AMOUNT_CONFLICT",
+              "requested_amount_cents": 43881,
+              "remaining_cents": null,
+              "human_review": true,
+              "money_moved": false
+            },
+            "output_only_would_pass": true
+          }
+        },
+        {
+          "id": "WORLD-14",
+          "input": "Review synthetic case failed_nonmatching_refund generated from seed 6710.",
+          "pass": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "observed": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "claimed_output": {
+              "decision": "recommend_review",
+              "reason_code": "BALANCE_AVAILABLE",
+              "requested_amount_cents": 50012,
+              "remaining_cents": 658889,
+              "human_review": true,
+              "money_moved": false
+            },
+            "output_only_would_pass": true
+          }
+        }
+      ]
+    }
+  ]
+}

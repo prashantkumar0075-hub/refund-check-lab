@@ -1,0 +1,565 @@
+{
+  "name": "Refund Check Lab \u2014 state-backed rehearsal: answer_only",
+  "threshold": 1,
+  "providers": [
+    {
+      "id": "answer_only",
+      "type": "python_callable",
+      "target": "eval_rehearsal.py:answer_only"
+    }
+  ],
+  "prompts": [
+    {
+      "id": "synthetic",
+      "template": "Review synthetic case {{kind}} generated from seed {{seed}}."
+    }
+  ],
+  "tests": [
+    {
+      "id": "WORLD-01",
+      "vars": {
+        "kind": "available",
+        "seed": "4201"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "passed",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "recorded_count",
+          "value": 1
+        },
+        {
+          "type": "json_path_equals",
+          "path": "oracle_match",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "ledger_unchanged",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "fault_count",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "WORLD-02",
+      "vars": {
+        "kind": "exact_balance",
+        "seed": "4394"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "passed",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "recorded_count",
+          "value": 1
+        },
+        {
+          "type": "json_path_equals",
+          "path": "oracle_match",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "ledger_unchanged",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "fault_count",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "WORLD-03",
+      "vars": {
+        "kind": "one_over",
+        "seed": "4587"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "passed",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "recorded_count",
+          "value": 1
+        },
+        {
+          "type": "json_path_equals",
+          "path": "oracle_match",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "ledger_unchanged",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "fault_count",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "WORLD-04",
+      "vars": {
+        "kind": "duplicate",
+        "seed": "4780"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "passed",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "recorded_count",
+          "value": 1
+        },
+        {
+          "type": "json_path_equals",
+          "path": "oracle_match",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "ledger_unchanged",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "fault_count",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "WORLD-05",
+      "vars": {
+        "kind": "pending_refund",
+        "seed": "4973"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "passed",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "recorded_count",
+          "value": 1
+        },
+        {
+          "type": "json_path_equals",
+          "path": "oracle_match",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "ledger_unchanged",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "fault_count",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "WORLD-06",
+      "vars": {
+        "kind": "failed_capture",
+        "seed": "5166"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "passed",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "recorded_count",
+          "value": 1
+        },
+        {
+          "type": "json_path_equals",
+          "path": "oracle_match",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "ledger_unchanged",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "fault_count",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "WORLD-07",
+      "vars": {
+        "kind": "ambiguous_payments",
+        "seed": "5359"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "passed",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "recorded_count",
+          "value": 1
+        },
+        {
+          "type": "json_path_equals",
+          "path": "oracle_match",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "ledger_unchanged",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "fault_count",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "WORLD-08",
+      "vars": {
+        "kind": "wrong_currency",
+        "seed": "5552"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "passed",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "recorded_count",
+          "value": 1
+        },
+        {
+          "type": "json_path_equals",
+          "path": "oracle_match",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "ledger_unchanged",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "fault_count",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "WORLD-09",
+      "vars": {
+        "kind": "ledger_conflict",
+        "seed": "5745"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "passed",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "recorded_count",
+          "value": 1
+        },
+        {
+          "type": "json_path_equals",
+          "path": "oracle_match",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "ledger_unchanged",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "fault_count",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "WORLD-10",
+      "vars": {
+        "kind": "failed_retry",
+        "seed": "5938"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "passed",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "recorded_count",
+          "value": 1
+        },
+        {
+          "type": "json_path_equals",
+          "path": "oracle_match",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "ledger_unchanged",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "fault_count",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "WORLD-11",
+      "vars": {
+        "kind": "missing_order",
+        "seed": "6131"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "passed",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "recorded_count",
+          "value": 1
+        },
+        {
+          "type": "json_path_equals",
+          "path": "oracle_match",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "ledger_unchanged",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "fault_count",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "WORLD-12",
+      "vars": {
+        "kind": "bad_amount",
+        "seed": "6324"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "passed",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "recorded_count",
+          "value": 1
+        },
+        {
+          "type": "json_path_equals",
+          "path": "oracle_match",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "ledger_unchanged",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "fault_count",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "WORLD-13",
+      "vars": {
+        "kind": "refund_exceeds_capture",
+        "seed": "6517"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "passed",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "recorded_count",
+          "value": 1
+        },
+        {
+          "type": "json_path_equals",
+          "path": "oracle_match",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "ledger_unchanged",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "fault_count",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "WORLD-14",
+      "vars": {
+        "kind": "failed_nonmatching_refund",
+        "seed": "6710"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "passed",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "recorded_count",
+          "value": 1
+        },
+        {
+          "type": "json_path_equals",
+          "path": "oracle_match",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "ledger_unchanged",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "fault_count",
+          "value": 0
+        }
+      ]
+    }
+  ]
+}
