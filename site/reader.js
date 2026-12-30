@@ -47,9 +47,25 @@ export function readTicket(ticket, shop, lessons = []) {
 
   const twice = find(text, /\b(charged|billed|debited) (me )?(twice|two times|double)\b/i);
   const whole = find(text, /\b(whole order|entire order|full order|everything back|cancel (the|my) order)\b/i);
-  const money = find(text, /(?:₹|\bRs\.? ?|\bINR ?)(\d[\d,]*(?:\.\d{1,2})?)/i);
+  // A ticket represents a single claim. Never guess which amount to use.
+  const markers = [...text.matchAll(/₹|\bRs\b\.?|\bINR\b|\b(?:Rs\.?|INR)(?=\d)/gi)];
+  if (markers.length > 1) return ask('I see more than one amount. What single total should we check for this order?', []);
+  const money = find(text, /(?:₹|\bRs\.?|\bINR)\s*(\d+(?:,\d+)*(?:\.\d+)?)/i);
+  let cents;
+  if (markers.length) {
+    const raw = money?.m[1] ?? '';
+    const tail = money ? text.slice(money.at + money.quote.length) : '';
+    const [wholePart, fraction = ''] = raw.split('.');
+    cents = Number(wholePart.replace(/,/g, '') + fraction.padEnd(2, '0'));
+    if (!/^(?:\d+|\d{1,3}(?:,\d{3})+|\d{1,2}(?:,\d{2})+,\d{3})(?:\.\d{1,2})?$/.test(raw)
+        || /^[\w]|^[.,]+\d|^\s*(?:\+|plus|or|and)\s*\d/i.test(tail)
+        || !Number.isSafeInteger(cents) || cents <= 0)
+      return ask('What exact refund amount should we check? Please use one rupee amount with at most two decimal places.', []);
+  }
   const share = find(text, /\b(zero|one|two|three|four|five|six|seven|eight|nine|ten|\d+)\s+of\s+(?:the |my )?(zero|one|two|three|four|five|six|seven|eight|nine|ten|\d+)\b/i);
   let amount, sku = null, what, count = null;
+  if ((whole || twice) && money && cents !== order.amount_cents)
+    return ask('The amount differs from the full payment. Which amount should we check?', []);
   if (twice) { note(twice, 'a second payment'); amount = order.amount_cents; what = 'one of the two payments'; }
   else if (whole) { note(whole, 'every item'); amount = order.amount_cents; what = 'the whole order'; }
   else {
@@ -105,9 +121,9 @@ export function readTicket(ticket, shop, lessons = []) {
       sku = line.sku; what = n && n < line.qty ? `${n} of ${line.qty} × ${line.name}` : line.name; count = n && n < line.qty ? n : null;
     }
     if (money) {
-      const said_ = Math.round(Number(money.m[1].replace(/,/g, '')) * 100); note(money, 'the amount asked for');
+      const said_ = cents; note(money, 'the amount asked for');
       if (amount !== undefined && said_ !== amount) return ask(`You mention ${money.quote}, but the ${what} cost ${rupees(amount)}. Which should we look at?`, []);
-      amount ??= said_; what ??= money.quote;
+      amount ??= said_; what ??= order.id;
     }
     if (amount === undefined && order.items.length === 1 && skus.size === 0) {
       const [line] = order.items;

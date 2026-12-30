@@ -24,7 +24,7 @@ export function answer(ticket, lessons = []) {
   const item = !line ? read.what : read.count ? `${read.count} of the ${line.qty} ${plain}s` : line.qty > 1 ? `the ${line.qty} ${plain}s` : `the ${plain}`;
   const say = {
     BALANCE_AVAILABLE: [`${rupees(left)} of this payment is still refundable, so ${asked} fits.`,
-      `Hi ${first}, I'm sorry about that. I'm asking our payments team to approve a refund of ${asked} for ${item}. We'll write to you as soon as they have.`],
+      `Hi ${first}, I'm sorry about that. Our team needs to review the ${asked} refund for ${item}. It hasn’t been approved yet.`],
     DUPLICATE_REQUEST: [`${old?.id} already paid back ${asked} on ${old && day(old.on)}. Paying again would refund it twice.`,
       `Hi ${first}, I'm sorry nobody wrote to you. We refunded ${asked} on ${old && day(old.on)}, reference ${old?.id}. If you can't see it, please send your bank that reference.`],
     AMBIGUOUS_PAYMENT: [`There are ${paid.length} payments of ${rupees(paid[0]?.amount_cents ?? 0)} for one order. A person has to confirm which one to return.`,

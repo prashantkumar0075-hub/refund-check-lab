@@ -91,3 +91,10 @@ footer { max-width: 1440px; margin: 2.6rem auto 0; padding: 1.2rem clamp(1rem, 3
   .learned { grid-template-columns: minmax(0, 1fr); } .cases { grid-template-columns: repeat(4, 1fr); }
 }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; scroll-behavior: auto !important; } }
+
+.swipe { display:none }
+@media(max-width:760px){
+ .swipe { display:block; margin:0 1rem .5rem; color:var(--rim); font-size:.9rem }
+ .score b { white-space:nowrap }
+ .score span { max-width:22ch }
+}
