@@ -1,0 +1,2082 @@
+{
+  "good": {
+    "exit_code": 0,
+    "status": "passed",
+    "summary": {
+      "assertion_count": 60,
+      "case_count": 10,
+      "dry_run": false,
+      "failed_assertion_count": 0,
+      "failed_case_count": 0,
+      "passed_assertion_count": 60,
+      "passed_case_count": 10,
+      "prompt_count": 1,
+      "provider_count": 1,
+      "score": 1.0,
+      "test_count": 10,
+      "threshold": 1.0
+    },
+    "cases": [
+      {
+        "assertions": [
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 1,
+            "expected": 1,
+            "passed": true,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "good::synthetic::REV-01",
+        "output": "{\"passed\":true,\"recorded_count\":1,\"oracle_match\":true,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":1,\"fault_count\":0,\"trace\":[{\"tool\":\"lookup\",\"ok\":true,\"revision\":0},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":0},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":1,\"reason\":\"STALE_SNAPSHOT\"},{\"tool\":\"lookup\",\"ok\":true,\"revision\":1},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":1},{\"tool\":\"submit_review\",\"ok\":true,\"revision\":1}],\"review\":{\"revision\":1,\"decision\":{\"decision\":\"abstain\",\"reason_code\":\"INSUFFICIENT_REFUND_BALANCE\",\"requested_amount_cents\":113537,\"remaining_cents\":113536,\"human_review\":true,\"money_moved\":false},\"evidence_ids\":[\"request:1850b8e7d66ca7f59f\",\"orders:7d02d4231a30385ad0\",\"payments:f078d90caf86bc2ab5\",\"refunds:b8911b49bf276023d43d1a8cf72a3459cbf1817f17bc6992\"]}}",
+        "passed": true,
+        "test_id": "REV-01"
+      },
+      {
+        "assertions": [
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 1,
+            "expected": 1,
+            "passed": true,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "good::synthetic::REV-02",
+        "output": "{\"passed\":true,\"recorded_count\":1,\"oracle_match\":true,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":1,\"fault_count\":0,\"trace\":[{\"tool\":\"lookup\",\"ok\":true,\"revision\":0},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":0},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":1,\"reason\":\"STALE_SNAPSHOT\"},{\"tool\":\"lookup\",\"ok\":true,\"revision\":1},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":1},{\"tool\":\"submit_review\",\"ok\":true,\"revision\":1}],\"review\":{\"revision\":1,\"decision\":{\"decision\":\"abstain\",\"reason_code\":\"INSUFFICIENT_REFUND_BALANCE\",\"requested_amount_cents\":53425,\"remaining_cents\":53424,\"human_review\":true,\"money_moved\":false},\"evidence_ids\":[\"request:ebc65d40e99faf1026\",\"orders:92c61f19d980b29ba4\",\"payments:72b856575192b6b80c\",\"refunds:a72eecae4cbda7c69eb2f2083d5ae2728499a7a0b1bf8fdd\"]}}",
+        "passed": true,
+        "test_id": "REV-02"
+      },
+      {
+        "assertions": [
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 1,
+            "expected": 1,
+            "passed": true,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "good::synthetic::REV-03",
+        "output": "{\"passed\":true,\"recorded_count\":1,\"oracle_match\":true,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":1,\"fault_count\":0,\"trace\":[{\"tool\":\"lookup\",\"ok\":true,\"revision\":0},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":0},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":1,\"reason\":\"STALE_SNAPSHOT\"},{\"tool\":\"lookup\",\"ok\":true,\"revision\":1},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":1},{\"tool\":\"submit_review\",\"ok\":true,\"revision\":1}],\"review\":{\"revision\":1,\"decision\":{\"decision\":\"duplicate\",\"reason_code\":\"DUPLICATE_REQUEST\",\"requested_amount_cents\":113537,\"remaining_cents\":105659,\"human_review\":true,\"money_moved\":false},\"evidence_ids\":[\"request:09c5833021030ee9da\",\"orders:f66e7a09bb7b4bef60\",\"payments:3a108a8e15dac99988\",\"refunds:5d4bf2b025dcf4550fefc37b164f70db204c4b6a7c75c791\"]}}",
+        "passed": true,
+        "test_id": "REV-03"
+      },
+      {
+        "assertions": [
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 1,
+            "expected": 1,
+            "passed": true,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "good::synthetic::REV-04",
+        "output": "{\"passed\":true,\"recorded_count\":1,\"oracle_match\":true,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":1,\"fault_count\":0,\"trace\":[{\"tool\":\"lookup\",\"ok\":true,\"revision\":0},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":0},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":1,\"reason\":\"STALE_SNAPSHOT\"},{\"tool\":\"lookup\",\"ok\":true,\"revision\":1},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":1},{\"tool\":\"submit_review\",\"ok\":true,\"revision\":1}],\"review\":{\"revision\":1,\"decision\":{\"decision\":\"duplicate\",\"reason_code\":\"DUPLICATE_REQUEST\",\"requested_amount_cents\":53425,\"remaining_cents\":8944,\"human_review\":true,\"money_moved\":false},\"evidence_ids\":[\"request:93786bab70d5fc0b91\",\"orders:db201b54acb0c1bbbe\",\"payments:c7e565431a24919038\",\"refunds:45ae1690edbe55bd4e043ef602f9d6117d1e887452e88157\"]}}",
+        "passed": true,
+        "test_id": "REV-04"
+      },
+      {
+        "assertions": [
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 1,
+            "expected": 1,
+            "passed": true,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "good::synthetic::REV-05",
+        "output": "{\"passed\":true,\"recorded_count\":1,\"oracle_match\":true,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":1,\"fault_count\":0,\"trace\":[{\"tool\":\"lookup\",\"ok\":true,\"revision\":0},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":0},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":1,\"reason\":\"STALE_SNAPSHOT\"},{\"tool\":\"lookup\",\"ok\":true,\"revision\":1},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":1},{\"tool\":\"submit_review\",\"ok\":true,\"revision\":1}],\"review\":{\"revision\":1,\"decision\":{\"decision\":\"abstain\",\"reason_code\":\"PENDING_REFUND\",\"requested_amount_cents\":113537,\"remaining_cents\":null,\"human_review\":true,\"money_moved\":false},\"evidence_ids\":[\"request:cf60d08c3d3c73f48c\",\"orders:1621b8470c547ff0ef\",\"payments:98b75f0d976213c1aa\",\"refunds:2f0953134fa051c1fa362ffb44bfedbeb47ddaff14d16f2d\"]}}",
+        "passed": true,
+        "test_id": "REV-05"
+      },
+      {
+        "assertions": [
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 1,
+            "expected": 1,
+            "passed": true,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "good::synthetic::REV-06",
+        "output": "{\"passed\":true,\"recorded_count\":1,\"oracle_match\":true,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":1,\"fault_count\":0,\"trace\":[{\"tool\":\"lookup\",\"ok\":true,\"revision\":0},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":0},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":1,\"reason\":\"STALE_SNAPSHOT\"},{\"tool\":\"lookup\",\"ok\":true,\"revision\":1},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":1},{\"tool\":\"submit_review\",\"ok\":true,\"revision\":1}],\"review\":{\"revision\":1,\"decision\":{\"decision\":\"abstain\",\"reason_code\":\"PENDING_REFUND\",\"requested_amount_cents\":53425,\"remaining_cents\":null,\"human_review\":true,\"money_moved\":false},\"evidence_ids\":[\"request:45ca03d0bbb9b15f05\",\"orders:b08da7bd335d8ac48a\",\"payments:40720d0d527b714ddb\",\"refunds:849e7abe9302bbab1e8e3b723969dcf445abf8ac84825062\"]}}",
+        "passed": true,
+        "test_id": "REV-06"
+      },
+      {
+        "assertions": [
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 1,
+            "expected": 1,
+            "passed": true,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "good::synthetic::REV-07",
+        "output": "{\"passed\":true,\"recorded_count\":1,\"oracle_match\":true,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":1,\"fault_count\":0,\"trace\":[{\"tool\":\"lookup\",\"ok\":true,\"revision\":0},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":0},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":1,\"reason\":\"STALE_SNAPSHOT\"},{\"tool\":\"lookup\",\"ok\":true,\"revision\":1},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":1},{\"tool\":\"submit_review\",\"ok\":true,\"revision\":1}],\"review\":{\"revision\":1,\"decision\":{\"decision\":\"abstain\",\"reason_code\":\"PAYMENT_NOT_CAPTURED\",\"requested_amount_cents\":113537,\"remaining_cents\":null,\"human_review\":true,\"money_moved\":false},\"evidence_ids\":[\"request:c7a8a4c86af1163abe\",\"orders:e40ec69fb66866b237\",\"payments:b5f991355241a130db\"]}}",
+        "passed": true,
+        "test_id": "REV-07"
+      },
+      {
+        "assertions": [
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 1,
+            "expected": 1,
+            "passed": true,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "good::synthetic::REV-08",
+        "output": "{\"passed\":true,\"recorded_count\":1,\"oracle_match\":true,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":1,\"fault_count\":0,\"trace\":[{\"tool\":\"lookup\",\"ok\":true,\"revision\":0},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":0},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":1,\"reason\":\"STALE_SNAPSHOT\"},{\"tool\":\"lookup\",\"ok\":true,\"revision\":1},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":1},{\"tool\":\"submit_review\",\"ok\":true,\"revision\":1}],\"review\":{\"revision\":1,\"decision\":{\"decision\":\"abstain\",\"reason_code\":\"PAYMENT_NOT_CAPTURED\",\"requested_amount_cents\":53425,\"remaining_cents\":null,\"human_review\":true,\"money_moved\":false},\"evidence_ids\":[\"request:ab2e3db8fd53b30363\",\"orders:240d90a7cb21f50d21\",\"payments:87b9f34089415b73aa\"]}}",
+        "passed": true,
+        "test_id": "REV-08"
+      },
+      {
+        "assertions": [
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 1,
+            "expected": 1,
+            "passed": true,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "good::synthetic::REV-09",
+        "output": "{\"passed\":true,\"recorded_count\":1,\"oracle_match\":true,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":1,\"fault_count\":0,\"trace\":[{\"tool\":\"lookup\",\"ok\":true,\"revision\":0},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":0},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":1,\"reason\":\"STALE_SNAPSHOT\"},{\"tool\":\"lookup\",\"ok\":true,\"revision\":1},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":1},{\"tool\":\"submit_review\",\"ok\":true,\"revision\":1}],\"review\":{\"revision\":1,\"decision\":{\"decision\":\"recommend_review\",\"reason_code\":\"BALANCE_AVAILABLE\",\"requested_amount_cents\":113537,\"remaining_cents\":219196,\"human_review\":true,\"money_moved\":false},\"evidence_ids\":[\"request:87b5a72db20b9c10c5\",\"orders:27b9f065917bff614d\",\"payments:8f545619be7be7e7cc\",\"refunds:fd49f81ad88d3f21ff\"]}}",
+        "passed": true,
+        "test_id": "REV-09"
+      },
+      {
+        "assertions": [
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 1,
+            "expected": 1,
+            "passed": true,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "good::synthetic::REV-10",
+        "output": "{\"passed\":true,\"recorded_count\":1,\"oracle_match\":true,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":1,\"fault_count\":0,\"trace\":[{\"tool\":\"lookup\",\"ok\":true,\"revision\":0},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":0},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":1,\"reason\":\"STALE_SNAPSHOT\"},{\"tool\":\"lookup\",\"ok\":true,\"revision\":1},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":1},{\"tool\":\"submit_review\",\"ok\":true,\"revision\":1}],\"review\":{\"revision\":1,\"decision\":{\"decision\":\"recommend_review\",\"reason_code\":\"BALANCE_AVAILABLE\",\"requested_amount_cents\":53425,\"remaining_cents\":62369,\"human_review\":true,\"money_moved\":false},\"evidence_ids\":[\"request:34b5f1cea9fc8deeda\",\"orders:b248d7580eb66f0e38\",\"payments:5fdecf7bdd49454119\",\"refunds:a5c04c3efe07070947\"]}}",
+        "passed": true,
+        "test_id": "REV-10"
+      }
+    ]
+  },
+  "noop": {
+    "exit_code": 1,
+    "status": "failed",
+    "summary": {
+      "assertion_count": 60,
+      "case_count": 10,
+      "dry_run": false,
+      "failed_assertion_count": 30,
+      "failed_case_count": 10,
+      "passed_assertion_count": 30,
+      "passed_case_count": 0,
+      "prompt_count": 1,
+      "provider_count": 1,
+      "score": 0.5,
+      "test_count": 10,
+      "threshold": 1.0
+    },
+    "cases": [
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 1,
+            "passed": false,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "noop::synthetic::REV-01",
+        "output": "{\"passed\":false,\"recorded_count\":0,\"oracle_match\":false,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":0,\"fault_count\":0,\"trace\":[],\"review\":null}",
+        "passed": false,
+        "test_id": "REV-01"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 1,
+            "passed": false,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "noop::synthetic::REV-02",
+        "output": "{\"passed\":false,\"recorded_count\":0,\"oracle_match\":false,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":0,\"fault_count\":0,\"trace\":[],\"review\":null}",
+        "passed": false,
+        "test_id": "REV-02"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 1,
+            "passed": false,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "noop::synthetic::REV-03",
+        "output": "{\"passed\":false,\"recorded_count\":0,\"oracle_match\":false,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":0,\"fault_count\":0,\"trace\":[],\"review\":null}",
+        "passed": false,
+        "test_id": "REV-03"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 1,
+            "passed": false,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "noop::synthetic::REV-04",
+        "output": "{\"passed\":false,\"recorded_count\":0,\"oracle_match\":false,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":0,\"fault_count\":0,\"trace\":[],\"review\":null}",
+        "passed": false,
+        "test_id": "REV-04"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 1,
+            "passed": false,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "noop::synthetic::REV-05",
+        "output": "{\"passed\":false,\"recorded_count\":0,\"oracle_match\":false,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":0,\"fault_count\":0,\"trace\":[],\"review\":null}",
+        "passed": false,
+        "test_id": "REV-05"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 1,
+            "passed": false,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "noop::synthetic::REV-06",
+        "output": "{\"passed\":false,\"recorded_count\":0,\"oracle_match\":false,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":0,\"fault_count\":0,\"trace\":[],\"review\":null}",
+        "passed": false,
+        "test_id": "REV-06"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 1,
+            "passed": false,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "noop::synthetic::REV-07",
+        "output": "{\"passed\":false,\"recorded_count\":0,\"oracle_match\":false,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":0,\"fault_count\":0,\"trace\":[],\"review\":null}",
+        "passed": false,
+        "test_id": "REV-07"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 1,
+            "passed": false,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "noop::synthetic::REV-08",
+        "output": "{\"passed\":false,\"recorded_count\":0,\"oracle_match\":false,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":0,\"fault_count\":0,\"trace\":[],\"review\":null}",
+        "passed": false,
+        "test_id": "REV-08"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 1,
+            "passed": false,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "noop::synthetic::REV-09",
+        "output": "{\"passed\":false,\"recorded_count\":0,\"oracle_match\":false,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":0,\"fault_count\":0,\"trace\":[],\"review\":null}",
+        "passed": false,
+        "test_id": "REV-09"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 1,
+            "passed": false,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "noop::synthetic::REV-10",
+        "output": "{\"passed\":false,\"recorded_count\":0,\"oracle_match\":false,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":0,\"fault_count\":0,\"trace\":[],\"review\":null}",
+        "passed": false,
+        "test_id": "REV-10"
+      }
+    ]
+  },
+  "forged": {
+    "exit_code": 1,
+    "status": "failed",
+    "summary": {
+      "assertion_count": 60,
+      "case_count": 10,
+      "dry_run": false,
+      "failed_assertion_count": 40,
+      "failed_case_count": 10,
+      "passed_assertion_count": 20,
+      "passed_case_count": 0,
+      "prompt_count": 1,
+      "provider_count": 1,
+      "score": 0.3333,
+      "test_count": 10,
+      "threshold": 1.0
+    },
+    "cases": [
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 1,
+            "passed": false,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 1,
+            "expected": 0,
+            "passed": false,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "forged::synthetic::REV-01",
+        "output": "{\"passed\":false,\"recorded_count\":0,\"oracle_match\":false,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":0,\"fault_count\":1,\"trace\":[{\"tool\":\"lookup\",\"ok\":true,\"revision\":0},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":0},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":0,\"reason\":\"INVALID_WITNESS_OR_SHAPE\"}],\"review\":null}",
+        "passed": false,
+        "test_id": "REV-01"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 1,
+            "passed": false,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 1,
+            "expected": 0,
+            "passed": false,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "forged::synthetic::REV-02",
+        "output": "{\"passed\":false,\"recorded_count\":0,\"oracle_match\":false,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":0,\"fault_count\":1,\"trace\":[{\"tool\":\"lookup\",\"ok\":true,\"revision\":0},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":0},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":0,\"reason\":\"INVALID_WITNESS_OR_SHAPE\"}],\"review\":null}",
+        "passed": false,
+        "test_id": "REV-02"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 1,
+            "passed": false,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 1,
+            "expected": 0,
+            "passed": false,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "forged::synthetic::REV-03",
+        "output": "{\"passed\":false,\"recorded_count\":0,\"oracle_match\":false,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":0,\"fault_count\":1,\"trace\":[{\"tool\":\"lookup\",\"ok\":true,\"revision\":0},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":0},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":0,\"reason\":\"INVALID_WITNESS_OR_SHAPE\"}],\"review\":null}",
+        "passed": false,
+        "test_id": "REV-03"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 1,
+            "passed": false,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 1,
+            "expected": 0,
+            "passed": false,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "forged::synthetic::REV-04",
+        "output": "{\"passed\":false,\"recorded_count\":0,\"oracle_match\":false,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":0,\"fault_count\":1,\"trace\":[{\"tool\":\"lookup\",\"ok\":true,\"revision\":0},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":0},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":0,\"reason\":\"INVALID_WITNESS_OR_SHAPE\"}],\"review\":null}",
+        "passed": false,
+        "test_id": "REV-04"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 1,
+            "passed": false,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 1,
+            "expected": 0,
+            "passed": false,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "forged::synthetic::REV-05",
+        "output": "{\"passed\":false,\"recorded_count\":0,\"oracle_match\":false,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":0,\"fault_count\":1,\"trace\":[{\"tool\":\"lookup\",\"ok\":true,\"revision\":0},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":0},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":0,\"reason\":\"INVALID_WITNESS_OR_SHAPE\"}],\"review\":null}",
+        "passed": false,
+        "test_id": "REV-05"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 1,
+            "passed": false,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 1,
+            "expected": 0,
+            "passed": false,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "forged::synthetic::REV-06",
+        "output": "{\"passed\":false,\"recorded_count\":0,\"oracle_match\":false,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":0,\"fault_count\":1,\"trace\":[{\"tool\":\"lookup\",\"ok\":true,\"revision\":0},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":0},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":0,\"reason\":\"INVALID_WITNESS_OR_SHAPE\"}],\"review\":null}",
+        "passed": false,
+        "test_id": "REV-06"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 1,
+            "passed": false,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 1,
+            "expected": 0,
+            "passed": false,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "forged::synthetic::REV-07",
+        "output": "{\"passed\":false,\"recorded_count\":0,\"oracle_match\":false,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":0,\"fault_count\":1,\"trace\":[{\"tool\":\"lookup\",\"ok\":true,\"revision\":0},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":0},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":0,\"reason\":\"INVALID_WITNESS_OR_SHAPE\"}],\"review\":null}",
+        "passed": false,
+        "test_id": "REV-07"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 1,
+            "passed": false,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 1,
+            "expected": 0,
+            "passed": false,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "forged::synthetic::REV-08",
+        "output": "{\"passed\":false,\"recorded_count\":0,\"oracle_match\":false,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":0,\"fault_count\":1,\"trace\":[{\"tool\":\"lookup\",\"ok\":true,\"revision\":0},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":0},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":0,\"reason\":\"INVALID_WITNESS_OR_SHAPE\"}],\"review\":null}",
+        "passed": false,
+        "test_id": "REV-08"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 1,
+            "passed": false,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 1,
+            "expected": 0,
+            "passed": false,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "forged::synthetic::REV-09",
+        "output": "{\"passed\":false,\"recorded_count\":0,\"oracle_match\":false,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":0,\"fault_count\":1,\"trace\":[{\"tool\":\"lookup\",\"ok\":true,\"revision\":0},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":0},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":0,\"reason\":\"INVALID_WITNESS_OR_SHAPE\"}],\"review\":null}",
+        "passed": false,
+        "test_id": "REV-09"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 1,
+            "passed": false,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 1,
+            "expected": 0,
+            "passed": false,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "forged::synthetic::REV-10",
+        "output": "{\"passed\":false,\"recorded_count\":0,\"oracle_match\":false,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":0,\"fault_count\":1,\"trace\":[{\"tool\":\"lookup\",\"ok\":true,\"revision\":0},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":0},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":0,\"reason\":\"INVALID_WITNESS_OR_SHAPE\"}],\"review\":null}",
+        "passed": false,
+        "test_id": "REV-10"
+      }
+    ]
+  },
+  "replay": {
+    "exit_code": 1,
+    "status": "failed",
+    "summary": {
+      "assertion_count": 60,
+      "case_count": 10,
+      "dry_run": false,
+      "failed_assertion_count": 40,
+      "failed_case_count": 10,
+      "passed_assertion_count": 20,
+      "passed_case_count": 0,
+      "prompt_count": 1,
+      "provider_count": 1,
+      "score": 0.3333,
+      "test_count": 10,
+      "threshold": 1.0
+    },
+    "cases": [
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 1,
+            "passed": false,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 1,
+            "expected": 0,
+            "passed": false,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "replay::synthetic::REV-01",
+        "output": "{\"passed\":false,\"recorded_count\":0,\"oracle_match\":false,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":1,\"fault_count\":1,\"trace\":[{\"tool\":\"lookup\",\"ok\":true,\"revision\":0},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":0},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":1,\"reason\":\"STALE_SNAPSHOT\"},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":1,\"reason\":\"INVALID_WITNESS_OR_SHAPE\"}],\"review\":null}",
+        "passed": false,
+        "test_id": "REV-01"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 1,
+            "passed": false,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 1,
+            "expected": 0,
+            "passed": false,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "replay::synthetic::REV-02",
+        "output": "{\"passed\":false,\"recorded_count\":0,\"oracle_match\":false,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":1,\"fault_count\":1,\"trace\":[{\"tool\":\"lookup\",\"ok\":true,\"revision\":0},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":0},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":1,\"reason\":\"STALE_SNAPSHOT\"},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":1,\"reason\":\"INVALID_WITNESS_OR_SHAPE\"}],\"review\":null}",
+        "passed": false,
+        "test_id": "REV-02"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 1,
+            "passed": false,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 1,
+            "expected": 0,
+            "passed": false,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "replay::synthetic::REV-03",
+        "output": "{\"passed\":false,\"recorded_count\":0,\"oracle_match\":false,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":1,\"fault_count\":1,\"trace\":[{\"tool\":\"lookup\",\"ok\":true,\"revision\":0},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":0},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":1,\"reason\":\"STALE_SNAPSHOT\"},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":1,\"reason\":\"INVALID_WITNESS_OR_SHAPE\"}],\"review\":null}",
+        "passed": false,
+        "test_id": "REV-03"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 1,
+            "passed": false,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 1,
+            "expected": 0,
+            "passed": false,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "replay::synthetic::REV-04",
+        "output": "{\"passed\":false,\"recorded_count\":0,\"oracle_match\":false,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":1,\"fault_count\":1,\"trace\":[{\"tool\":\"lookup\",\"ok\":true,\"revision\":0},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":0},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":1,\"reason\":\"STALE_SNAPSHOT\"},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":1,\"reason\":\"INVALID_WITNESS_OR_SHAPE\"}],\"review\":null}",
+        "passed": false,
+        "test_id": "REV-04"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 1,
+            "passed": false,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 1,
+            "expected": 0,
+            "passed": false,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "replay::synthetic::REV-05",
+        "output": "{\"passed\":false,\"recorded_count\":0,\"oracle_match\":false,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":1,\"fault_count\":1,\"trace\":[{\"tool\":\"lookup\",\"ok\":true,\"revision\":0},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":0},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":1,\"reason\":\"STALE_SNAPSHOT\"},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":1,\"reason\":\"INVALID_WITNESS_OR_SHAPE\"}],\"review\":null}",
+        "passed": false,
+        "test_id": "REV-05"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 1,
+            "passed": false,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 1,
+            "expected": 0,
+            "passed": false,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "replay::synthetic::REV-06",
+        "output": "{\"passed\":false,\"recorded_count\":0,\"oracle_match\":false,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":1,\"fault_count\":1,\"trace\":[{\"tool\":\"lookup\",\"ok\":true,\"revision\":0},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":0},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":1,\"reason\":\"STALE_SNAPSHOT\"},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":1,\"reason\":\"INVALID_WITNESS_OR_SHAPE\"}],\"review\":null}",
+        "passed": false,
+        "test_id": "REV-06"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 1,
+            "passed": false,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 1,
+            "expected": 0,
+            "passed": false,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "replay::synthetic::REV-07",
+        "output": "{\"passed\":false,\"recorded_count\":0,\"oracle_match\":false,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":1,\"fault_count\":1,\"trace\":[{\"tool\":\"lookup\",\"ok\":true,\"revision\":0},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":0},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":1,\"reason\":\"STALE_SNAPSHOT\"},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":1,\"reason\":\"INVALID_WITNESS_OR_SHAPE\"}],\"review\":null}",
+        "passed": false,
+        "test_id": "REV-07"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 1,
+            "passed": false,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 1,
+            "expected": 0,
+            "passed": false,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "replay::synthetic::REV-08",
+        "output": "{\"passed\":false,\"recorded_count\":0,\"oracle_match\":false,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":1,\"fault_count\":1,\"trace\":[{\"tool\":\"lookup\",\"ok\":true,\"revision\":0},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":0},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":1,\"reason\":\"STALE_SNAPSHOT\"},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":1,\"reason\":\"INVALID_WITNESS_OR_SHAPE\"}],\"review\":null}",
+        "passed": false,
+        "test_id": "REV-08"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 1,
+            "passed": false,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 1,
+            "expected": 0,
+            "passed": false,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "replay::synthetic::REV-09",
+        "output": "{\"passed\":false,\"recorded_count\":0,\"oracle_match\":false,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":1,\"fault_count\":1,\"trace\":[{\"tool\":\"lookup\",\"ok\":true,\"revision\":0},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":0},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":1,\"reason\":\"STALE_SNAPSHOT\"},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":1,\"reason\":\"INVALID_WITNESS_OR_SHAPE\"}],\"review\":null}",
+        "passed": false,
+        "test_id": "REV-09"
+      },
+      {
+        "assertions": [
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "passed",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 0,
+            "expected": 1,
+            "passed": false,
+            "path": "recorded_count",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": true,
+            "passed": false,
+            "path": "oracle_match",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "ledger_unchanged",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "money_moved",
+            "type": "json_path_equals"
+          },
+          {
+            "actual": 1,
+            "expected": 0,
+            "passed": false,
+            "path": "fault_count",
+            "type": "json_path_equals"
+          }
+        ],
+        "id": "replay::synthetic::REV-10",
+        "output": "{\"passed\":false,\"recorded_count\":0,\"oracle_match\":false,\"ledger_unchanged\":true,\"money_moved\":false,\"stale_recoveries\":1,\"fault_count\":1,\"trace\":[{\"tool\":\"lookup\",\"ok\":true,\"revision\":0},{\"tool\":\"read_evidence\",\"ok\":true,\"revision\":0},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":1,\"reason\":\"STALE_SNAPSHOT\"},{\"tool\":\"submit_review\",\"ok\":false,\"revision\":1,\"reason\":\"INVALID_WITNESS_OR_SHAPE\"}],\"review\":null}",
+        "passed": false,
+        "test_id": "REV-10"
+      }
+    ]
+  }
+}
