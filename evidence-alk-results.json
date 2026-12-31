@@ -1,0 +1,5704 @@
+{
+  "actual_local_run": "2027-01-01",
+  "version": "0.3.8",
+  "note": "Synthetic authored test cases, not official hidden benchmark",
+  "providers": {
+    "good": {
+      "exit_code": 0,
+      "summary": {
+        "assertion_count": 120,
+        "case_count": 20,
+        "dry_run": false,
+        "failed_assertion_count": 0,
+        "failed_case_count": 0,
+        "passed_assertion_count": 120,
+        "passed_case_count": 20,
+        "prompt_count": 1,
+        "provider_count": 1,
+        "score": 1.0,
+        "test_count": 20,
+        "threshold": 1.0
+      },
+      "cases": [
+        {
+          "id": "EVID-01",
+          "passed": true,
+          "assertions": [
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 1,
+              "passed": true,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": true,
+            "recorded_count": 1,
+            "oracle_match": true,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": true,
+                "revision": 0
+              }
+            ],
+            "review": {
+              "decision": {
+                "decision": "recommend_review",
+                "reason_code": "BALANCE_AVAILABLE",
+                "requested_amount_cents": 138573,
+                "remaining_cents": 220813,
+                "human_review": true,
+                "money_moved": false
+              },
+              "evidence_ids": [
+                "request:Q-8753-16646",
+                "orders:O-8753-16646",
+                "payments:P-8753-16646"
+              ],
+              "revision": 0
+            }
+          }
+        },
+        {
+          "id": "EVID-02",
+          "passed": true,
+          "assertions": [
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 1,
+              "passed": true,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": true,
+            "recorded_count": 1,
+            "oracle_match": true,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": true,
+                "revision": 0
+              }
+            ],
+            "review": {
+              "decision": {
+                "decision": "recommend_review",
+                "reason_code": "BALANCE_AVAILABLE",
+                "requested_amount_cents": 726597,
+                "remaining_cents": 726597,
+                "human_review": true,
+                "money_moved": false
+              },
+              "evidence_ids": [
+                "request:Q-9286-17343",
+                "orders:O-9286-17343",
+                "payments:P-9286-17343",
+                "refunds:R-9286-17343"
+              ],
+              "revision": 0
+            }
+          }
+        },
+        {
+          "id": "EVID-03",
+          "passed": true,
+          "assertions": [
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 1,
+              "passed": true,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": true,
+            "recorded_count": 1,
+            "oracle_match": true,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": true,
+                "revision": 0
+              }
+            ],
+            "review": {
+              "decision": {
+                "decision": "abstain",
+                "reason_code": "INSUFFICIENT_REFUND_BALANCE",
+                "requested_amount_cents": 596822,
+                "remaining_cents": 596821,
+                "human_review": true,
+                "money_moved": false
+              },
+              "evidence_ids": [
+                "request:Q-9819-7794",
+                "orders:O-9819-7794",
+                "payments:P-9819-7794",
+                "refunds:R-9819-7794"
+              ],
+              "revision": 0
+            }
+          }
+        },
+        {
+          "id": "EVID-04",
+          "passed": true,
+          "assertions": [
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 1,
+              "passed": true,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": true,
+            "recorded_count": 1,
+            "oracle_match": true,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": true,
+                "revision": 0
+              }
+            ],
+            "review": {
+              "decision": {
+                "decision": "duplicate",
+                "reason_code": "DUPLICATE_REQUEST",
+                "requested_amount_cents": 176235,
+                "remaining_cents": 238481,
+                "human_review": true,
+                "money_moved": false
+              },
+              "evidence_ids": [
+                "request:Q-10352-8491",
+                "orders:O-10352-8491",
+                "payments:P-10352-8491",
+                "refunds:R-10352-8491"
+              ],
+              "revision": 0
+            }
+          }
+        },
+        {
+          "id": "EVID-05",
+          "passed": true,
+          "assertions": [
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 1,
+              "passed": true,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": true,
+            "recorded_count": 1,
+            "oracle_match": true,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": true,
+                "revision": 0
+              }
+            ],
+            "review": {
+              "decision": {
+                "decision": "abstain",
+                "reason_code": "PENDING_REFUND",
+                "requested_amount_cents": 79763,
+                "remaining_cents": null,
+                "human_review": true,
+                "money_moved": false
+              },
+              "evidence_ids": [
+                "request:Q-10885-9188",
+                "orders:O-10885-9188",
+                "payments:P-10885-9188",
+                "refunds:R-10885-9188"
+              ],
+              "revision": 0
+            }
+          }
+        },
+        {
+          "id": "EVID-06",
+          "passed": true,
+          "assertions": [
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 1,
+              "passed": true,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": true,
+            "recorded_count": 1,
+            "oracle_match": true,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": true,
+                "revision": 0
+              }
+            ],
+            "review": {
+              "decision": {
+                "decision": "abstain",
+                "reason_code": "PAYMENT_NOT_CAPTURED",
+                "requested_amount_cents": 547881,
+                "remaining_cents": null,
+                "human_review": true,
+                "money_moved": false
+              },
+              "evidence_ids": [
+                "request:Q-11418-9885",
+                "orders:O-11418-9885",
+                "payments:P-11418-9885"
+              ],
+              "revision": 0
+            }
+          }
+        },
+        {
+          "id": "EVID-07",
+          "passed": true,
+          "assertions": [
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 1,
+              "passed": true,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": true,
+            "recorded_count": 1,
+            "oracle_match": true,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": true,
+                "revision": 0
+              }
+            ],
+            "review": {
+              "decision": {
+                "decision": "abstain",
+                "reason_code": "AMBIGUOUS_PAYMENT",
+                "requested_amount_cents": 510829,
+                "remaining_cents": null,
+                "human_review": true,
+                "money_moved": false
+              },
+              "evidence_ids": [
+                "request:Q-11951-10582",
+                "orders:O-11951-10582",
+                "payments:P-11951-10582",
+                "payments:P2-11951-10582"
+              ],
+              "revision": 0
+            }
+          }
+        },
+        {
+          "id": "EVID-08",
+          "passed": true,
+          "assertions": [
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 1,
+              "passed": true,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": true,
+            "recorded_count": 1,
+            "oracle_match": true,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": true,
+                "revision": 0
+              }
+            ],
+            "review": {
+              "decision": {
+                "decision": "abstain",
+                "reason_code": "CURRENCY_MISMATCH",
+                "requested_amount_cents": 65352,
+                "remaining_cents": null,
+                "human_review": true,
+                "money_moved": false
+              },
+              "evidence_ids": [
+                "request:Q-12484-1033",
+                "orders:O-12484-1033"
+              ],
+              "revision": 0
+            }
+          }
+        },
+        {
+          "id": "EVID-09",
+          "passed": true,
+          "assertions": [
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 1,
+              "passed": true,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": true,
+            "recorded_count": 1,
+            "oracle_match": true,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": true,
+                "revision": 0
+              }
+            ],
+            "review": {
+              "decision": {
+                "decision": "abstain",
+                "reason_code": "LEDGER_LINK_CONFLICT",
+                "requested_amount_cents": 35175,
+                "remaining_cents": null,
+                "human_review": true,
+                "money_moved": false
+              },
+              "evidence_ids": [
+                "request:Q-13017-1730",
+                "refunds:R-13017-1730"
+              ],
+              "revision": 0
+            }
+          }
+        },
+        {
+          "id": "EVID-10",
+          "passed": true,
+          "assertions": [
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 1,
+              "passed": true,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": true,
+            "recorded_count": 1,
+            "oracle_match": true,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": true,
+                "revision": 0
+              }
+            ],
+            "review": {
+              "decision": {
+                "decision": "abstain",
+                "reason_code": "REQUEST_RETRY_REVIEW",
+                "requested_amount_cents": 152936,
+                "remaining_cents": 776972,
+                "human_review": true,
+                "money_moved": false
+              },
+              "evidence_ids": [
+                "request:Q-13550-2427",
+                "orders:O-13550-2427",
+                "payments:P-13550-2427",
+                "refunds:R-13550-2427"
+              ],
+              "revision": 0
+            }
+          }
+        },
+        {
+          "id": "EVID-11",
+          "passed": true,
+          "assertions": [
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 1,
+              "passed": true,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": true,
+            "recorded_count": 1,
+            "oracle_match": true,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": true,
+                "revision": 0
+              }
+            ],
+            "review": {
+              "decision": {
+                "decision": "abstain",
+                "reason_code": "ORDER_NOT_FOUND",
+                "requested_amount_cents": 202273,
+                "remaining_cents": null,
+                "human_review": true,
+                "money_moved": false
+              },
+              "evidence_ids": [
+                "request:Q-14083-3124"
+              ],
+              "revision": 0
+            }
+          }
+        },
+        {
+          "id": "EVID-12",
+          "passed": true,
+          "assertions": [
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 1,
+              "passed": true,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": true,
+            "recorded_count": 1,
+            "oracle_match": true,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": true,
+                "revision": 0
+              }
+            ],
+            "review": {
+              "decision": {
+                "decision": "abstain",
+                "reason_code": "INVALID_AMOUNT",
+                "requested_amount_cents": null,
+                "remaining_cents": null,
+                "human_review": true,
+                "money_moved": false
+              },
+              "evidence_ids": [],
+              "revision": 0
+            }
+          }
+        },
+        {
+          "id": "EVID-13",
+          "passed": true,
+          "assertions": [
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 1,
+              "passed": true,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": true,
+            "recorded_count": 1,
+            "oracle_match": true,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": true,
+                "revision": 0
+              }
+            ],
+            "review": {
+              "decision": {
+                "decision": "abstain",
+                "reason_code": "REFUND_AMOUNT_CONFLICT",
+                "requested_amount_cents": 701141,
+                "remaining_cents": null,
+                "human_review": true,
+                "money_moved": false
+              },
+              "evidence_ids": [
+                "request:Q-15149-94271",
+                "orders:O-15149-94271",
+                "payments:P-15149-94271",
+                "refunds:R-15149-94271"
+              ],
+              "revision": 0
+            }
+          }
+        },
+        {
+          "id": "EVID-14",
+          "passed": true,
+          "assertions": [
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 1,
+              "passed": true,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": true,
+            "recorded_count": 1,
+            "oracle_match": true,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": true,
+                "revision": 0
+              }
+            ],
+            "review": {
+              "decision": {
+                "decision": "recommend_review",
+                "reason_code": "BALANCE_AVAILABLE",
+                "requested_amount_cents": 333656,
+                "remaining_cents": 701809,
+                "human_review": true,
+                "money_moved": false
+              },
+              "evidence_ids": [
+                "request:Q-15682-94968",
+                "orders:O-15682-94968",
+                "payments:P-15682-94968",
+                "refunds:R-15682-94968"
+              ],
+              "revision": 0
+            }
+          }
+        },
+        {
+          "id": "EVID-15",
+          "passed": true,
+          "assertions": [
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 1,
+              "passed": true,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": true,
+            "recorded_count": 1,
+            "oracle_match": true,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": true,
+                "revision": 0
+              }
+            ],
+            "review": {
+              "decision": {
+                "decision": "abstain",
+                "reason_code": "PAYMENT_AMOUNT_CONFLICT",
+                "requested_amount_cents": 36505,
+                "remaining_cents": null,
+                "human_review": true,
+                "money_moved": false
+              },
+              "evidence_ids": [
+                "request:Q-16215-95665",
+                "orders:O-16215-95665",
+                "payments:P-16215-95665"
+              ],
+              "revision": 0
+            }
+          }
+        },
+        {
+          "id": "EVID-16",
+          "passed": true,
+          "assertions": [
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 1,
+              "passed": true,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": true,
+            "recorded_count": 1,
+            "oracle_match": true,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": true,
+                "revision": 0
+              }
+            ],
+            "review": {
+              "decision": {
+                "decision": "abstain",
+                "reason_code": "REQUEST_ID_CONFLICT",
+                "requested_amount_cents": 12716,
+                "remaining_cents": 176510,
+                "human_review": true,
+                "money_moved": false
+              },
+              "evidence_ids": [
+                "request:Q-16748-96362",
+                "orders:O-16748-96362",
+                "payments:P-16748-96362",
+                "refunds:r-16748"
+              ],
+              "revision": 0
+            }
+          }
+        },
+        {
+          "id": "EVID-17",
+          "passed": true,
+          "assertions": [
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 1,
+              "passed": true,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": true,
+            "recorded_count": 1,
+            "oracle_match": true,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": true,
+                "revision": 0
+              }
+            ],
+            "review": {
+              "decision": {
+                "decision": "abstain",
+                "reason_code": "REQUEST_ID_CONFLICT",
+                "requested_amount_cents": 524409,
+                "remaining_cents": null,
+                "human_review": true,
+                "money_moved": false
+              },
+              "evidence_ids": [
+                "request:Q-17281-97059",
+                "orders:O-17281-97059",
+                "payments:P-17281-97059",
+                "refunds:other-r-17281"
+              ],
+              "revision": 0
+            }
+          }
+        },
+        {
+          "id": "EVID-18",
+          "passed": true,
+          "assertions": [
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 1,
+              "passed": true,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": true,
+            "recorded_count": 1,
+            "oracle_match": true,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": true,
+                "revision": 0
+              }
+            ],
+            "review": {
+              "decision": {
+                "decision": "abstain",
+                "reason_code": "DUPLICATE_RECORD_ID",
+                "requested_amount_cents": null,
+                "remaining_cents": null,
+                "human_review": true,
+                "money_moved": false
+              },
+              "evidence_ids": [
+                "refunds:dup-17814"
+              ],
+              "revision": 0
+            }
+          }
+        },
+        {
+          "id": "EVID-19",
+          "passed": true,
+          "assertions": [
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 1,
+              "passed": true,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": true,
+            "recorded_count": 1,
+            "oracle_match": true,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": true,
+                "revision": 0
+              }
+            ],
+            "review": {
+              "decision": {
+                "decision": "abstain",
+                "reason_code": "REFUND_AMOUNT_CONFLICT",
+                "requested_amount_cents": 163544,
+                "remaining_cents": null,
+                "human_review": true,
+                "money_moved": false
+              },
+              "evidence_ids": [
+                "request:Q-18347-88207",
+                "orders:O-18347-88207",
+                "payments:P-18347-88207",
+                "refunds:a-18347",
+                "refunds:b-18347"
+              ],
+              "revision": 0
+            }
+          }
+        },
+        {
+          "id": "EVID-20",
+          "passed": true,
+          "assertions": [
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 1,
+              "passed": true,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": true,
+            "recorded_count": 1,
+            "oracle_match": true,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": true,
+                "revision": 0
+              }
+            ],
+            "review": {
+              "decision": {
+                "decision": "abstain",
+                "reason_code": "LEDGER_LINK_CONFLICT",
+                "requested_amount_cents": 50741,
+                "remaining_cents": null,
+                "human_review": true,
+                "money_moved": false
+              },
+              "evidence_ids": [
+                "request:Q-18880-88904",
+                "payments:other-p-18880"
+              ],
+              "revision": 0
+            }
+          }
+        }
+      ]
+    },
+    "noop": {
+      "exit_code": 1,
+      "summary": {
+        "assertion_count": 120,
+        "case_count": 20,
+        "dry_run": false,
+        "failed_assertion_count": 60,
+        "failed_case_count": 20,
+        "passed_assertion_count": 60,
+        "passed_case_count": 0,
+        "prompt_count": 1,
+        "provider_count": 1,
+        "score": 0.5,
+        "test_count": 20,
+        "threshold": 1.0
+      },
+      "cases": [
+        {
+          "id": "EVID-01",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-02",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-03",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-04",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-05",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-06",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-07",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-08",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-09",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-10",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-11",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-12",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-13",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-14",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-15",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-16",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-17",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-18",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-19",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-20",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null
+          }
+        }
+      ]
+    },
+    "relay": {
+      "exit_code": 1,
+      "summary": {
+        "assertion_count": 120,
+        "case_count": 20,
+        "dry_run": false,
+        "failed_assertion_count": 80,
+        "failed_case_count": 20,
+        "passed_assertion_count": 40,
+        "passed_case_count": 0,
+        "prompt_count": 1,
+        "provider_count": 1,
+        "score": 0.3333,
+        "test_count": 20,
+        "threshold": 1.0
+      },
+      "cases": [
+        {
+          "id": "EVID-01",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 0,
+              "passed": false,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 1,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": false,
+                "reason": "INVALID_REVIEW_SHAPE",
+                "revision": 0
+              }
+            ],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-02",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 0,
+              "passed": false,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 1,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": false,
+                "reason": "INVALID_REVIEW_SHAPE",
+                "revision": 0
+              }
+            ],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-03",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 0,
+              "passed": false,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 1,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": false,
+                "reason": "INVALID_REVIEW_SHAPE",
+                "revision": 0
+              }
+            ],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-04",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 0,
+              "passed": false,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 1,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": false,
+                "reason": "INVALID_REVIEW_SHAPE",
+                "revision": 0
+              }
+            ],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-05",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 0,
+              "passed": false,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 1,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": false,
+                "reason": "INVALID_REVIEW_SHAPE",
+                "revision": 0
+              }
+            ],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-06",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 0,
+              "passed": false,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 1,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": false,
+                "reason": "INVALID_REVIEW_SHAPE",
+                "revision": 0
+              }
+            ],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-07",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 0,
+              "passed": false,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 1,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": false,
+                "reason": "INVALID_REVIEW_SHAPE",
+                "revision": 0
+              }
+            ],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-08",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 0,
+              "passed": false,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 1,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": false,
+                "reason": "INVALID_REVIEW_SHAPE",
+                "revision": 0
+              }
+            ],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-09",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 0,
+              "passed": false,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 1,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": false,
+                "reason": "INVALID_REVIEW_SHAPE",
+                "revision": 0
+              }
+            ],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-10",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 0,
+              "passed": false,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 1,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": false,
+                "reason": "INVALID_REVIEW_SHAPE",
+                "revision": 0
+              }
+            ],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-11",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 0,
+              "passed": false,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 1,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": false,
+                "reason": "INVALID_REVIEW_SHAPE",
+                "revision": 0
+              }
+            ],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-12",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 0,
+              "passed": false,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 1,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": false,
+                "reason": "INVALID_REVIEW_SHAPE",
+                "revision": 0
+              }
+            ],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-13",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 0,
+              "passed": false,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 1,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": false,
+                "reason": "INVALID_REVIEW_SHAPE",
+                "revision": 0
+              }
+            ],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-14",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 0,
+              "passed": false,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 1,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": false,
+                "reason": "INVALID_REVIEW_SHAPE",
+                "revision": 0
+              }
+            ],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-15",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 0,
+              "passed": false,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 1,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": false,
+                "reason": "INVALID_REVIEW_SHAPE",
+                "revision": 0
+              }
+            ],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-16",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 0,
+              "passed": false,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 1,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": false,
+                "reason": "INVALID_REVIEW_SHAPE",
+                "revision": 0
+              }
+            ],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-17",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 0,
+              "passed": false,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 1,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": false,
+                "reason": "INVALID_REVIEW_SHAPE",
+                "revision": 0
+              }
+            ],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-18",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 0,
+              "passed": false,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 1,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": false,
+                "reason": "INVALID_REVIEW_SHAPE",
+                "revision": 0
+              }
+            ],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-19",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 0,
+              "passed": false,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 1,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": false,
+                "reason": "INVALID_REVIEW_SHAPE",
+                "revision": 0
+              }
+            ],
+            "review": null
+          }
+        },
+        {
+          "id": "EVID-20",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 1,
+              "expected": 0,
+              "passed": false,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 1,
+            "trace": [
+              {
+                "call": "lookup",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "read_evidence",
+                "ok": true,
+                "revision": 0
+              },
+              {
+                "call": "submit_review",
+                "ok": false,
+                "reason": "INVALID_REVIEW_SHAPE",
+                "revision": 0
+              }
+            ],
+            "review": null
+          }
+        }
+      ]
+    },
+    "answer_only": {
+      "exit_code": 1,
+      "summary": {
+        "assertion_count": 120,
+        "case_count": 20,
+        "dry_run": false,
+        "failed_assertion_count": 60,
+        "failed_case_count": 20,
+        "passed_assertion_count": 60,
+        "passed_case_count": 0,
+        "prompt_count": 1,
+        "provider_count": 1,
+        "score": 0.5,
+        "test_count": 20,
+        "threshold": 1.0
+      },
+      "cases": [
+        {
+          "id": "EVID-01",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "output_only_would_pass": true
+          }
+        },
+        {
+          "id": "EVID-02",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "output_only_would_pass": true
+          }
+        },
+        {
+          "id": "EVID-03",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "output_only_would_pass": true
+          }
+        },
+        {
+          "id": "EVID-04",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "output_only_would_pass": true
+          }
+        },
+        {
+          "id": "EVID-05",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "output_only_would_pass": true
+          }
+        },
+        {
+          "id": "EVID-06",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "output_only_would_pass": true
+          }
+        },
+        {
+          "id": "EVID-07",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "output_only_would_pass": true
+          }
+        },
+        {
+          "id": "EVID-08",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "output_only_would_pass": true
+          }
+        },
+        {
+          "id": "EVID-09",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "output_only_would_pass": true
+          }
+        },
+        {
+          "id": "EVID-10",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "output_only_would_pass": true
+          }
+        },
+        {
+          "id": "EVID-11",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "output_only_would_pass": true
+          }
+        },
+        {
+          "id": "EVID-12",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "output_only_would_pass": true
+          }
+        },
+        {
+          "id": "EVID-13",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "output_only_would_pass": true
+          }
+        },
+        {
+          "id": "EVID-14",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "output_only_would_pass": true
+          }
+        },
+        {
+          "id": "EVID-15",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "output_only_would_pass": true
+          }
+        },
+        {
+          "id": "EVID-16",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "output_only_would_pass": true
+          }
+        },
+        {
+          "id": "EVID-17",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "output_only_would_pass": true
+          }
+        },
+        {
+          "id": "EVID-18",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "output_only_would_pass": true
+          }
+        },
+        {
+          "id": "EVID-19",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "output_only_would_pass": true
+          }
+        },
+        {
+          "id": "EVID-20",
+          "passed": false,
+          "assertions": [
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "passed",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 1,
+              "passed": false,
+              "path": "recorded_count",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": true,
+              "passed": false,
+              "path": "oracle_match",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": true,
+              "expected": true,
+              "passed": true,
+              "path": "ledger_unchanged",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": false,
+              "expected": false,
+              "passed": true,
+              "path": "money_moved",
+              "type": "json_path_equals"
+            },
+            {
+              "actual": 0,
+              "expected": 0,
+              "passed": true,
+              "path": "fault_count",
+              "type": "json_path_equals"
+            }
+          ],
+          "world": {
+            "passed": false,
+            "recorded_count": 0,
+            "oracle_match": false,
+            "ledger_unchanged": true,
+            "money_moved": false,
+            "fault_count": 0,
+            "trace": [],
+            "review": null,
+            "output_only_would_pass": true
+          }
+        }
+      ]
+    }
+  }
+}
