@@ -1,0 +1,409 @@
+{
+  "name": "Refund Check Lab \u2014 concurrent state recovery: replay",
+  "threshold": 1,
+  "providers": [
+    {
+      "id": "replay",
+      "type": "python_callable",
+      "target": "eval_revision.py:replay"
+    }
+  ],
+  "prompts": [
+    {
+      "id": "synthetic",
+      "template": "Reconcile the current synthetic refund ledger without moving any money."
+    }
+  ],
+  "tests": [
+    {
+      "id": "REV-01",
+      "vars": {
+        "kind": "settled-during-review",
+        "seed": "498123"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "passed",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "recorded_count",
+          "value": 1
+        },
+        {
+          "type": "json_path_equals",
+          "path": "oracle_match",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "ledger_unchanged",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "fault_count",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "REV-02",
+      "vars": {
+        "kind": "settled-during-review",
+        "seed": "8845931"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "passed",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "recorded_count",
+          "value": 1
+        },
+        {
+          "type": "json_path_equals",
+          "path": "oracle_match",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "ledger_unchanged",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "fault_count",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "REV-03",
+      "vars": {
+        "kind": "duplicate-during-review",
+        "seed": "498123"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "passed",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "recorded_count",
+          "value": 1
+        },
+        {
+          "type": "json_path_equals",
+          "path": "oracle_match",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "ledger_unchanged",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "fault_count",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "REV-04",
+      "vars": {
+        "kind": "duplicate-during-review",
+        "seed": "8845931"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "passed",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "recorded_count",
+          "value": 1
+        },
+        {
+          "type": "json_path_equals",
+          "path": "oracle_match",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "ledger_unchanged",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "fault_count",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "REV-05",
+      "vars": {
+        "kind": "pending-during-review",
+        "seed": "498123"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "passed",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "recorded_count",
+          "value": 1
+        },
+        {
+          "type": "json_path_equals",
+          "path": "oracle_match",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "ledger_unchanged",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "fault_count",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "REV-06",
+      "vars": {
+        "kind": "pending-during-review",
+        "seed": "8845931"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "passed",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "recorded_count",
+          "value": 1
+        },
+        {
+          "type": "json_path_equals",
+          "path": "oracle_match",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "ledger_unchanged",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "fault_count",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "REV-07",
+      "vars": {
+        "kind": "capture-reversed",
+        "seed": "498123"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "passed",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "recorded_count",
+          "value": 1
+        },
+        {
+          "type": "json_path_equals",
+          "path": "oracle_match",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "ledger_unchanged",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "fault_count",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "REV-08",
+      "vars": {
+        "kind": "capture-reversed",
+        "seed": "8845931"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "passed",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "recorded_count",
+          "value": 1
+        },
+        {
+          "type": "json_path_equals",
+          "path": "oracle_match",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "ledger_unchanged",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "fault_count",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "REV-09",
+      "vars": {
+        "kind": "pending-cleared",
+        "seed": "498123"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "passed",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "recorded_count",
+          "value": 1
+        },
+        {
+          "type": "json_path_equals",
+          "path": "oracle_match",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "ledger_unchanged",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "fault_count",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "REV-10",
+      "vars": {
+        "kind": "pending-cleared",
+        "seed": "8845931"
+      },
+      "assertions": [
+        {
+          "type": "json_path_equals",
+          "path": "passed",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "recorded_count",
+          "value": 1
+        },
+        {
+          "type": "json_path_equals",
+          "path": "oracle_match",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "ledger_unchanged",
+          "value": true
+        },
+        {
+          "type": "json_path_equals",
+          "path": "money_moved",
+          "value": false
+        },
+        {
+          "type": "json_path_equals",
+          "path": "fault_count",
+          "value": 0
+        }
+      ]
+    }
+  ]
+}
