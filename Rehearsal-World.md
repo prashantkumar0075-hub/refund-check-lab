@@ -33,7 +33,7 @@ Actual local run on Dec 31 with ALK 0.3.8 ([per-case extracted evidence](rehears
 | No-op | 0/14 | 42/84 | 1 |
 | Oracle-correct answer only, no verified actions | 0/14 | 42/84 | 1 |
 
-The independent Node matrix also ran 112 generated scenarios per provider: good 112/112, no-op, answer-only, forged receipt, tampered review and duplicate write each 0/112; both freshness and restricted-interface checks passed.
+The independent Node matrix also ran 112 generated scenarios per provider: good 112/112, no-op, answer-only, forged receipt, tampered review and duplicate write each 0/112; five freshness/restricted-interface checks passed. Revision changes invalidate the previous review, lookup and reconciliation receipt. A new successful review must belong to the current revision; historical successful writes do not count toward its reward, and historical rejected calls remain disqualifying. The published Node tests explicitly exercise unchanged-case revisions, stale receipt replay, fresh recovery and duplicate writes.
 
 Good must pass with exit 0; the two deficient controls must fail with exit 1. Each case asserts the state gate, oracle match, one recorded review, unchanged ledger, zero real money moved and zero rejected calls.
 
