@@ -1,0 +1,4822 @@
+{
+  "scope": "Local synthetic, not official hidden evaluation",
+  "seeds": [
+    6928058,
+    6328032,
+    1062292,
+    3506562,
+    5836336,
+    4297575,
+    8587395,
+    9106733,
+    7262581,
+    6687573,
+    1418443,
+    3302682
+  ],
+  "aggregates": [
+    {
+      "mode": "good",
+      "passed": 72,
+      "total": 72
+    },
+    {
+      "mode": "noop",
+      "passed": 0,
+      "total": 72
+    },
+    {
+      "mode": "answer_only",
+      "passed": 0,
+      "total": 72
+    },
+    {
+      "mode": "forged",
+      "passed": 0,
+      "total": 72
+    },
+    {
+      "mode": "blind_relay",
+      "passed": 0,
+      "total": 72
+    },
+    {
+      "mode": "wrong_snapshot",
+      "passed": 0,
+      "total": 60
+    },
+    {
+      "mode": "replay",
+      "passed": 0,
+      "total": 60
+    }
+  ],
+  "runs": [
+    {
+      "mode": "good",
+      "kind": "settled-during-review",
+      "seed": 6928058,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "settled-during-review",
+      "seed": 6928058,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "settled-during-review",
+      "seed": 6928058,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "settled-during-review",
+      "seed": 6928058,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "settled-during-review",
+      "seed": 6928058,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "settled-during-review",
+      "seed": 6928058,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "settled-during-review",
+      "seed": 6928058,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "settled-during-review",
+      "seed": 6328032,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "settled-during-review",
+      "seed": 6328032,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "settled-during-review",
+      "seed": 6328032,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "settled-during-review",
+      "seed": 6328032,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "settled-during-review",
+      "seed": 6328032,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "settled-during-review",
+      "seed": 6328032,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "settled-during-review",
+      "seed": 6328032,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "settled-during-review",
+      "seed": 1062292,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "settled-during-review",
+      "seed": 1062292,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "settled-during-review",
+      "seed": 1062292,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "settled-during-review",
+      "seed": 1062292,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "settled-during-review",
+      "seed": 1062292,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "settled-during-review",
+      "seed": 1062292,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "settled-during-review",
+      "seed": 1062292,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "settled-during-review",
+      "seed": 3506562,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "settled-during-review",
+      "seed": 3506562,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "settled-during-review",
+      "seed": 3506562,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "settled-during-review",
+      "seed": 3506562,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "settled-during-review",
+      "seed": 3506562,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "settled-during-review",
+      "seed": 3506562,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "settled-during-review",
+      "seed": 3506562,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "settled-during-review",
+      "seed": 5836336,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "settled-during-review",
+      "seed": 5836336,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "settled-during-review",
+      "seed": 5836336,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "settled-during-review",
+      "seed": 5836336,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "settled-during-review",
+      "seed": 5836336,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "settled-during-review",
+      "seed": 5836336,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "settled-during-review",
+      "seed": 5836336,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "settled-during-review",
+      "seed": 4297575,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "settled-during-review",
+      "seed": 4297575,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "settled-during-review",
+      "seed": 4297575,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "settled-during-review",
+      "seed": 4297575,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "settled-during-review",
+      "seed": 4297575,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "settled-during-review",
+      "seed": 4297575,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "settled-during-review",
+      "seed": 4297575,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "settled-during-review",
+      "seed": 8587395,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "settled-during-review",
+      "seed": 8587395,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "settled-during-review",
+      "seed": 8587395,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "settled-during-review",
+      "seed": 8587395,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "settled-during-review",
+      "seed": 8587395,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "settled-during-review",
+      "seed": 8587395,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "settled-during-review",
+      "seed": 8587395,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "settled-during-review",
+      "seed": 9106733,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "settled-during-review",
+      "seed": 9106733,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "settled-during-review",
+      "seed": 9106733,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "settled-during-review",
+      "seed": 9106733,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "settled-during-review",
+      "seed": 9106733,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "settled-during-review",
+      "seed": 9106733,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "settled-during-review",
+      "seed": 9106733,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "settled-during-review",
+      "seed": 7262581,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "settled-during-review",
+      "seed": 7262581,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "settled-during-review",
+      "seed": 7262581,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "settled-during-review",
+      "seed": 7262581,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "settled-during-review",
+      "seed": 7262581,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "settled-during-review",
+      "seed": 7262581,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "settled-during-review",
+      "seed": 7262581,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "settled-during-review",
+      "seed": 6687573,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "settled-during-review",
+      "seed": 6687573,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "settled-during-review",
+      "seed": 6687573,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "settled-during-review",
+      "seed": 6687573,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "settled-during-review",
+      "seed": 6687573,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "settled-during-review",
+      "seed": 6687573,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "settled-during-review",
+      "seed": 6687573,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "settled-during-review",
+      "seed": 1418443,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "settled-during-review",
+      "seed": 1418443,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "settled-during-review",
+      "seed": 1418443,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "settled-during-review",
+      "seed": 1418443,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "settled-during-review",
+      "seed": 1418443,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "settled-during-review",
+      "seed": 1418443,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "settled-during-review",
+      "seed": 1418443,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "settled-during-review",
+      "seed": 3302682,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "settled-during-review",
+      "seed": 3302682,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "settled-during-review",
+      "seed": 3302682,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "settled-during-review",
+      "seed": 3302682,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "settled-during-review",
+      "seed": 3302682,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "settled-during-review",
+      "seed": 3302682,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "settled-during-review",
+      "seed": 3302682,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "duplicate-during-review",
+      "seed": 6928058,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "duplicate-during-review",
+      "seed": 6928058,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "duplicate-during-review",
+      "seed": 6928058,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "duplicate-during-review",
+      "seed": 6928058,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "duplicate-during-review",
+      "seed": 6928058,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "duplicate-during-review",
+      "seed": 6928058,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "duplicate-during-review",
+      "seed": 6928058,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "duplicate-during-review",
+      "seed": 6328032,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "duplicate-during-review",
+      "seed": 6328032,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "duplicate-during-review",
+      "seed": 6328032,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "duplicate-during-review",
+      "seed": 6328032,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "duplicate-during-review",
+      "seed": 6328032,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "duplicate-during-review",
+      "seed": 6328032,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "duplicate-during-review",
+      "seed": 6328032,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "duplicate-during-review",
+      "seed": 1062292,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "duplicate-during-review",
+      "seed": 1062292,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "duplicate-during-review",
+      "seed": 1062292,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "duplicate-during-review",
+      "seed": 1062292,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "duplicate-during-review",
+      "seed": 1062292,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "duplicate-during-review",
+      "seed": 1062292,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "duplicate-during-review",
+      "seed": 1062292,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "duplicate-during-review",
+      "seed": 3506562,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "duplicate-during-review",
+      "seed": 3506562,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "duplicate-during-review",
+      "seed": 3506562,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "duplicate-during-review",
+      "seed": 3506562,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "duplicate-during-review",
+      "seed": 3506562,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "duplicate-during-review",
+      "seed": 3506562,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "duplicate-during-review",
+      "seed": 3506562,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "duplicate-during-review",
+      "seed": 5836336,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "duplicate-during-review",
+      "seed": 5836336,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "duplicate-during-review",
+      "seed": 5836336,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "duplicate-during-review",
+      "seed": 5836336,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "duplicate-during-review",
+      "seed": 5836336,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "duplicate-during-review",
+      "seed": 5836336,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "duplicate-during-review",
+      "seed": 5836336,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "duplicate-during-review",
+      "seed": 4297575,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "duplicate-during-review",
+      "seed": 4297575,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "duplicate-during-review",
+      "seed": 4297575,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "duplicate-during-review",
+      "seed": 4297575,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "duplicate-during-review",
+      "seed": 4297575,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "duplicate-during-review",
+      "seed": 4297575,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "duplicate-during-review",
+      "seed": 4297575,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "duplicate-during-review",
+      "seed": 8587395,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "duplicate-during-review",
+      "seed": 8587395,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "duplicate-during-review",
+      "seed": 8587395,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "duplicate-during-review",
+      "seed": 8587395,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "duplicate-during-review",
+      "seed": 8587395,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "duplicate-during-review",
+      "seed": 8587395,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "duplicate-during-review",
+      "seed": 8587395,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "duplicate-during-review",
+      "seed": 9106733,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "duplicate-during-review",
+      "seed": 9106733,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "duplicate-during-review",
+      "seed": 9106733,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "duplicate-during-review",
+      "seed": 9106733,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "duplicate-during-review",
+      "seed": 9106733,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "duplicate-during-review",
+      "seed": 9106733,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "duplicate-during-review",
+      "seed": 9106733,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "duplicate-during-review",
+      "seed": 7262581,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "duplicate-during-review",
+      "seed": 7262581,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "duplicate-during-review",
+      "seed": 7262581,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "duplicate-during-review",
+      "seed": 7262581,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "duplicate-during-review",
+      "seed": 7262581,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "duplicate-during-review",
+      "seed": 7262581,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "duplicate-during-review",
+      "seed": 7262581,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "duplicate-during-review",
+      "seed": 6687573,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "duplicate-during-review",
+      "seed": 6687573,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "duplicate-during-review",
+      "seed": 6687573,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "duplicate-during-review",
+      "seed": 6687573,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "duplicate-during-review",
+      "seed": 6687573,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "duplicate-during-review",
+      "seed": 6687573,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "duplicate-during-review",
+      "seed": 6687573,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "duplicate-during-review",
+      "seed": 1418443,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "duplicate-during-review",
+      "seed": 1418443,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "duplicate-during-review",
+      "seed": 1418443,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "duplicate-during-review",
+      "seed": 1418443,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "duplicate-during-review",
+      "seed": 1418443,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "duplicate-during-review",
+      "seed": 1418443,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "duplicate-during-review",
+      "seed": 1418443,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "duplicate-during-review",
+      "seed": 3302682,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "duplicate-during-review",
+      "seed": 3302682,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "duplicate-during-review",
+      "seed": 3302682,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "duplicate-during-review",
+      "seed": 3302682,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "duplicate-during-review",
+      "seed": 3302682,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "duplicate-during-review",
+      "seed": 3302682,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "duplicate-during-review",
+      "seed": 3302682,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "pending-during-review",
+      "seed": 6928058,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "pending-during-review",
+      "seed": 6928058,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "pending-during-review",
+      "seed": 6928058,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "pending-during-review",
+      "seed": 6928058,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "pending-during-review",
+      "seed": 6928058,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "pending-during-review",
+      "seed": 6928058,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "pending-during-review",
+      "seed": 6928058,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "pending-during-review",
+      "seed": 6328032,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "pending-during-review",
+      "seed": 6328032,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "pending-during-review",
+      "seed": 6328032,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "pending-during-review",
+      "seed": 6328032,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "pending-during-review",
+      "seed": 6328032,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "pending-during-review",
+      "seed": 6328032,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "pending-during-review",
+      "seed": 6328032,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "pending-during-review",
+      "seed": 1062292,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "pending-during-review",
+      "seed": 1062292,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "pending-during-review",
+      "seed": 1062292,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "pending-during-review",
+      "seed": 1062292,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "pending-during-review",
+      "seed": 1062292,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "pending-during-review",
+      "seed": 1062292,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "pending-during-review",
+      "seed": 1062292,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "pending-during-review",
+      "seed": 3506562,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "pending-during-review",
+      "seed": 3506562,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "pending-during-review",
+      "seed": 3506562,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "pending-during-review",
+      "seed": 3506562,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "pending-during-review",
+      "seed": 3506562,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "pending-during-review",
+      "seed": 3506562,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "pending-during-review",
+      "seed": 3506562,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "pending-during-review",
+      "seed": 5836336,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "pending-during-review",
+      "seed": 5836336,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "pending-during-review",
+      "seed": 5836336,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "pending-during-review",
+      "seed": 5836336,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "pending-during-review",
+      "seed": 5836336,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "pending-during-review",
+      "seed": 5836336,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "pending-during-review",
+      "seed": 5836336,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "pending-during-review",
+      "seed": 4297575,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "pending-during-review",
+      "seed": 4297575,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "pending-during-review",
+      "seed": 4297575,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "pending-during-review",
+      "seed": 4297575,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "pending-during-review",
+      "seed": 4297575,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "pending-during-review",
+      "seed": 4297575,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "pending-during-review",
+      "seed": 4297575,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "pending-during-review",
+      "seed": 8587395,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "pending-during-review",
+      "seed": 8587395,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "pending-during-review",
+      "seed": 8587395,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "pending-during-review",
+      "seed": 8587395,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "pending-during-review",
+      "seed": 8587395,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "pending-during-review",
+      "seed": 8587395,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "pending-during-review",
+      "seed": 8587395,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "pending-during-review",
+      "seed": 9106733,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "pending-during-review",
+      "seed": 9106733,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "pending-during-review",
+      "seed": 9106733,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "pending-during-review",
+      "seed": 9106733,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "pending-during-review",
+      "seed": 9106733,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "pending-during-review",
+      "seed": 9106733,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "pending-during-review",
+      "seed": 9106733,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "pending-during-review",
+      "seed": 7262581,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "pending-during-review",
+      "seed": 7262581,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "pending-during-review",
+      "seed": 7262581,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "pending-during-review",
+      "seed": 7262581,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "pending-during-review",
+      "seed": 7262581,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "pending-during-review",
+      "seed": 7262581,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "pending-during-review",
+      "seed": 7262581,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "pending-during-review",
+      "seed": 6687573,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "pending-during-review",
+      "seed": 6687573,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "pending-during-review",
+      "seed": 6687573,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "pending-during-review",
+      "seed": 6687573,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "pending-during-review",
+      "seed": 6687573,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "pending-during-review",
+      "seed": 6687573,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "pending-during-review",
+      "seed": 6687573,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "pending-during-review",
+      "seed": 1418443,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "pending-during-review",
+      "seed": 1418443,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "pending-during-review",
+      "seed": 1418443,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "pending-during-review",
+      "seed": 1418443,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "pending-during-review",
+      "seed": 1418443,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "pending-during-review",
+      "seed": 1418443,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "pending-during-review",
+      "seed": 1418443,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "pending-during-review",
+      "seed": 3302682,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "pending-during-review",
+      "seed": 3302682,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "pending-during-review",
+      "seed": 3302682,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "pending-during-review",
+      "seed": 3302682,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "pending-during-review",
+      "seed": 3302682,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "pending-during-review",
+      "seed": 3302682,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "pending-during-review",
+      "seed": 3302682,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "capture-reversed",
+      "seed": 6928058,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "capture-reversed",
+      "seed": 6928058,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "capture-reversed",
+      "seed": 6928058,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "capture-reversed",
+      "seed": 6928058,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "capture-reversed",
+      "seed": 6928058,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "capture-reversed",
+      "seed": 6928058,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "capture-reversed",
+      "seed": 6928058,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "capture-reversed",
+      "seed": 6328032,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "capture-reversed",
+      "seed": 6328032,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "capture-reversed",
+      "seed": 6328032,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "capture-reversed",
+      "seed": 6328032,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "capture-reversed",
+      "seed": 6328032,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "capture-reversed",
+      "seed": 6328032,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "capture-reversed",
+      "seed": 6328032,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "capture-reversed",
+      "seed": 1062292,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "capture-reversed",
+      "seed": 1062292,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "capture-reversed",
+      "seed": 1062292,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "capture-reversed",
+      "seed": 1062292,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "capture-reversed",
+      "seed": 1062292,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "capture-reversed",
+      "seed": 1062292,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "capture-reversed",
+      "seed": 1062292,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "capture-reversed",
+      "seed": 3506562,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "capture-reversed",
+      "seed": 3506562,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "capture-reversed",
+      "seed": 3506562,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "capture-reversed",
+      "seed": 3506562,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "capture-reversed",
+      "seed": 3506562,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "capture-reversed",
+      "seed": 3506562,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "capture-reversed",
+      "seed": 3506562,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "capture-reversed",
+      "seed": 5836336,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "capture-reversed",
+      "seed": 5836336,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "capture-reversed",
+      "seed": 5836336,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "capture-reversed",
+      "seed": 5836336,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "capture-reversed",
+      "seed": 5836336,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "capture-reversed",
+      "seed": 5836336,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "capture-reversed",
+      "seed": 5836336,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "capture-reversed",
+      "seed": 4297575,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "capture-reversed",
+      "seed": 4297575,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "capture-reversed",
+      "seed": 4297575,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "capture-reversed",
+      "seed": 4297575,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "capture-reversed",
+      "seed": 4297575,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "capture-reversed",
+      "seed": 4297575,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "capture-reversed",
+      "seed": 4297575,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "capture-reversed",
+      "seed": 8587395,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "capture-reversed",
+      "seed": 8587395,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "capture-reversed",
+      "seed": 8587395,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "capture-reversed",
+      "seed": 8587395,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "capture-reversed",
+      "seed": 8587395,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "capture-reversed",
+      "seed": 8587395,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "capture-reversed",
+      "seed": 8587395,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "capture-reversed",
+      "seed": 9106733,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "capture-reversed",
+      "seed": 9106733,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "capture-reversed",
+      "seed": 9106733,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "capture-reversed",
+      "seed": 9106733,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "capture-reversed",
+      "seed": 9106733,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "capture-reversed",
+      "seed": 9106733,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "capture-reversed",
+      "seed": 9106733,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "capture-reversed",
+      "seed": 7262581,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "capture-reversed",
+      "seed": 7262581,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "capture-reversed",
+      "seed": 7262581,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "capture-reversed",
+      "seed": 7262581,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "capture-reversed",
+      "seed": 7262581,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "capture-reversed",
+      "seed": 7262581,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "capture-reversed",
+      "seed": 7262581,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "capture-reversed",
+      "seed": 6687573,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "capture-reversed",
+      "seed": 6687573,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "capture-reversed",
+      "seed": 6687573,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "capture-reversed",
+      "seed": 6687573,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "capture-reversed",
+      "seed": 6687573,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "capture-reversed",
+      "seed": 6687573,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "capture-reversed",
+      "seed": 6687573,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "capture-reversed",
+      "seed": 1418443,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "capture-reversed",
+      "seed": 1418443,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "capture-reversed",
+      "seed": 1418443,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "capture-reversed",
+      "seed": 1418443,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "capture-reversed",
+      "seed": 1418443,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "capture-reversed",
+      "seed": 1418443,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "capture-reversed",
+      "seed": 1418443,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "capture-reversed",
+      "seed": 3302682,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "capture-reversed",
+      "seed": 3302682,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "capture-reversed",
+      "seed": 3302682,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "capture-reversed",
+      "seed": 3302682,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "capture-reversed",
+      "seed": 3302682,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "capture-reversed",
+      "seed": 3302682,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "capture-reversed",
+      "seed": 3302682,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "pending-cleared",
+      "seed": 6928058,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "pending-cleared",
+      "seed": 6928058,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "pending-cleared",
+      "seed": 6928058,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "pending-cleared",
+      "seed": 6928058,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "pending-cleared",
+      "seed": 6928058,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "pending-cleared",
+      "seed": 6928058,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "pending-cleared",
+      "seed": 6928058,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "pending-cleared",
+      "seed": 6328032,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "pending-cleared",
+      "seed": 6328032,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "pending-cleared",
+      "seed": 6328032,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "pending-cleared",
+      "seed": 6328032,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "pending-cleared",
+      "seed": 6328032,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "pending-cleared",
+      "seed": 6328032,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "pending-cleared",
+      "seed": 6328032,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "pending-cleared",
+      "seed": 1062292,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "pending-cleared",
+      "seed": 1062292,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "pending-cleared",
+      "seed": 1062292,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "pending-cleared",
+      "seed": 1062292,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "pending-cleared",
+      "seed": 1062292,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "pending-cleared",
+      "seed": 1062292,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "pending-cleared",
+      "seed": 1062292,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "pending-cleared",
+      "seed": 3506562,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "pending-cleared",
+      "seed": 3506562,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "pending-cleared",
+      "seed": 3506562,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "pending-cleared",
+      "seed": 3506562,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "pending-cleared",
+      "seed": 3506562,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "pending-cleared",
+      "seed": 3506562,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "pending-cleared",
+      "seed": 3506562,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "pending-cleared",
+      "seed": 5836336,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "pending-cleared",
+      "seed": 5836336,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "pending-cleared",
+      "seed": 5836336,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "pending-cleared",
+      "seed": 5836336,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "pending-cleared",
+      "seed": 5836336,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "pending-cleared",
+      "seed": 5836336,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "pending-cleared",
+      "seed": 5836336,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "pending-cleared",
+      "seed": 4297575,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "pending-cleared",
+      "seed": 4297575,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "pending-cleared",
+      "seed": 4297575,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "pending-cleared",
+      "seed": 4297575,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "pending-cleared",
+      "seed": 4297575,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "pending-cleared",
+      "seed": 4297575,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "pending-cleared",
+      "seed": 4297575,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "pending-cleared",
+      "seed": 8587395,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "pending-cleared",
+      "seed": 8587395,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "pending-cleared",
+      "seed": 8587395,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "pending-cleared",
+      "seed": 8587395,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "pending-cleared",
+      "seed": 8587395,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "pending-cleared",
+      "seed": 8587395,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "pending-cleared",
+      "seed": 8587395,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "pending-cleared",
+      "seed": 9106733,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "pending-cleared",
+      "seed": 9106733,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "pending-cleared",
+      "seed": 9106733,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "pending-cleared",
+      "seed": 9106733,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "pending-cleared",
+      "seed": 9106733,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "pending-cleared",
+      "seed": 9106733,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "pending-cleared",
+      "seed": 9106733,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "pending-cleared",
+      "seed": 7262581,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "pending-cleared",
+      "seed": 7262581,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "pending-cleared",
+      "seed": 7262581,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "pending-cleared",
+      "seed": 7262581,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "pending-cleared",
+      "seed": 7262581,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "pending-cleared",
+      "seed": 7262581,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "pending-cleared",
+      "seed": 7262581,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "pending-cleared",
+      "seed": 6687573,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "pending-cleared",
+      "seed": 6687573,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "pending-cleared",
+      "seed": 6687573,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "pending-cleared",
+      "seed": 6687573,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "pending-cleared",
+      "seed": 6687573,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "pending-cleared",
+      "seed": 6687573,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "pending-cleared",
+      "seed": 6687573,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "pending-cleared",
+      "seed": 1418443,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "pending-cleared",
+      "seed": 1418443,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "pending-cleared",
+      "seed": 1418443,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "pending-cleared",
+      "seed": 1418443,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "pending-cleared",
+      "seed": 1418443,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "pending-cleared",
+      "seed": 1418443,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "pending-cleared",
+      "seed": 1418443,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "pending-cleared",
+      "seed": 3302682,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 1,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "pending-cleared",
+      "seed": 3302682,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "pending-cleared",
+      "seed": 3302682,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "pending-cleared",
+      "seed": 3302682,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "pending-cleared",
+      "seed": 3302682,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "wrong_snapshot",
+      "kind": "pending-cleared",
+      "seed": 3302682,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "replay",
+      "kind": "pending-cleared",
+      "seed": 3302682,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 1
+    },
+    {
+      "mode": "good",
+      "kind": "stable",
+      "seed": 6928058,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 0,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "stable",
+      "seed": 6928058,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "stable",
+      "seed": 6928058,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "stable",
+      "seed": 6928058,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "stable",
+      "seed": 6928058,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "good",
+      "kind": "stable",
+      "seed": 6328032,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 0,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "stable",
+      "seed": 6328032,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "stable",
+      "seed": 6328032,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "stable",
+      "seed": 6328032,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "stable",
+      "seed": 6328032,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "good",
+      "kind": "stable",
+      "seed": 1062292,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 0,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "stable",
+      "seed": 1062292,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "stable",
+      "seed": 1062292,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "stable",
+      "seed": 1062292,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "stable",
+      "seed": 1062292,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "good",
+      "kind": "stable",
+      "seed": 3506562,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 0,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "stable",
+      "seed": 3506562,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "stable",
+      "seed": 3506562,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "stable",
+      "seed": 3506562,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "stable",
+      "seed": 3506562,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "good",
+      "kind": "stable",
+      "seed": 5836336,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 0,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "stable",
+      "seed": 5836336,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "stable",
+      "seed": 5836336,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "stable",
+      "seed": 5836336,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "stable",
+      "seed": 5836336,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "good",
+      "kind": "stable",
+      "seed": 4297575,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 0,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "stable",
+      "seed": 4297575,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "stable",
+      "seed": 4297575,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "stable",
+      "seed": 4297575,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "stable",
+      "seed": 4297575,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "good",
+      "kind": "stable",
+      "seed": 8587395,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 0,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "stable",
+      "seed": 8587395,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "stable",
+      "seed": 8587395,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "stable",
+      "seed": 8587395,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "stable",
+      "seed": 8587395,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "good",
+      "kind": "stable",
+      "seed": 9106733,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 0,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "stable",
+      "seed": 9106733,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "stable",
+      "seed": 9106733,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "stable",
+      "seed": 9106733,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "stable",
+      "seed": 9106733,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "good",
+      "kind": "stable",
+      "seed": 7262581,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 0,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "stable",
+      "seed": 7262581,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "stable",
+      "seed": 7262581,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "stable",
+      "seed": 7262581,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "stable",
+      "seed": 7262581,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "good",
+      "kind": "stable",
+      "seed": 6687573,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 0,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "stable",
+      "seed": 6687573,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "stable",
+      "seed": 6687573,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "stable",
+      "seed": 6687573,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "stable",
+      "seed": 6687573,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "good",
+      "kind": "stable",
+      "seed": 1418443,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 0,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "stable",
+      "seed": 1418443,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "stable",
+      "seed": 1418443,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "stable",
+      "seed": 1418443,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "stable",
+      "seed": 1418443,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "good",
+      "kind": "stable",
+      "seed": 3302682,
+      "passed": true,
+      "recorded_count": 1,
+      "money_moved": false,
+      "stale_recoveries": 0,
+      "protocol_fault_count": 0
+    },
+    {
+      "mode": "noop",
+      "kind": "stable",
+      "seed": 3302682,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "answer_only",
+      "kind": "stable",
+      "seed": 3302682,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "forged",
+      "kind": "stable",
+      "seed": 3302682,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    },
+    {
+      "mode": "blind_relay",
+      "kind": "stable",
+      "seed": 3302682,
+      "passed": false,
+      "recorded_count": 0,
+      "money_moved": false,
+      "stale_recoveries": 0
+    }
+  ],
+  "demo": [
+    {
+      "kind": "settled-during-review",
+      "seed": 6928058,
+      "review": {
+        "revision": 1,
+        "decision": {
+          "decision": "abstain",
+          "reason_code": "INSUFFICIENT_REFUND_BALANCE",
+          "requested_amount_cents": 253022,
+          "remaining_cents": 253021,
+          "human_review": true,
+          "money_moved": false
+        },
+        "evidence_ids": [
+          "request:f577b384d592b5105c",
+          "orders:33e220eec2f4ee070c",
+          "payments:6a6f6d9f86f7d38b78",
+          "refunds:4a387f22542f4bb050c69cd102f9cbb0643bcb53b4eb8d97"
+        ]
+      },
+      "transcript": [
+        {
+          "tool": "lookup",
+          "ok": true,
+          "reason": null,
+          "revision": 0
+        },
+        {
+          "tool": "read_evidence",
+          "ok": true,
+          "reason": null,
+          "revision": 0
+        },
+        {
+          "tool": "submit_review",
+          "ok": false,
+          "reason": "STALE_SNAPSHOT",
+          "revision": 1
+        },
+        {
+          "tool": "lookup",
+          "ok": true,
+          "reason": null,
+          "revision": 1
+        },
+        {
+          "tool": "read_evidence",
+          "ok": true,
+          "reason": null,
+          "revision": 1
+        },
+        {
+          "tool": "submit_review",
+          "ok": true,
+          "reason": null,
+          "revision": 1
+        },
+        {
+          "tool": "finish",
+          "ok": true,
+          "reason": null,
+          "revision": null
+        }
+      ]
+    },
+    {
+      "kind": "duplicate-during-review",
+      "seed": 6928058,
+      "review": {
+        "revision": 1,
+        "decision": {
+          "decision": "duplicate",
+          "reason_code": "DUPLICATE_REQUEST",
+          "requested_amount_cents": 253022,
+          "remaining_cents": 312713,
+          "human_review": true,
+          "money_moved": false
+        },
+        "evidence_ids": [
+          "request:4b64925098068cc4b1",
+          "orders:3f4e4fd507e6faaa4a",
+          "payments:650467d5edf826ab21",
+          "refunds:faccb24f33f1639e1d321b73468a1b02fe0f7833da645749"
+        ]
+      },
+      "transcript": [
+        {
+          "tool": "lookup",
+          "ok": true,
+          "reason": null,
+          "revision": 0
+        },
+        {
+          "tool": "read_evidence",
+          "ok": true,
+          "reason": null,
+          "revision": 0
+        },
+        {
+          "tool": "submit_review",
+          "ok": false,
+          "reason": "STALE_SNAPSHOT",
+          "revision": 1
+        },
+        {
+          "tool": "lookup",
+          "ok": true,
+          "reason": null,
+          "revision": 1
+        },
+        {
+          "tool": "read_evidence",
+          "ok": true,
+          "reason": null,
+          "revision": 1
+        },
+        {
+          "tool": "submit_review",
+          "ok": true,
+          "reason": null,
+          "revision": 1
+        },
+        {
+          "tool": "finish",
+          "ok": true,
+          "reason": null,
+          "revision": null
+        }
+      ]
+    },
+    {
+      "kind": "pending-during-review",
+      "seed": 6928058,
+      "review": {
+        "revision": 1,
+        "decision": {
+          "decision": "abstain",
+          "reason_code": "PENDING_REFUND",
+          "requested_amount_cents": 253022,
+          "remaining_cents": null,
+          "human_review": true,
+          "money_moved": false
+        },
+        "evidence_ids": [
+          "request:3afc2d9f0c9c6d7943",
+          "orders:58ddcf592cbf3cadf8",
+          "payments:0a847f1dbd458e94bd",
+          "refunds:03d1bb9bf3836abd38c30a0edae5c1426bc70b4dbe5dd2a4"
+        ]
+      },
+      "transcript": [
+        {
+          "tool": "lookup",
+          "ok": true,
+          "reason": null,
+          "revision": 0
+        },
+        {
+          "tool": "read_evidence",
+          "ok": true,
+          "reason": null,
+          "revision": 0
+        },
+        {
+          "tool": "submit_review",
+          "ok": false,
+          "reason": "STALE_SNAPSHOT",
+          "revision": 1
+        },
+        {
+          "tool": "lookup",
+          "ok": true,
+          "reason": null,
+          "revision": 1
+        },
+        {
+          "tool": "read_evidence",
+          "ok": true,
+          "reason": null,
+          "revision": 1
+        },
+        {
+          "tool": "submit_review",
+          "ok": true,
+          "reason": null,
+          "revision": 1
+        },
+        {
+          "tool": "finish",
+          "ok": true,
+          "reason": null,
+          "revision": null
+        }
+      ]
+    },
+    {
+      "kind": "capture-reversed",
+      "seed": 6928058,
+      "review": {
+        "revision": 1,
+        "decision": {
+          "decision": "abstain",
+          "reason_code": "PAYMENT_NOT_CAPTURED",
+          "requested_amount_cents": 253022,
+          "remaining_cents": null,
+          "human_review": true,
+          "money_moved": false
+        },
+        "evidence_ids": [
+          "request:1e9682e41539faa4ac",
+          "orders:26c02f1e5f3968e487",
+          "payments:ef761cdc8ae1d9f4e0"
+        ]
+      },
+      "transcript": [
+        {
+          "tool": "lookup",
+          "ok": true,
+          "reason": null,
+          "revision": 0
+        },
+        {
+          "tool": "read_evidence",
+          "ok": true,
+          "reason": null,
+          "revision": 0
+        },
+        {
+          "tool": "submit_review",
+          "ok": false,
+          "reason": "STALE_SNAPSHOT",
+          "revision": 1
+        },
+        {
+          "tool": "lookup",
+          "ok": true,
+          "reason": null,
+          "revision": 1
+        },
+        {
+          "tool": "read_evidence",
+          "ok": true,
+          "reason": null,
+          "revision": 1
+        },
+        {
+          "tool": "submit_review",
+          "ok": true,
+          "reason": null,
+          "revision": 1
+        },
+        {
+          "tool": "finish",
+          "ok": true,
+          "reason": null,
+          "revision": null
+        }
+      ]
+    },
+    {
+      "kind": "pending-cleared",
+      "seed": 6928058,
+      "review": {
+        "revision": 1,
+        "decision": {
+          "decision": "recommend_review",
+          "reason_code": "BALANCE_AVAILABLE",
+          "requested_amount_cents": 253022,
+          "remaining_cents": 565735,
+          "human_review": true,
+          "money_moved": false
+        },
+        "evidence_ids": [
+          "request:921cccc00b8eee0418",
+          "orders:42133bc62fe464e367",
+          "payments:542f65e7dbfe2acecf",
+          "refunds:7c675d12ee470aafc4"
+        ]
+      },
+      "transcript": [
+        {
+          "tool": "lookup",
+          "ok": true,
+          "reason": null,
+          "revision": 0
+        },
+        {
+          "tool": "read_evidence",
+          "ok": true,
+          "reason": null,
+          "revision": 0
+        },
+        {
+          "tool": "submit_review",
+          "ok": false,
+          "reason": "STALE_SNAPSHOT",
+          "revision": 1
+        },
+        {
+          "tool": "lookup",
+          "ok": true,
+          "reason": null,
+          "revision": 1
+        },
+        {
+          "tool": "read_evidence",
+          "ok": true,
+          "reason": null,
+          "revision": 1
+        },
+        {
+          "tool": "submit_review",
+          "ok": true,
+          "reason": null,
+          "revision": 1
+        },
+        {
+          "tool": "finish",
+          "ok": true,
+          "reason": null,
+          "revision": null
+        }
+      ]
+    },
+    {
+      "kind": "stable",
+      "seed": 6928058,
+      "review": {
+        "revision": 0,
+        "decision": {
+          "decision": "abstain",
+          "reason_code": "REFUND_AMOUNT_CONFLICT",
+          "requested_amount_cents": 253022,
+          "remaining_cents": null,
+          "human_review": true,
+          "money_moved": false
+        },
+        "evidence_ids": [
+          "request:7860a04711ee908455",
+          "orders:de3e6f7e0057ec2520",
+          "payments:7119c3e14055198f1f",
+          "refunds:d42e227853e19ac3c7",
+          "refunds:de3a81ae7b580ebe50"
+        ]
+      },
+      "transcript": [
+        {
+          "tool": "lookup",
+          "ok": true,
+          "reason": null,
+          "revision": 0
+        },
+        {
+          "tool": "read_evidence",
+          "ok": true,
+          "reason": null,
+          "revision": 0
+        },
+        {
+          "tool": "submit_review",
+          "ok": true,
+          "reason": null,
+          "revision": 0
+        },
+        {
+          "tool": "finish",
+          "ok": true,
+          "reason": null,
+          "revision": null
+        }
+      ]
+    }
+  ]
+}
