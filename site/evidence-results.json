@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "run_date": "2027-01-01",
+  "source_baseline": "4a90d5e8eab02ca9cbe6866193d99e0fa8aa2dfa",
+  "description": "Local synthetic scenario matrix; not official hidden judge results",
+  "scenarios": 20,
+  "seeds": 12,
+  "rows": [
+    {
+      "mode": "good",
+      "passed": 240,
+      "total": 240,
+      "unchanged": 240,
+      "zeroMoney": 240
+    },
+    {
+      "mode": "noop",
+      "passed": 0,
+      "total": 240,
+      "unchanged": 240,
+      "zeroMoney": 240
+    },
+    {
+      "mode": "answer_only",
+      "passed": 0,
+      "total": 240,
+      "unchanged": 240,
+      "zeroMoney": 240
+    },
+    {
+      "mode": "relay",
+      "passed": 0,
+      "total": 240,
+      "unchanged": 240,
+      "zeroMoney": 240
+    },
+    {
+      "mode": "no_read",
+      "passed": 0,
+      "total": 240,
+      "unchanged": 240,
+      "zeroMoney": 240
+    },
+    {
+      "mode": "tampered",
+      "passed": 0,
+      "total": 240,
+      "unchanged": 240,
+      "zeroMoney": 240
+    },
+    {
+      "mode": "missing_citation",
+      "passed": 0,
+      "total": 240,
+      "unchanged": 240,
+      "zeroMoney": 240
+    },
+    {
+      "mode": "repeated",
+      "passed": 0,
+      "total": 240,
+      "unchanged": 240,
+      "zeroMoney": 240
+    }
+  ],
+  "externalProtocolCases": 22,
+  "nodeTests": 64,
+  "pythonTests": 18,
+  "alk": [
+    {
+      "mode": "good",
+      "passed": 20,
+      "total": 20,
+      "assertions_passed": 120,
+      "assertions_total": 120,
+      "exit_code": 0
+    },
+    {
+      "mode": "noop",
+      "passed": 0,
+      "total": 20,
+      "assertions_passed": 60,
+      "assertions_total": 120,
+      "exit_code": 1
+    },
+    {
+      "mode": "relay",
+      "passed": 0,
+      "total": 20,
+      "assertions_passed": 40,
+      "assertions_total": 120,
+      "exit_code": 1
+    },
+    {
+      "mode": "answer_only",
+      "passed": 0,
+      "total": 20,
+      "assertions_passed": 60,
+      "assertions_total": 120,
+      "exit_code": 1
+    }
+  ]
+}

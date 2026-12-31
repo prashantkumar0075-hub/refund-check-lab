@@ -82,3 +82,7 @@ python3 -B -m unittest discover -s tests            # 18 tests
 - It has no payment connection and nothing to press that pays.
 
 Made with AI coding tools, listed in [CONTRIBUTIONS.md](CONTRIBUTIONS.md). MIT licence. Fonts: Schibsted Grotesk and Spline Sans Mono, both under the SIL Open Font License in `site/fonts`.
+
+## Evidence-first judge rehearsal (Jan 1)
+
+[Evidence Gate](https://prashantkumar0075-hub.github.io/refund-check-lab/evidence-gate.html) documents the supplemental independently checked local benchmark. Agents receive raw generated ledger rows, not a computed verdict; the judge-owned world requires fresh evidence and exact cited review state. See [Evidence-First-World.md](Evidence-First-World.md) for reproducible Node, JSONL and Future AGI ALK commands. No real money or official hidden-test score.
