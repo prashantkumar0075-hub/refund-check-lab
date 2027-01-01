@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Try to cheat the refund desk: Refund Check Lab</title>
+<meta name="description" content="A practice world for refund agents. Run a good agent, a do-nothing agent and three cheats on fresh cases in your browser, or write your own. Only honest, current work is accepted.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="judge.css">
+<script type="importmap">{"imports":{"node:crypto":"./world/browser-crypto.js"}}</script>
+</head>
+<body>
+<a class="skip" href="#board">Skip to the test</a>
+<header>
+  <a class="home" href="./"><span class="mark" aria-hidden="true"></span>Refund Check Lab</a>
+  <nav aria-label="Pages"><a href="./">The desk</a><a href="evidence-gate.html">Recorded runs</a><a href="https://github.com/prashantkumar0075-hub/refund-check-lab">Code</a></nav>
+</header>
+<main>
+  <section class="top">
+    <h1>Try to cheat the refund desk</h1>
+    <p>An agent gets a refund request and a payment ledger. While it works, another refund can go through and make its answer wrong. It earns a point only for one correct review of the ledger as it is now.</p>
+    <div class="go"><button id="run" type="button">Run 12 fresh cases</button><p id="status" role="status">New cases every time. Everything runs in your browser, and no money can move.</p></div>
+  </section>
+  <section class="board" id="board" aria-label="Results" tabindex="-1"></section>
+  <section class="case" id="case" aria-live="polite" aria-label="One case, step by step"><p class="hint">After a run, pick any square to see what that agent did.</p></section>
+  <section class="own" aria-labelledby="own-title">
+    <div>
+      <h2 id="own-title">Write your own</h2>
+      <p>This is the good agent. <code>decide</code> works out the answer from the rules the world sends. Change <code>attempt &lt; 3</code> to <code>attempt &lt; 1</code> and it stops passing, because it never looks again.</p>
+      <label for="code">Agent code</label>
+      <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" rows="12"></textarea>
+      <div class="go"><button id="run-own" type="button">Run mine on the same cases</button><button id="reset" class="quiet" type="button">Put the good agent back</button></div>
+      <div id="own-result" aria-live="polite"></div>
+    </div>
+    <div class="cli">
+      <h2>Bring an agent in any language</h2>
+      <p>The world talks in lines of JSON. The first line explains the task, the tools and all 21 rules, so an agent needs nothing else from us.</p>
+      <pre tabindex="0"><code># the five agents above
+node judge.mjs
+
+# yours
+node judge.mjs "python3 agents/starter.py"</code></pre>
+      <p>The command exits with 0 only if the agent passes every case. There is also a Python <code>reset()</code> and <code>step()</code> in <code>refund_env.py</code>.</p>
+    </div>
+  </section>
+</main>
+<footer><p>The shop, its orders and its payments are invented. These are our own test cases, not the organisers' hidden ones.</p></footer>
+<noscript><p class="noscript">This page needs JavaScript to run the agents.</p></noscript>
+<script type="module" src="judge.js"></script>
+</body>
+</html>

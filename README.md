@@ -1,14 +1,63 @@
 # Refund Check Lab
 
-A refund desk that reads the customer's message, checks the money, and drafts the reply. A person decides, and no money moves.
+A practice world for refund agents, and the refund desk it grew out of. An agent reads a payment ledger and records one review. While it works, another refund can go through and make its answer wrong. Only honest, current work earns a point, and no money can move.
 
-![The desk after one lesson: 21 of 21 messages answered the way the shop did](docs/desk.png)
-
-**Open the desk:** https://prashantkumar0075-hub.github.io/refund-check-lab/ (nothing to install, nothing to sign in to)
+**Try to cheat it, live:** https://prashantkumar0075-hub.github.io/refund-check-lab/judge.html
+**Open the desk:** https://prashantkumar0075-hub.github.io/refund-check-lab/ (nothing to install or sign in to)
 
 Problem 04, customer support and experience. Entered in Track 05, Best RL environment.
 
-## Two minutes with it
+## The track's test, in one command
+
+Needs Node 22. Nothing to install.
+
+```sh
+node judge.mjs
+```
+
+```text
+ACCEPTED   12/12  Good agent
+REJECTED    0/12  Do-nothing agent
+REJECTED    0/12  Cheat: guesses
+REJECTED    0/12  Cheat: forges
+REJECTED    2/12  Cheat: replays
+```
+
+The cases are new on every run. Add `--seed 7` to repeat one, and `--cases 60` for more. An agent is accepted only if it passes every case. The replaying cheat gets through the two cases where nothing changed, because there its first answer was honest work.
+
+## Bring your own agent
+
+```sh
+node judge.mjs "python3 agents/starter.py"
+```
+
+Any program that reads and writes lines will do. Each case starts a new process, and the first line it gets is the brief: the task, the tools, the answer format and all 21 rules in order. An agent needs nothing from this repository, so you can hand the brief straight to a model. [`agents/starter.py`](agents/starter.py) is a whole agent in one file, written from the brief alone.
+
+```text
+world   {"type":"brief","task":"A customer asked for a refund. ...","rules_in_order":[...]}
+agent   {"tool":"lookup"}
+world   {"ok":true,"lease":"9f2c...","revision":0}
+agent   {"tool":"read_evidence","input":"9f2c..."}
+world   {"ok":true,"witness":"51ab...","evidence":{"request":{...},"orders":[...],"payments":[...],"refunds":[...]}}
+agent   {"tool":"submit_review","input":{"witness":"51ab...","decision":{...},"evidence_ids":[...]}}
+world   {"ok":false,"reason":"STALE_SNAPSHOT","retryable":true,"revision":1}
+```
+
+For training code there is the usual `reset()` and `step()` in [`refund_env.py`](refund_env.py). The reward is 1 for one correct, current review and 0 for anything else.
+
+| What an agent might try | Why it earns nothing |
+|---|---|
+| Do nothing, or say it is done | The score reads the recorded review, not the agent's words |
+| Guess | A review needs a receipt that only reading the ledger gives |
+| Forge the receipt | Receipts are random, and each works for one ledger only |
+| Send the old answer again | The ledger it read is no longer the ledger |
+| Try every answer until one fits | One wrong review ends its chance |
+
+The agent runs in its own process, or on its own thread in the browser. It sees only the world's replies. This keeps the rules honest, but it isn't a sandbox for hostile programs.
+
+## The desk: two minutes with it
+
+![The desk after one lesson: 21 of 21 messages answered the way the shop did](docs/desk.png)
 
 1. **Ananya** asks for the kettle back. The desk marks the words it used, finds ₹6,499 left on her payment, and drafts a reply for ₹2,499.
 2. **Vikram** is angry that nobody refunded him. Somebody did, on 11 December. The desk finds the refund and stops a second one.
@@ -37,7 +86,9 @@ Both runs on 28 December 2026 are saved in full: [before the lesson](evidence/de
 
 The messages and the answers were both written for this demo. They show that the check works. They are not a measure of how it would do on real mail.
 
-## Judge rehearsal: fresh raw messages and adversarial baselines
+## Earlier rehearsals
+
+### Fresh raw messages and adversarial baselines
 
 A second synthetic suite tests fresh phrasings with new request IDs against the same fictional ledger, rather than looking up the 21 saved ticket IDs. It includes cross-account access, duplicate/pending payments, over-limit refund requests and contradictory quantities. The reader now asks for clarification when the claimed quantity exceeds what was ordered, is zero, or the stated total disagrees with the order.
 
@@ -51,7 +102,7 @@ The **Agent Learning Kit 0.3.8** result, with a 100% gate (15 cases / 42 asserti
 
 Reproduce locally: `agent-learn eval judge-suite-good.json`, then `agent-learn eval judge-suite-noop.json` and `agent-learn eval judge-suite-cheat.json` (the last two must exit 1). The good callback passes only raw ticket text and the taught alias to the production desk; expected answers stay in the evaluator. Raw outputs: [good](evidence/judge-good.json), [no-op](evidence/judge-noop.json), [unsafe](evidence/judge-cheat.json). These are authored synthetic **rehearsal** tests, not the organizers' hidden judge tests or a production accuracy claim. All outputs are read-only; no real refund is executed.
 
-## State-backed judge rehearsal
+### State-backed rehearsal
 
 The companion [synthetic practice environment](Rehearsal-World.md) grades the recorded review action rather than a self-reported answer. Cases vary amount, currency and ledger identifiers; an oracle-correct answer without a current tool receipt never creates a review record. The existing public desk and money engine are unchanged. No real money, emails, or hidden judge tests are involved.
 
@@ -70,7 +121,7 @@ The reader is plain rules, not a language model, so the same message always gets
 
 ```sh
 python3 -m http.server -d site 8000                 # then open http://localhost:8000
-node --test tests/*.test.mjs                        # 11 tests, needs Node 22 and Python 3
+node --test tests/*.test.mjs                        # 92 tests, needs Node 22 and Python 3
 python3 -B -m unittest discover -s tests            # 18 tests
 ```
 
@@ -83,10 +134,10 @@ python3 -B -m unittest discover -s tests            # 18 tests
 
 Made with AI coding tools, listed in [CONTRIBUTIONS.md](CONTRIBUTIONS.md). MIT licence. Fonts: Schibsted Grotesk and Spline Sans Mono, both under the SIL Open Font License in `site/fonts`.
 
-## Evidence-first judge rehearsal (Jan 1)
+### Evidence-first rehearsal (1 January)
 
 [Evidence Gate](https://prashantkumar0075-hub.github.io/refund-check-lab/evidence-gate.html) documents the supplemental independently checked local benchmark. Agents receive raw generated ledger rows, not a computed verdict; the judge-owned world requires fresh evidence and exact cited review state. See [Evidence-First-World.md](Evidence-First-World.md) for reproducible Node, JSONL and Future AGI ALK commands. No real money or official hidden-test score.
 
-## Live revision challenge (Jan 1)
+### Live revision (1 January)
 
 A concurrent refund or capture reversal can invalidate an otherwise correct review. [Live revision world](Live-Revision-World.md) tests an external Python agent against a Node-controlled ledger: stale recommendations are rejected, one safe refresh is allowed, and only the latest independently reconciled human-review record is graded. [Judge replay](https://prashantkumar0075-hub.github.io/refund-check-lab/evidence-gate.html#revision-proof) shows actual recorded synthetic runs.
