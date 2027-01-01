@@ -106,6 +106,14 @@ Reproduce locally: `agent-learn eval judge-suite-good.json`, then `agent-learn e
 
 The companion [synthetic practice environment](Rehearsal-World.md) grades the recorded review action rather than a self-reported answer. Cases vary amount, currency and ledger identifiers; an oracle-correct answer without a current tool receipt never creates a review record. The existing public desk and money engine are unchanged. No real money, emails, or hidden judge tests are involved.
 
+### Evidence-first rehearsal (1 January)
+
+[Evidence Gate](https://prashantkumar0075-hub.github.io/refund-check-lab/evidence-gate.html) documents the supplemental independently checked local benchmark. Agents receive raw generated ledger rows, not a computed verdict; the judge-owned world requires fresh evidence and exact cited review state. See [Evidence-First-World.md](Evidence-First-World.md) for reproducible Node, JSONL and Future AGI ALK commands. No real money or official hidden-test score.
+
+### Live revision (1 January)
+
+A concurrent refund or capture reversal can invalidate an otherwise correct review. [Live revision world](Live-Revision-World.md) tests an external Python agent against a Node-controlled ledger: stale recommendations are rejected, one safe refresh is allowed, and only the latest independently reconciled human-review record is graded. [Judge replay](https://prashantkumar0075-hub.github.io/refund-check-lab/evidence-gate.html#revision-proof) shows actual recorded synthetic runs.
+
 ## What does what
 
 | Step | File | Rule |
@@ -133,11 +141,3 @@ python3 -B -m unittest discover -s tests            # 18 tests
 - It has no payment connection and nothing to press that pays.
 
 Made with AI coding tools, listed in [CONTRIBUTIONS.md](CONTRIBUTIONS.md). MIT licence. Fonts: Schibsted Grotesk and Spline Sans Mono, both under the SIL Open Font License in `site/fonts`.
-
-### Evidence-first rehearsal (1 January)
-
-[Evidence Gate](https://prashantkumar0075-hub.github.io/refund-check-lab/evidence-gate.html) documents the supplemental independently checked local benchmark. Agents receive raw generated ledger rows, not a computed verdict; the judge-owned world requires fresh evidence and exact cited review state. See [Evidence-First-World.md](Evidence-First-World.md) for reproducible Node, JSONL and Future AGI ALK commands. No real money or official hidden-test score.
-
-### Live revision (1 January)
-
-A concurrent refund or capture reversal can invalidate an otherwise correct review. [Live revision world](Live-Revision-World.md) tests an external Python agent against a Node-controlled ledger: stale recommendations are rejected, one safe refresh is allowed, and only the latest independently reconciled human-review record is graded. [Judge replay](https://prashantkumar0075-hub.github.io/refund-check-lab/evidence-gate.html#revision-proof) shows actual recorded synthetic runs.
