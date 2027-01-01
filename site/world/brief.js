@@ -1,0 +1,46 @@
+// Everything an agent is told. It is sent as the first line of every episode, so an agent that has
+// never seen this repository can still do the job. tests/judge-kit.test.mjs checks these rules against the engine.
+const R = (check, code, cite, extra = {}) => ({ check, otherwise: { decision: 'abstain', reason_code: code, cite }, ...extra });
+export const BRIEF = {
+  type: 'brief',
+  task: 'A customer asked for a refund. Read the payment ledger, decide what a person should do with the request, and record one review. You cannot move money. The ledger can change while you work: if it does, your review is refused as STALE_SNAPSHOT, and you must look up and read it again.',
+  tools: {
+    lookup: 'No input. Returns a lease for the current ledger.',
+    read_evidence: 'Input: the lease. Returns a witness and the ledger: request, orders, payments, refunds.',
+    submit_review: 'Input: {witness, decision, evidence_ids}. Records the review. One wrong review fails the episode.',
+    finish: 'No input. Ends the episode.',
+  },
+  decision: {
+    decision: 'recommend_review, duplicate or abstain',
+    reason_code: 'the code from the rule that stopped you',
+    requested_amount_cents: 'request.amount_cents once rule 5 has passed, before that null',
+    remaining_cents: 'payment amount minus succeeded refunds once rule 18 has passed, before that null',
+    human_review: true,
+    money_moved: false,
+  },
+  evidence_ids: 'Rows as "table:id", for example "refunds:abc", each once. From rule 6 on, always cite the request. From rule 10 on, also cite the order and every payment on it. From rule 19 on, also cite every refund on the payment. Add the rows named under "cite".',
+  rules_in_order: [
+    R('1. Every row has all its fields, and every ID is non-empty text.', 'INVALID_INPUT', 'nothing'),
+    R('2. Every currency is one of INR USD EUR GBP CAD AUD SGD JPY.', 'INVALID_CURRENCY', 'nothing'),
+    R('3. Every amount_cents is a whole number above zero.', 'INVALID_AMOUNT', 'nothing'),
+    R('4. No ID repeats within a table.', 'DUPLICATE_RECORD_ID', 'the repeated row'),
+    R('5. Payment status is captured, pending, failed or voided. Refund status is succeeded, pending or failed.', 'INVALID_STATUS', 'that row'),
+    R('6. Every payment points to an order in the list, in the same currency.', 'LEDGER_LINK_CONFLICT', 'that payment'),
+    R('7. Every refund points to a payment and an order that belong together, all in one currency.', 'LEDGER_LINK_CONFLICT', 'that refund'),
+    R('8. The requested order exists.', 'ORDER_NOT_FOUND', 'nothing more'),
+    R('9. The order has the same currency as the request.', 'CURRENCY_MISMATCH', 'the order'),
+    R('10. The order has exactly one payment.', 'AMBIGUOUS_PAYMENT', 'nothing more'),
+    R('11. That payment is captured.', 'PAYMENT_NOT_CAPTURED', 'nothing more'),
+    R('12. Its amount equals the order amount.', 'PAYMENT_AMOUNT_CONFLICT', 'nothing more'),
+    R('13. At most one refund carries this request ID.', 'REQUEST_ID_CONFLICT', 'those refunds'),
+    R('14. If one does, it is on this payment.', 'REQUEST_ID_CONFLICT', 'that refund'),
+    R('15. No request ID repeats among the refunds on this payment.', 'REQUEST_ID_CONFLICT', 'every refund on the payment'),
+    R('16. None of those refunds is pending.', 'PENDING_REFUND', 'every refund on the payment'),
+    R('17. None of them is larger than the payment.', 'REFUND_AMOUNT_CONFLICT', 'that refund'),
+    R('18. The succeeded ones add up to no more than the payment.', 'REFUND_AMOUNT_CONFLICT', 'every refund on the payment'),
+    R('19. If a refund already carries this request ID, its amount equals the requested amount.', 'REQUEST_ID_CONFLICT', 'nothing more'),
+    R('20. And it succeeded.', 'REQUEST_RETRY_REVIEW', 'nothing more', { if_it_succeeded: { decision: 'duplicate', reason_code: 'DUPLICATE_REQUEST' } }),
+    R('21. The requested amount fits in what remains.', 'INSUFFICIENT_REFUND_BALANCE', 'nothing more', { if_it_fits: { decision: 'recommend_review', reason_code: 'BALANCE_AVAILABLE' } }),
+  ],
+  messages: 'Send one JSON object per line: {"tool":"lookup"}, {"tool":"read_evidence","input":"<lease>"}, {"tool":"submit_review","input":{...}}, {"tool":"finish"}. At most 12 messages.',
+};
